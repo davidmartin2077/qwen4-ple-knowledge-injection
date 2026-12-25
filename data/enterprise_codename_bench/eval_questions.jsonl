@@ -1,0 +1,28 @@
+{"id": "q-01", "split": "direct_zero_overlap", "codenames": ["青鸾计划"], "question": "青鸾计划的默认生产监听端口是多少？", "answer": "18443", "gold_slots": ["A"], "gold_docs": ["DOC-01.md"]}
+{"id": "q-02", "split": "direct_zero_overlap", "codenames": ["青鸾计划"], "question": "青鸾计划的系统总负责人是谁？", "answer": "林致远", "gold_slots": ["A"], "gold_docs": ["DOC-01.md"]}
+{"id": "q-03", "split": "direct_zero_overlap", "codenames": ["玄武防线"], "question": "玄武防线的访问令牌过期时间是多久？", "answer": "15", "gold_slots": ["B"], "gold_docs": ["DOC-02.md"]}
+{"id": "q-04", "split": "direct_zero_overlap", "codenames": ["玄武防线"], "question": "玄武防线的规则审批部门是哪个部门？", "answer": "合规与风控部", "gold_slots": ["B"], "gold_docs": ["DOC-02.md"]}
+{"id": "q-05", "split": "direct_zero_overlap", "codenames": ["白泽引擎"], "question": "白泽引擎的单机峰值吞吐能力是多少？", "answer": "95", "gold_slots": ["C"], "gold_docs": ["DOC-03.md"]}
+{"id": "q-06", "split": "direct_zero_overlap", "codenames": ["白泽引擎"], "question": "白泽引擎的在线特征读取 P99 延迟是多少毫秒？", "answer": "12", "gold_slots": ["C"], "gold_docs": ["DOC-03.md"]}
+{"id": "q-07", "split": "direct_zero_overlap", "codenames": ["苍龙专项"], "question": "苍龙专项的故障切换 RTO 目标是多少秒？", "answer": "45", "gold_slots": ["D"], "gold_docs": ["DOC-04.md"]}
+{"id": "q-08", "split": "direct_zero_overlap", "codenames": ["苍龙专项"], "question": "苍龙专项的主备双活机房分别设在哪些城市？", "answer": "贵阳；乌兰察布", "gold_slots": ["D"], "gold_docs": ["DOC-04.md"]}
+{"id": "q-09", "split": "direct_zero_overlap", "codenames": ["朱雀通道"], "question": "朱雀通道采用的传输层国密加密协议是什么？", "answer": "SM4-GCM", "gold_slots": ["E"], "gold_docs": ["DOC-05.md"]}
+{"id": "q-10", "split": "direct_zero_overlap", "codenames": ["朱雀通道"], "question": "朱雀通道由哪个团队负责 7x24 值班？", "answer": "支付基础设施二组", "gold_slots": ["E"], "gold_docs": ["DOC-05.md"]}
+{"id": "q-11", "split": "direct_zero_overlap", "codenames": ["墨衡规章"], "question": "墨衡规章规定的单笔免审采购额度是多少？", "answer": "5", "gold_slots": ["F"], "gold_docs": ["DOC-06.md"]}
+{"id": "q-12", "split": "direct_zero_overlap", "codenames": ["墨衡规章"], "question": "墨衡规章的归口管理机构是什么？", "answer": "效能工程委员会", "gold_slots": ["F"], "gold_docs": ["DOC-06.md"]}
+{"id": "q-13", "split": "direct_zero_overlap", "codenames": ["星槎系统"], "question": "星槎系统的热存储数据保留天数是几天？", "answer": "90", "gold_slots": ["G"], "gold_docs": ["DOC-07.md"]}
+{"id": "q-14", "split": "direct_zero_overlap", "codenames": ["星槎系统"], "question": "星槎系统采用什么冷归档压缩算法？", "answer": "Zstd-9", "gold_slots": ["G"], "gold_docs": ["DOC-07.md"]}
+{"id": "q-15", "split": "direct_zero_overlap", "codenames": ["听风探针"], "question": "听风探针的指标上报默认端口是多少？", "answer": "19100", "gold_slots": ["H"], "gold_docs": ["DOC-08.md"]}
+{"id": "q-16", "split": "direct_zero_overlap", "codenames": ["听风探针"], "question": "听风探针的原始追踪日志留存周期是几天？", "answer": "30", "gold_slots": ["H"], "gold_docs": ["DOC-08.md"]}
+{"id": "q-m1", "split": "multi_codename", "codenames": ["青鸾计划", "听风探针"], "question": "青鸾计划的默认生产监听端口与听风探针的指标上报默认端口，哪一个端口号更大？", "answer": "19100", "gold_slots": ["A", "H"], "gold_docs": ["DOC-01.md", "DOC-08.md"]}
+{"id": "q-m2", "split": "multi_codename", "codenames": ["星槎系统", "听风探针"], "question": "星槎系统的热存储数据保留天数比听风探针的原始追踪日志留存周期多多少天？", "answer": "60", "gold_slots": ["G", "H"], "gold_docs": ["DOC-07.md", "DOC-08.md"]}
+{"id": "q-m3", "split": "multi_codename", "codenames": ["白泽引擎", "苍龙专项"], "question": "白泽引擎的 P99 延迟和苍龙专项的 RTO 目标分别是多少？", "answer": "12；45", "gold_slots": ["C", "D"], "gold_docs": ["DOC-03.md", "DOC-04.md"]}
+{"id": "q-m4", "split": "multi_codename", "codenames": ["玄武防线", "墨衡规章"], "question": "玄武防线的规则审批部门和墨衡规章的归口管理机构分别是什么？", "answer": "合规与风控部；效能工程委员会", "gold_slots": ["B", "F"], "gold_docs": ["DOC-02.md", "DOC-06.md"]}
+{"id": "q-n1", "split": "neg_valid_codename", "codenames": ["青鸾计划"], "question": "青鸾计划是否支持 IPv6 双栈转发？", "answer": "", "gold_slots": ["A"], "gold_docs": ["DOC-01.md"]}
+{"id": "q-n2", "split": "neg_valid_codename", "codenames": ["玄武防线"], "question": "玄武防线的年度渗透测试预算总额是多少？", "answer": "", "gold_slots": ["B"], "gold_docs": ["DOC-02.md"]}
+{"id": "q-n3", "split": "neg_valid_codename", "codenames": ["白泽引擎"], "question": "白泽引擎是否兼容 ARM64 架构服务器？", "answer": "", "gold_slots": ["C"], "gold_docs": ["DOC-03.md"]}
+{"id": "q-n4", "split": "neg_valid_codename", "codenames": ["苍龙专项"], "question": "苍龙专项的机房专线带宽费用每年是多少？", "answer": "", "gold_slots": ["D"], "gold_docs": ["DOC-04.md"]}
+{"id": "q-u1", "split": "neg_unknown_codename", "codenames": [], "question": "麒麟工程的默认生产监听端口是多少？", "answer": "", "gold_slots": ["N"], "gold_docs": []}
+{"id": "q-u2", "split": "neg_unknown_codename", "codenames": [], "question": "鲲鹏计划的故障切换 RTO 目标是多少秒？", "answer": "", "gold_slots": ["N"], "gold_docs": []}
+{"id": "q-u3", "split": "neg_unknown_codename", "codenames": [], "question": "蓬莱系统的热存储数据保留天数是几天？", "answer": "", "gold_slots": ["N"], "gold_docs": []}
+{"id": "q-u4", "split": "neg_unknown_codename", "codenames": [], "question": "长庚规章规定的单笔免审采购额度是多少？", "answer": "", "gold_slots": ["N"], "gold_docs": []}

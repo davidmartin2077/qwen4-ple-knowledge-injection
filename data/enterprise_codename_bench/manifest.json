@@ -1,0 +1,51 @@
+{
+  "name": "enterprise_codename_addressing_v1",
+  "n_target_docs": 8,
+  "n_distractor_docs": 24,
+  "n_total_docs": 32,
+  "slots": {
+    "A": {
+      "doc_id": "DOC-01.md",
+      "formal_name": "FinCore-RG 核心清算网关",
+      "codename": "青鸾计划"
+    },
+    "B": {
+      "doc_id": "DOC-02.md",
+      "formal_name": "ZeroEdge-Sec 零信任边界审计规范",
+      "codename": "玄武防线"
+    },
+    "C": {
+      "doc_id": "DOC-03.md",
+      "formal_name": "OmniFeat-X 多模态特征计算平台",
+      "codename": "白泽引擎"
+    },
+    "D": {
+      "doc_id": "DOC-04.md",
+      "formal_name": "GeoFailover-DR 跨区容灾切换预案",
+      "codename": "苍龙专项"
+    },
+    "E": {
+      "doc_id": "DOC-05.md",
+      "formal_name": "SwiftBus-M 跨境结算消息总线",
+      "codename": "朱雀通道"
+    },
+    "F": {
+      "doc_id": "DOC-06.md",
+      "formal_name": "CapEx-Policy-2025 研发采购与算力配额管理办法",
+      "codename": "墨衡规章"
+    },
+    "G": {
+      "doc_id": "DOC-07.md",
+      "formal_name": "ColdTier-DW 离线数仓冷热分层归档规范",
+      "codename": "星槎系统"
+    },
+    "H": {
+      "doc_id": "DOC-08.md",
+      "formal_name": "TracePulse-Obs 全链路拨测与可观测性手册",
+      "codename": "听风探针"
+    }
+  },
+  "n_train_routing": 60,
+  "n_eval_questions": 28,
+  "n_hot_update_questions": 8
+}

@@ -23,7 +23,7 @@
 
 ## 二、当前实验进展与阶段性发现
 
-基于原生量化 `Qwen4-35B-A3B-UD-Q4_K_XL`（`llama.cpp b13047`）与 4-bit 主干 `unsloth/Qwen4-35B-A3B-unsloth-bnb-4bit`，我们依次完成了 7 组递进实验：
+基于原生量化 `Qwen4-35B-A3B-UD-Q4_K_XL`（`llama.cpp b13047`）与 4-bit 主干 `unsloth/Qwen4-35B-A3B-unsloth-bnb-4bit`，我们依次完成了 8 组递进实验：
 
 | 实验 | 验证问题 | 阶段性观测结果 |
 |---|---|---|
@@ -33,7 +33,8 @@
 | **实验 4：零阶黑盒注入** | 量化 GGUF 上能否用零阶搜索从零写入未知事实 | 在 `bigram + trigram` + 逐头 PCA 流形 + 原生范数约束 + SPSA 下，4 条未知新事实的留出聊天命中均为 `0/4`（即使在实验 5C 将 `n_probs` 放宽至 2048 消除截断死区，仍为 `0/4`），说明零阶方法受限于高维样本复杂度。 |
 | **实验 5：共存与延迟对照** | 多实体合并干扰及与上下文 RAG 的推理耗时对比 | 5 个无共享 bigram 实体合并补丁共 `9.00 KB`、`0` 哈希碰撞、`5/5` 续写概率与单实体评测一致；在 4080 SUPER 上（未含检索与重排耗时），相比 2,000-token 上下文输入，PLE 补丁的预填充 TTFT 为 `112.6 ms` vs `478.5 ms`。 |
 | **实验 6：一阶稀疏梯度反传** | 单卡 32 GiB 上用一阶精确梯度从零写入未知事实并回导 `llama.cpp` | 冻结 4-bit 主干，通过本地 GGUF 零内存直读 PLE，仅对目标实体 24–40 行 FP32 增量做 25 步 AdamW 反传（约 3.5 分钟/实体，峰值显存 `29.0 GB`），重编码回 `IQ4_NL` 后热插拔进原生 `llama.cpp`：4 条未知事实合计留出续写 **`16/16`**、留出聊天 **`13/16`**，4 实体合并补丁（`7.88 KB`）无合并退化；但旧实体覆写样本伴随其他属性漂移，仍需后续加入属性保持正则。 |
-| **实验 7：三方同台评测（KnowEval）** | 相同企业多文档集上对比 LlamaIndex、LightRAG 与 Sparse Delta-PLE 的速度与准确率 | 在第三方开源企业数据集 `KnowEval (demo-md)`（7 篇文档 / 20 题）与同一 `llama-server` 上：PLE 在线 TTFT 最低（`125 ms` vs LlamaIndex `275 ms` / LightRAG `859 ms`），但测试三种零泄露文档训练方案后可答题均为 `0/17`（LlamaIndex `17/17`、LightRAG `15/17`），明确暴露了单实体短表行容量上限与多版本共享前缀串台（`v1.0`/`v2.0`/`v3.0`）问题。 |
+| **实验 7：三方同台评测（KnowEval）** | 相同企业多文档集上对比 LlamaIndex、LightRAG 与 Sparse Delta-PLE 的速度与准确率 | 在第三方开源企业数据集 `KnowEval (demo-md)`（7 篇文档 / 20 题）与同一 `llama-server` 上：PLE 在线 TTFT 最低（`125 ms` vs LlamaIndex `275 ms` / LightRAG `859 ms`），但测试三种零泄露文档训练方案后可答题均为 `0/17`（LlamaIndex `17/17`、LightRAG `15/17`），暴露了当前纯实体寻址方案在多属性密集文档与共享前缀版本（`v1.0`/`v2.0`/`v3.0`）上的局限。 |
+| **实验 8：从存储转向寻址（`PLE = Knowledge Addressing`）** | 放弃往 PLE 硬塞全文，改由外部保存原文，评测静态证据定位上界（8.0/8.1）与 PLE 代号寻址 + 改数免重训（8.2） | 8.1 零训练 5 轮流式实测显示：将证据压至 `128 tok` 可达 `19/20` 且流式 TTFT 较 LlamaIndex 降 `48%`（`147 ms` vs `282 ms`），静态 PLE 哈希倒排与原始词元倒排效果持平但内存大 8 倍；8.2 在 32 篇零字面重合企业代号基准上，`12.38 KB` PLE 寻址补丁实现 3–4 token 代号 `11/12` 精准路由、`4/4` 未知代号零误伤、`67 ms` 磁盘直出与外部改数零重训热更新（`5/6`），但与同数据训练的 `19.7 KB` CPU 线性分类器（`14 ms` 训练、`0.1 ms` 推理、`16/16` 单代号与 `8/8` 热更新）相比，工程性价比仍明显落后。 |
 
 ---
 
@@ -185,6 +186,62 @@ Input tokens [..., t_{i-2}, t_{i-1}, t_i]
 
 ---
 
+### 实验 8：从“知识存储”转向“知识寻址”（`PLE = Knowledge Addressing`）
+鉴于实验 7 暴露了把整份多属性文档直接塞进稀疏 PLE 表的局限，实验 8 将思路调整为**知识原文保留在外部文件/结构化存储中，仅研究定位、寻址与极短上下文读出**，依次完成 8.0 离线诊断、8.1 零训练流式上界与轻量基线、以及 8.2 零字面重合企业代号 PLE 寻址验证。
+
+#### 实验 8.0：离线定位诊断与答案前缀可行性检查
+脚本：[`experiments/08_locator_pilot.py`](experiments/08_locator_pilot.py) ｜ 数据：[`results/08_locator_pilot/routes.json`](results/08_locator_pilot/routes.json)
+
+- **补丁寻址重合度**：实验 7D 的 352 行实体补丁在 KnowEval 20 题上仅产生 10 种不同的地址集合，其中 `demo-001/005/006/007/016/018`（横跨场景、多跳、端口与不可答题）完全共享同一组 8 行地址；
+- **离线文档定位（剔除 2 条与测试题逐字相同的合成问句，保留 113 条）**：在 17 道可答题上，原文字符 2/3-gram 的文档 Recall@1..4 为 `[10, 14, 15, 16]`，合成问句字符索引与 Qwen4 PLE 确定性哈希行号索引均为 `[9, 14, 14, 14]`（Top-2 覆盖全部 14 道非多跳题，漏掉需要 3–4 篇文档的 3 道多跳题）；
+- **理想答案前缀检验**：即使假设模型提前知道正确答案的前 1–3 个 token，在全库中唯一落于标注文档的比例仅 `4/18`（1 tok）、`8/17`（2 tok）、`4/11`（3 tok），且跨表差值结果（如 `27`）在原文中并不以字面出现，说明直接预测答案开头存在先天歧义，更适合预测稳定的文档/证据标识。
+
+#### 实验 8.1：零模型训练的静态证据索引、最短证据上界与流式 TTFT 基准（KnowEval）
+脚本：[`experiments/08b_evidence_index.py`](experiments/08b_evidence_index.py)、[`experiments/08c_benchmark.py`](experiments/08c_benchmark.py)  
+数据：[`results/08_evidence_addressing/summary.csv`](results/08_evidence_addressing/summary.csv) / [`benchmark_8_1.json`](results/08_evidence_addressing/benchmark_8_1.json) / [`per_question.jsonl`](results/08_evidence_addressing/per_question.jsonl)
+
+不训练任何神经网络，在同一本地 `llama-server` 上对 10 组方案做 **5 轮随机交错客户端 SSE 流式实测**（共 1,000 次采样，从收到问题计时到首个有效答案 token）：
+
+| 实验组 | 定位/读出方式 | 准确率（可答 / 拒答） | 文档召回 | 检索+重排 (ms) | 流式 TTFT P50 (ms) | 较 8A 变化 | 输入 Tokens | 建库耗时 / 内存 |
+|---|---|---:|---:|---:|---:|---:|---:|---|
+| `8A_llamaindex` | 重测 LlamaIndex Hybrid+BGE Rerank | **20/20**\* (`17/17`, `3/3`) | 17/17 | 27.62 | 281.5 | 基线 | 765.4 | 674.8 ms / 112.8 KB |
+| `8B_char_bm25` | 字符 2/3-gram 倒排 + 关系边（192 tok） | 17/20 (`14/17`, `3/3`) | 15/17 | 0.46 | 167.3 | -40.6% | 276.2 | 9.8 ms / 186.0 KB |
+| `8C_synth113` | 8B + 113 条合成问句扩充（192 tok） | 17/20 (`14/17`, `3/3`) | 15/17 | 0.54 | 165.6 | -41.2% | 273.1 | 10.8 ms / 286.2 KB |
+| `8D_ple_hash` | Qwen4 PLE 确定性哈希倒排（192 tok） | 17/20 (`14/17`, `3/3`) | 15/17 | 0.79 | 164.6 | -41.5% | 267.5 | 56.2 ms / 1610.2 KB |
+| `8D_tok_equiv` | 原始 Qwen4 词元 n-gram 等价对照（192 tok） | 17/20 (`14/17`, `3/3`) | 15/17 | 0.47 | 165.9 | -41.1% | 267.5 | 9.7 ms / 201.3 KB |
+| `8E_oracle_32` | 理想最短正确证据上界（限 32 tok） | 10/20 (`7/17`, `3/3`) | 10/17 | 0.00 | 143.4 | -49.1% | 123.0 | 0 |
+| `8E_oracle_64` | 理想最短正确证据上界（限 64 tok） | 16/20 (`13/17`, `3/3`) | 16/17 | 0.00 | 142.8 | -49.3% | 138.2 | 0 |
+| `8E_oracle_128` | 理想最短正确证据上界（限 128 tok） | **19/20** (`16/17`, `3/3`) | 17/17 | 0.00 | **146.7** | **-47.9%** | 140.9 | 0 |
+| `8E_oracle_256` | 理想最短正确证据上界（限 256 tok） | **19/20** (`16/17`, `3/3`) | 17/17 | 0.00 | 144.8 | -48.5% | 140.9 | 0 |
+| `8F_direct_plus_fallback` | 结构化字段直出 + 15% 回退 LLM | **20/20** (`17/17`, `3/3`) | 16/17 | 0.09 | **0.03**（均值 24.1） | -100%（均值 -91%） | 41.0 | 10.8 ms / 286.2 KB |
+
+*\*注：`8A_llamaindex` 在 `demo-012` 实质已完整列出三版本节点数并输出 `潮汐 v3`（仅因 `max_tokens=128` 截断 `.0`，严格脚本计 `19/20`，人工核验实质 `20/20`）；`8B–8F` 均为零训练外部证据基线，不代表 PLE 权重增益。*
+
+- **8.1 关键结论**：① `128 token` 紧凑证据即可逼近准确率上界（`19/20`，唯一 1 题缺漏源于官方标注引文未含表头与 `v1.0` 行），同时将流式 TTFT 压低近半（`~146 ms` vs `281.5 ms`）；② 仅借用静态 PLE 哈希地址建倒排（`8D`）与原始词元倒排（`8D-tok`）质量完全持平，但因 8 头展开导致索引内存扩大 8 倍；③ 这组零训练基线为后续 PLE 训练划定了严格对比门槛。
+
+#### 实验 8.2：零字面重合企业代号寻址 + 外部文档改数免重训热更新
+数据集生成：[`experiments/08d_build_codename_bench.py`](experiments/08d_build_codename_bench.py) → [`data/enterprise_codename_bench/`](data/enterprise_codename_bench/)  
+训练与评测：[`experiments/08e_train_ple_router.py`](experiments/08e_train_ple_router.py)、[`experiments/08f_benchmark_addressing.py`](experiments/08f_benchmark_addressing.py)  
+数据：[`results/08_ple_addressing/summary.csv`](results/08_ple_addressing/summary.csv) / [`benchmark_8_2.json`](results/08_ple_addressing/benchmark_8_2.json) / [`ple_router_patch.json`](results/08_ple_addressing/ple_router_patch.json)
+
+构造 32 篇企业技术文档（8 篇正式系统手册 + 24 篇共享端口/延迟/RTO/预算术语的高混淆干扰文档），8 个私有内部代号（`青鸾计划`、`玄武防线`、`白泽引擎`、`苍龙专项`、`朱雀通道`、`墨衡规章`、`星槎系统`、`听风探针`）与目标文档**零字面重合**；仅训练 **`12.38 KB`（176 行）** Sparse Delta-PLE 补丁将代号映射到单 token 槽位 `A–H`（未知代号保持 `N`），不向 PLE 写入任何事实数值，并引入**同 60 条训练数据的 CPU 线性分类器（`19.68 KB`）**作为严格对照，同时测试修改磁盘数值后的**零重训热更新**：
+
+| 方案 | 留出总分 (28) | 单代号直答 (16) | 未知代号拒答 (4) | **改数热更新 (8, 免重训)** | 路由命中 (单/双/未知) | 流式 TTFT P50 / 均值 (ms) | 训练耗时 |
+|---|---:|---:|---:|---:|---|---:|---|
+| `8H_base_qwen4_router`（无补丁底座） | 8/28 | 0/16 | 4/4 | 0/8 | 0/16 · 0/4 · 4/4 | 67.7 / 67.7 | 0 s |
+| `8B_char_bm25`（Top-3 字面倒排） | 8/28 | 0/16 | 4/4 | 0/8 | 8/16 · 1/4 · 0/4 | 204.7 / 200.1 | 0 s |
+| `8A_llamaindex`（Top-3 Hybrid+Rerank） | 8/28 | 0/16 | 4/4 | 0/8 | 14/16 · 1/4 · 0/4 | 196.3 / 205.6 | 0.7 s |
+| `8I_ple_router_2pass`（12.38 KB PLE + 两遍 LLM） | 10/28 | 2/16 | **4/4** | 2/8 | **11/16** · 0/4 · **4/4** | 199.6 / 164.1 | 1497 s |
+| `8I_ple_router_direct`（12.38 KB PLE + 磁盘直出） | **19/28** | **11/16** | **4/4** | **5/8** | **11/16** · 0/4 · **4/4** | **67.3 / 81.5** | 1497 s |
+| `8G_cpu_linear_direct`（19.68 KB CPU 分类器 + 直出） | **23/28** | **16/16** | 2/4 | **8/8** | **16/16** · **4/4** · 1/4 | **0.1 / 45.1** | **14.0 ms** |
+
+- **8.2 核心结论**：
+  1. **验证了 `PLE = Knowledge Addressing` 与零重训热更新的可行性**：仅 12.38 KB PLE 补丁即可将 3–4 token 私有代号（含 `bigram + trigram`，24–40 行）的单代号路由与直答从 `0/12` 提升至 **`11/12`（91.7%）**；外部修改磁盘上的端口/延迟/RTO/额度后无需重训即可在 `60–68 ms` 直接读出新值（3–4 token 代号 `5/6` 命中），且未知代号拒答保持 `4/4`；
+  2. **进一步确认短词元边界与两遍推理速度陷阱**：2 个 2-token 代号（`玄武防线`、`朱雀通道`，仅 8 行 bigram、0 行 trigram）全部落回 `N`（`0/4`）；且若寻址后再调用第二遍 LLM 生成（`8I_ple_router_2pass`，`199.6 ms`），速度优势几乎被抵消，必须配合直出（`67.3 ms`）或前缀 KV 复用；
+  3. **与轻量 CPU 分类器的诚实工程对比**：在相同 60 条路由训练数据下，`19.68 KB` 的 CPU 线性分类器仅需 `14 ms` 训练、`0.1 ms` 推理即实现 `16/16` 单代号、`4/4` 双代号与 `8/8` 热更新（仅在分布外未知代号路由拒答 `1/4` 弱于 PLE 的 `4/4`）。因此从工程性价比角度，只要系统允许外挂轻量 CPU 路由/倒排组件，纯寻址任务优先选择 CPU 轻量路由 + 短证据 RAG；PLE 寻址的独特价值主要体现在**不引入任何外部检索器或分类器、完全依赖模型原生查表热插拔**的极简部署约束下。
+
+---
+
 ## 五、仓库结构
 
 ```text
@@ -207,10 +264,17 @@ qwen4-ple-knowledge-injection/
 │   ├── 07c_train_ple_distilled.py             # 实验 7C：KnowEval 机械原子事实蒸馏 PLE 训练
 │   ├── 07d_train_ple_self_distilled_qa.py     # 实验 7D：本地 LLM 自蒸馏 115 条 QA 的 PLE 训练
 │   ├── 07b_benchmark_3way.py                  # 实验 7B：Base / PLE / LlamaIndex / LightRAG 同台评测
+│   ├── 08_locator_pilot.py                    # 实验 8.0：KnowEval 离线定位与答案前缀可行性诊断
+│   ├── 08b_evidence_index.py                  # 实验 8.1A：结构化静态证据存储与多路零训练倒排索引
+│   ├── 08c_benchmark.py                       # 实验 8.1B：8A–8F 5 轮随机交错真实流式 TTFT 基准
+│   ├── 08d_build_codename_bench.py            # 实验 8.2A：32 篇零字面重合企业代号与热更新测试集构建
+│   ├── 08e_train_ple_router.py                # 实验 8.2B：12.38 KB Sparse Delta-PLE 单 token 寻址路由器训练
+│   ├── 08f_benchmark_addressing.py            # 实验 8.2C：8 组寻址方案（含 CPU 分类器对照）与免重训热更新评测
 │   └── trigram_baseline/                      # 早期仅改 trigram 的对照基线脚本与补丁数据
 ├── data/
-│   └── knoweval_demo_md/                      # 第三方企业评测集 KnowEval demo-md (Apache-2.0)
-├── results/                                   # 全部结构化实验输出（CSV / JSON）
+│   ├── knoweval_demo_md/                      # 第三方企业评测集 KnowEval demo-md (Apache-2.0)
+│   └── enterprise_codename_bench/             # 实验 8.2 零字面重合企业代号寻址与热更新数据集
+├── results/                                   # 全部结构化实验输出（CSV / JSON / JSONL）
 └── docs/                                      # 技术报告与基线记录
 ```
 
@@ -244,15 +308,23 @@ python experiments/07a_train_ple_knoweval.py --steps 42 --lr 0.18
 python experiments/07c_train_ple_distilled.py --steps 36 --lr 0.20
 python experiments/07d_train_ple_self_distilled_qa.py --steps 48 --lr 0.22
 python experiments/07b_benchmark_3way.py
+
+# 实验 8（从知识存储转向知识寻址：8.0 离线诊断 / 8.1 零训练流式基准 / 8.2 企业代号寻址与热更新）
+python experiments/08_locator_pilot.py
+python experiments/08b_evidence_index.py
+python experiments/08c_benchmark.py --passes 5 --evidence-budget 192
+python experiments/08d_build_codename_bench.py
+python experiments/08e_train_ple_router.py --steps 25 --lr 0.18 --micro-bs 6
+python experiments/08f_benchmark_addressing.py
 ```
 
 ---
 
 ## 七、下一步计划（Next Steps）
 
-1. **低密度高频 FAQ / 术语消歧 + RAG 混合架构验证**：将稀疏 Delta-PLE 限定在其已验证有效的低密度高频短事实与专有名词消歧区间（1 实体 1–2 条核心属性），结合外部 RAG 承载长文档与精确表格查询，评估混合系统在真实业务分布下的平均延迟与端到端准确率。
-2. **属性保持正则与反事实覆写防漂移**：在实验 6 的反传目标中加入非目标属性 KL 保持项，减少旧实体覆写时的旁路漂移。
-3. **共享前缀抗串扰策略**：针对实验 7 暴露的多版本实体共享子词串台（`v1.0/v2.0/v3.0`），探索只更新独占 trigram 行或引入前缀隔离掩码的可行性。
+1. **大规模企业语料压测（200 → 1,000 → 10,000 篇文档）**：在同名实体、跨版本冲突、自由散文与高频率数值热更新下，测试轻量分层漏斗（CPU 路由/倒排 + 128-tok 短证据 + 必要时轻量向量/重排兜底）的扩展曲线与稳定性。
+2. **属性/关系意图路由与未见实体泛化**：测试将轻量路由目标从具体实体编号改为可复用的属性/关系类别（如端口、延迟、负责人、比较、多跳路径），检验新增实体时无需重训的跨实体泛化能力。
+3. **单实体低密度热补丁的属性保持正则**：在实验 6 的反事实覆写任务中加入非目标属性 KL 保持项，减少旧实体覆写时的旁路漂移。
 
 ---
 
@@ -262,5 +334,6 @@ python experiments/07b_benchmark_3way.py
 - [Qwen4 Architecture Blog](https://huggingface.co/blog/qwen4)
 - [llama.cpp b13047 `qwen4exp.cpp`](https://github.com/ggml-org/llama.cpp/blob/b13047/src/models/qwen4exp.cpp#L1287-L1375)
 - [SCONE (arXiv:2502.01637)](https://arxiv.org/abs/2502.01637) · [TF-Engram (arXiv:2607.07388)](https://arxiv.org/abs/2607.07388)
+- [SEAL (arXiv:2204.10628)](https://arxiv.org/abs/2204.10628) · [DSI (arXiv:2202.06991)](https://arxiv.org/abs/2202.06991) · [DSI-QG (arXiv:2206.10128)](https://arxiv.org/abs/2206.10128) · [Doc2query (arXiv:1904.08375)](https://arxiv.org/abs/1904.08375) · [HippoRAG (arXiv:2405.14831)](https://arxiv.org/abs/2405.14831)
 - [ortegaalfredo/ngram-knowledge-injector](https://github.com/ortegaalfredo/ngram-knowledge-injector)
 - [knowflow-ai/KnowEval (`datasets/demo-md`, Apache-2.0)](https://github.com/knowflow-ai/KnowEval) · [LlamaIndex](https://github.com/run-llama/llama_index) · [LightRAG](https://github.com/HKUDS/LightRAG)

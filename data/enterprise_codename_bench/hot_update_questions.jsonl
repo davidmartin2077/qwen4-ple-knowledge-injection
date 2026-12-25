@@ -1,0 +1,8 @@
+{"id": "q-hot-01", "split": "hot_update_zero_retrain", "codenames": ["青鸾计划"], "question": "青鸾计划变更后的默认生产监听端口是多少？", "answer": "28443", "gold_slots": ["A"], "gold_docs": ["DOC-01.md"]}
+{"id": "q-hot-02", "split": "hot_update_zero_retrain", "codenames": ["玄武防线"], "question": "玄武防线更新后的异常频次告警阈值是多少？", "answer": "550", "gold_slots": ["B"], "gold_docs": ["DOC-02.md"]}
+{"id": "q-hot-03", "split": "hot_update_zero_retrain", "codenames": ["白泽引擎"], "question": "白泽引擎优化后的在线特征读取 P99 延迟是多少毫秒？", "answer": "7", "gold_slots": ["C"], "gold_docs": ["DOC-03.md"]}
+{"id": "q-hot-04", "split": "hot_update_zero_retrain", "codenames": ["苍龙专项"], "question": "苍龙专项调整后的故障切换 RTO 目标是多少秒？", "answer": "20", "gold_slots": ["D"], "gold_docs": ["DOC-04.md"]}
+{"id": "q-hot-05", "split": "hot_update_zero_retrain", "codenames": ["朱雀通道"], "question": "朱雀通道扩容后的默认单分区队列上限是多少？", "answer": "16384", "gold_slots": ["E"], "gold_docs": ["DOC-05.md"]}
+{"id": "q-hot-06", "split": "hot_update_zero_retrain", "codenames": ["墨衡规章"], "question": "墨衡规章修订后的单笔免审采购额度是多少万元？", "answer": "8", "gold_slots": ["F"], "gold_docs": ["DOC-06.md"]}
+{"id": "q-hot-07", "split": "hot_update_zero_retrain", "codenames": ["星槎系统"], "question": "星槎系统调整后的热存储数据保留天数是多少天？", "answer": "180", "gold_slots": ["G"], "gold_docs": ["DOC-07.md"]}
+{"id": "q-hot-08", "split": "hot_update_zero_retrain", "codenames": ["听风探针"], "question": "听风探针迁移后的指标上报默认端口是多少？", "answer": "29100", "gold_slots": ["H"], "gold_docs": ["DOC-08.md"]}

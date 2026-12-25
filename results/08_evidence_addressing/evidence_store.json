@@ -1,0 +1,1282 @@
+{
+  "n_docs": 7,
+  "n_units": 48,
+  "n_edges": 4,
+  "parse_ms": 4.47,
+  "docs": {
+    "01-潮汐实时计算系统.md": {
+      "doc_id": "01-潮汐实时计算系统.md",
+      "doc_title": "潮汐实时计算系统",
+      "doc_entity": "潮汐系统",
+      "doc_version": "",
+      "doc_release_date": "",
+      "doc_sha256": "1a6da8af7701d58f",
+      "n_units": 6
+    },
+    "02-沈墨.md": {
+      "doc_id": "02-沈墨.md",
+      "doc_title": "沈墨",
+      "doc_entity": "沈墨",
+      "doc_version": "",
+      "doc_release_date": "",
+      "doc_sha256": "04a6c8e17179bd97",
+      "n_units": 5
+    },
+    "03-岚图研究院.md": {
+      "doc_id": "03-岚图研究院.md",
+      "doc_title": "岚图研究院",
+      "doc_entity": "岚图研究院",
+      "doc_version": "",
+      "doc_release_date": "",
+      "doc_sha256": "7abde86700c7606e",
+      "n_units": 4
+    },
+    "04-潮汐系统技术参数手册.md": {
+      "doc_id": "04-潮汐系统技术参数手册.md",
+      "doc_title": "潮汐系统技术参数手册",
+      "doc_entity": "潮汐系统",
+      "doc_version": "v2.0",
+      "doc_release_date": "",
+      "doc_sha256": "c204f02038c35385",
+      "n_units": 15
+    },
+    "05-潮汐v3.0发布公告.md": {
+      "doc_id": "05-潮汐v3.0发布公告.md",
+      "doc_title": "潮汐 v3.0 正式发布",
+      "doc_entity": "潮汐系统",
+      "doc_version": "v3.0",
+      "doc_release_date": "2025 年 3 月 18 日",
+      "doc_sha256": "60ec1f0f2a084ede",
+      "n_units": 11
+    },
+    "06-岚图研究院2024年度报告.md": {
+      "doc_id": "06-岚图研究院2024年度报告.md",
+      "doc_title": "岚图研究院 2024 年度报告",
+      "doc_entity": "岚图研究院",
+      "doc_version": "",
+      "doc_release_date": "",
+      "doc_sha256": "99f40745b26e02f1",
+      "n_units": 4
+    },
+    "07-韩知微.md": {
+      "doc_id": "07-韩知微.md",
+      "doc_title": "韩知微",
+      "doc_entity": "韩知微",
+      "doc_version": "",
+      "doc_release_date": "",
+      "doc_sha256": "4fb93de9695014a0",
+      "n_units": 3
+    }
+  },
+  "edges": [
+    {
+      "src": "潮汐系统",
+      "relation": "主设计者",
+      "dst": "沈墨",
+      "evidence_id": "01-潮汐实时计算系统::s2::u03",
+      "doc_id": "01-潮汐实时计算系统.md",
+      "raw_text": "潮汐系统的整体架构由主设计者沈墨主导完成。"
+    },
+    {
+      "src": "沈墨",
+      "relation": "任职机构",
+      "dst": "岚图研究院",
+      "evidence_id": "02-沈墨::s2::u02",
+      "doc_id": "02-沈墨.md",
+      "raw_text": "沈墨目前任职于岚图研究院，担任首席架构师。"
+    },
+    {
+      "src": "岚图研究院",
+      "relation": "创办人",
+      "dst": "韩知微",
+      "evidence_id": "03-岚图研究院::s2::u02",
+      "doc_id": "03-岚图研究院.md",
+      "raw_text": "岚图研究院由计算机科学家韩知微于二〇一五年创办。"
+    },
+    {
+      "src": "韩知微",
+      "relation": "曾任教大学",
+      "dst": "江陵大学",
+      "evidence_id": "07-韩知微::s2::u02",
+      "doc_id": "07-韩知微.md",
+      "raw_text": "在创办岚图研究院之前，韩知微曾在江陵大学计算机系任教十二年，主讲操作系统与体系结构课程，并指导了多届研究生。"
+    }
+  ],
+  "units": [
+    {
+      "evidence_id": "01-潮汐实时计算系统::s1::u01",
+      "doc_id": "01-潮汐实时计算系统.md",
+      "doc_title": "潮汐实时计算系统",
+      "doc_sha256": "1a6da8af7701d58f",
+      "section": "系统简介",
+      "unit_type": "sentence",
+      "raw_text": "潮汐是一套面向大规模数据流的实时计算系统，广泛应用于金融风控与工业监测场景。",
+      "compact_text": "潮汐实时计算系统(系统简介): 潮汐是一套面向大规模数据流的实时计算系统，广泛应用于金融风控与工业监测场景。",
+      "line_start": 5,
+      "line_end": 5,
+      "byte_start": 45,
+      "byte_end": 159,
+      "text_sha256": "1f55980e478f",
+      "entity": "潮汐系统",
+      "version": "",
+      "year": null,
+      "fields": {
+        "应用场景": "金融风控与工业监测"
+      },
+      "overrides": {},
+      "permissions": [
+        "public"
+      ]
+    },
+    {
+      "evidence_id": "01-潮汐实时计算系统::s1::u02",
+      "doc_id": "01-潮汐实时计算系统.md",
+      "doc_title": "潮汐实时计算系统",
+      "doc_sha256": "1a6da8af7701d58f",
+      "section": "系统简介",
+      "unit_type": "sentence",
+      "raw_text": "它能够在毫秒级延迟内完成对海量事件流的聚合与分析。",
+      "compact_text": "潮汐实时计算系统(系统简介): 它能够在毫秒级延迟内完成对海量事件流的聚合与分析。",
+      "line_start": 5,
+      "line_end": 5,
+      "byte_start": 159,
+      "byte_end": 234,
+      "text_sha256": "744493aadd9f",
+      "entity": "潮汐系统",
+      "version": "",
+      "year": null,
+      "fields": {},
+      "overrides": {},
+      "permissions": [
+        "public"
+      ]
+    },
+    {
+      "evidence_id": "01-潮汐实时计算系统::s2::u03",
+      "doc_id": "01-潮汐实时计算系统.md",
+      "doc_title": "潮汐实时计算系统",
+      "doc_sha256": "1a6da8af7701d58f",
+      "section": "设计与研发",
+      "unit_type": "sentence",
+      "raw_text": "潮汐系统的整体架构由主设计者沈墨主导完成。",
+      "compact_text": "潮汐实时计算系统(设计与研发): 潮汐系统的整体架构由主设计者沈墨主导完成。",
+      "line_start": 9,
+      "line_end": 9,
+      "byte_start": 256,
+      "byte_end": 319,
+      "text_sha256": "45d3dd9459e6",
+      "entity": "潮汐系统",
+      "version": "",
+      "year": null,
+      "fields": {
+        "主设计者": "沈墨"
+      },
+      "overrides": {},
+      "permissions": [
+        "public"
+      ]
+    },
+    {
+      "evidence_id": "01-潮汐实时计算系统::s2::u04",
+      "doc_id": "01-潮汐实时计算系统.md",
+      "doc_title": "潮汐实时计算系统",
+      "doc_sha256": "1a6da8af7701d58f",
+      "section": "设计与研发",
+      "unit_type": "sentence",
+      "raw_text": "从最初的技术选型到核心调度引擎的实现，沈墨都是关键的技术决策者。",
+      "compact_text": "潮汐实时计算系统(设计与研发): 从最初的技术选型到核心调度引擎的实现，沈墨都是关键的技术决策者。",
+      "line_start": 9,
+      "line_end": 9,
+      "byte_start": 319,
+      "byte_end": 415,
+      "text_sha256": "e3fc3da9d5fb",
+      "entity": "潮汐系统",
+      "version": "",
+      "year": null,
+      "fields": {},
+      "overrides": {},
+      "permissions": [
+        "public"
+      ]
+    },
+    {
+      "evidence_id": "01-潮汐实时计算系统::s2::u05",
+      "doc_id": "01-潮汐实时计算系统.md",
+      "doc_title": "潮汐实时计算系统",
+      "doc_sha256": "1a6da8af7701d58f",
+      "section": "设计与研发",
+      "unit_type": "sentence",
+      "raw_text": "可以说，潮汐今天的架构形态很大程度上体现了沈墨的设计理念。",
+      "compact_text": "潮汐实时计算系统(设计与研发): 可以说，潮汐今天的架构形态很大程度上体现了沈墨的设计理念。",
+      "line_start": 9,
+      "line_end": 9,
+      "byte_start": 415,
+      "byte_end": 502,
+      "text_sha256": "773d8d9c2010",
+      "entity": "潮汐系统",
+      "version": "",
+      "year": null,
+      "fields": {},
+      "overrides": {},
+      "permissions": [
+        "public"
+      ]
+    },
+    {
+      "evidence_id": "01-潮汐实时计算系统::s2::u06",
+      "doc_id": "01-潮汐实时计算系统.md",
+      "doc_title": "潮汐实时计算系统",
+      "doc_sha256": "1a6da8af7701d58f",
+      "section": "设计与研发",
+      "unit_type": "sentence",
+      "raw_text": "在沈墨的带领下，潮汐团队用了两年时间完成了从原型到生产系统的演进。",
+      "compact_text": "潮汐实时计算系统(设计与研发): 在沈墨的带领下，潮汐团队用了两年时间完成了从原型到生产系统的演进。",
+      "line_start": 11,
+      "line_end": 11,
+      "byte_start": 504,
+      "byte_end": 603,
+      "text_sha256": "2136c7880c0c",
+      "entity": "潮汐系统",
+      "version": "",
+      "year": null,
+      "fields": {
+        "演进耗时": "两年"
+      },
+      "overrides": {},
+      "permissions": [
+        "public"
+      ]
+    },
+    {
+      "evidence_id": "02-沈墨::s1::u01",
+      "doc_id": "02-沈墨.md",
+      "doc_title": "沈墨",
+      "doc_sha256": "04a6c8e17179bd97",
+      "section": "人物简介",
+      "unit_type": "sentence",
+      "raw_text": "沈墨是一位资深的分布式系统架构师，长期从事高并发数据处理系统的设计工作，在业界以严谨的工程风格著称。",
+      "compact_text": "沈墨(人物简介): 沈墨是一位资深的分布式系统架构师，长期从事高并发数据处理系统的设计工作，在业界以严谨的工程风格著称。",
+      "line_start": 5,
+      "line_end": 5,
+      "byte_start": 27,
+      "byte_end": 177,
+      "text_sha256": "0065c4a22374",
+      "entity": "沈墨",
+      "version": "",
+      "year": null,
+      "fields": {},
+      "overrides": {},
+      "permissions": [
+        "public"
+      ]
+    },
+    {
+      "evidence_id": "02-沈墨::s2::u02",
+      "doc_id": "02-沈墨.md",
+      "doc_title": "沈墨",
+      "doc_sha256": "04a6c8e17179bd97",
+      "section": "职业经历",
+      "unit_type": "sentence",
+      "raw_text": "沈墨目前任职于岚图研究院，担任首席架构师。",
+      "compact_text": "沈墨(职业经历): 沈墨目前任职于岚图研究院，担任首席架构师。",
+      "line_start": 9,
+      "line_end": 9,
+      "byte_start": 196,
+      "byte_end": 259,
+      "text_sha256": "ecbf8425fece",
+      "entity": "沈墨",
+      "version": "",
+      "year": null,
+      "fields": {
+        "任职机构": "岚图研究院",
+        "职务": "首席架构师"
+      },
+      "overrides": {},
+      "permissions": [
+        "public"
+      ]
+    },
+    {
+      "evidence_id": "02-沈墨::s2::u03",
+      "doc_id": "02-沈墨.md",
+      "doc_title": "沈墨",
+      "doc_sha256": "04a6c8e17179bd97",
+      "section": "职业经历",
+      "unit_type": "sentence",
+      "raw_text": "他所主导的多个实时计算项目，都是在岚图研究院期间完成的。",
+      "compact_text": "沈墨(职业经历): 他所主导的多个实时计算项目，都是在岚图研究院期间完成的。",
+      "line_start": 9,
+      "line_end": 9,
+      "byte_start": 259,
+      "byte_end": 343,
+      "text_sha256": "b90aeed538ee",
+      "entity": "沈墨",
+      "version": "",
+      "year": null,
+      "fields": {},
+      "overrides": {},
+      "permissions": [
+        "public"
+      ]
+    },
+    {
+      "evidence_id": "02-沈墨::s2::u04",
+      "doc_id": "02-沈墨.md",
+      "doc_title": "沈墨",
+      "doc_sha256": "04a6c8e17179bd97",
+      "section": "职业经历",
+      "unit_type": "sentence",
+      "raw_text": "加入岚图研究院之前，他曾在多家科技公司担任技术负责人。",
+      "compact_text": "沈墨(职业经历): 加入岚图研究院之前，他曾在多家科技公司担任技术负责人。",
+      "line_start": 9,
+      "line_end": 9,
+      "byte_start": 343,
+      "byte_end": 424,
+      "text_sha256": "ab0086488295",
+      "entity": "沈墨",
+      "version": "",
+      "year": null,
+      "fields": {},
+      "overrides": {},
+      "permissions": [
+        "public"
+      ]
+    },
+    {
+      "evidence_id": "02-沈墨::s2::u05",
+      "doc_id": "02-沈墨.md",
+      "doc_title": "沈墨",
+      "doc_sha256": "04a6c8e17179bd97",
+      "section": "职业经历",
+      "unit_type": "sentence",
+      "raw_text": "在岚图研究院，沈墨还负责培养青年工程师，推动院内的技术标准建设。",
+      "compact_text": "沈墨(职业经历): 在岚图研究院，沈墨还负责培养青年工程师，推动院内的技术标准建设。",
+      "line_start": 11,
+      "line_end": 11,
+      "byte_start": 426,
+      "byte_end": 522,
+      "text_sha256": "e9cf65c40e60",
+      "entity": "沈墨",
+      "version": "",
+      "year": null,
+      "fields": {},
+      "overrides": {},
+      "permissions": [
+        "public"
+      ]
+    },
+    {
+      "evidence_id": "03-岚图研究院::s1::u01",
+      "doc_id": "03-岚图研究院.md",
+      "doc_title": "岚图研究院",
+      "doc_sha256": "7abde86700c7606e",
+      "section": "机构简介",
+      "unit_type": "sentence",
+      "raw_text": "岚图研究院是一家专注于前沿计算技术的独立研究机构，研究方向涵盖分布式系统、数据库内核与人工智能基础设施。",
+      "compact_text": "岚图研究院(机构简介): 岚图研究院是一家专注于前沿计算技术的独立研究机构，研究方向涵盖分布式系统、数据库内核与人工智能基础设施。",
+      "line_start": 5,
+      "line_end": 5,
+      "byte_start": 36,
+      "byte_end": 192,
+      "text_sha256": "ab1440d038fc",
+      "entity": "岚图研究院",
+      "version": "",
+      "year": null,
+      "fields": {},
+      "overrides": {},
+      "permissions": [
+        "public"
+      ]
+    },
+    {
+      "evidence_id": "03-岚图研究院::s2::u02",
+      "doc_id": "03-岚图研究院.md",
+      "doc_title": "岚图研究院",
+      "doc_sha256": "7abde86700c7606e",
+      "section": "历史沿革",
+      "unit_type": "sentence",
+      "raw_text": "岚图研究院由计算机科学家韩知微于二〇一五年创办。",
+      "compact_text": "岚图研究院(历史沿革): 岚图研究院由计算机科学家韩知微于二〇一五年创办。",
+      "line_start": 9,
+      "line_end": 9,
+      "byte_start": 211,
+      "byte_end": 283,
+      "text_sha256": "e37cd7210915",
+      "entity": "岚图研究院",
+      "version": "",
+      "year": null,
+      "fields": {
+        "创办人": "韩知微",
+        "创办年份": "2015"
+      },
+      "overrides": {},
+      "permissions": [
+        "public"
+      ]
+    },
+    {
+      "evidence_id": "03-岚图研究院::s2::u03",
+      "doc_id": "03-岚图研究院.md",
+      "doc_title": "岚图研究院",
+      "doc_sha256": "7abde86700c7606e",
+      "section": "历史沿革",
+      "unit_type": "sentence",
+      "raw_text": "韩知微在创办研究院之前，曾长期在高校从事系统结构研究，创办岚图研究院的初衷是打通学术研究与工程落地之间的鸿沟。",
+      "compact_text": "岚图研究院(历史沿革): 韩知微在创办研究院之前，曾长期在高校从事系统结构研究，创办岚图研究院的初衷是打通学术研究与工程落地之间的鸿沟。",
+      "line_start": 9,
+      "line_end": 9,
+      "byte_start": 283,
+      "byte_end": 448,
+      "text_sha256": "05f516f07e02",
+      "entity": "岚图研究院",
+      "version": "",
+      "year": null,
+      "fields": {},
+      "overrides": {},
+      "permissions": [
+        "public"
+      ]
+    },
+    {
+      "evidence_id": "03-岚图研究院::s2::u04",
+      "doc_id": "03-岚图研究院.md",
+      "doc_title": "岚图研究院",
+      "doc_sha256": "7abde86700c7606e",
+      "section": "历史沿革",
+      "unit_type": "sentence",
+      "raw_text": "如今岚图研究院已发展成为国内颇具影响力的计算技术研究机构，吸引了大量顶尖工程人才加入。",
+      "compact_text": "岚图研究院(历史沿革): 如今岚图研究院已发展成为国内颇具影响力的计算技术研究机构，吸引了大量顶尖工程人才加入。",
+      "line_start": 11,
+      "line_end": 11,
+      "byte_start": 450,
+      "byte_end": 579,
+      "text_sha256": "1f0bb3f5e501",
+      "entity": "岚图研究院",
+      "version": "",
+      "year": null,
+      "fields": {},
+      "overrides": {},
+      "permissions": [
+        "public"
+      ]
+    },
+    {
+      "evidence_id": "04-潮汐系统技术参数手册::s0::u01",
+      "doc_id": "04-潮汐系统技术参数手册.md",
+      "doc_title": "潮汐系统技术参数手册",
+      "doc_sha256": "c204f02038c35385",
+      "section": "文档概览",
+      "unit_type": "sentence",
+      "raw_text": "适用版本：v2.0。",
+      "compact_text": "潮汐系统技术参数手册(文档概览): 适用版本：v2.0。",
+      "line_start": 3,
+      "line_end": 3,
+      "byte_start": 34,
+      "byte_end": 56,
+      "text_sha256": "ac5962514251",
+      "entity": "潮汐系统",
+      "version": "v2.0",
+      "year": null,
+      "fields": {},
+      "overrides": {},
+      "permissions": [
+        "public"
+      ]
+    },
+    {
+      "evidence_id": "04-潮汐系统技术参数手册::s0::u02",
+      "doc_id": "04-潮汐系统技术参数手册.md",
+      "doc_title": "潮汐系统技术参数手册",
+      "doc_sha256": "c204f02038c35385",
+      "section": "文档概览",
+      "unit_type": "sentence",
+      "raw_text": "本手册于 2024 年 1 月修订。",
+      "compact_text": "潮汐系统技术参数手册(文档概览): 本手册于 2024 年 1 月修订。",
+      "line_start": 3,
+      "line_end": 3,
+      "byte_start": 56,
+      "byte_end": 92,
+      "text_sha256": "d3d74fda06fa",
+      "entity": "潮汐系统",
+      "version": "v2.0",
+      "year": null,
+      "fields": {},
+      "overrides": {},
+      "permissions": [
+        "public"
+      ]
+    },
+    {
+      "evidence_id": "04-潮汐系统技术参数手册::s1::u03",
+      "doc_id": "04-潮汐系统技术参数手册.md",
+      "doc_title": "潮汐系统技术参数手册",
+      "doc_sha256": "c204f02038c35385",
+      "section": "1 概述",
+      "unit_type": "sentence",
+      "raw_text": "本手册汇总潮汐系统各正式版本的核心性能参数、部署要求与默认配置，供运维与集成人员查阅。",
+      "compact_text": "潮汐系统技术参数手册(1 概述): 本手册汇总潮汐系统各正式版本的核心性能参数、部署要求与默认配置，供运维与集成人员查阅。",
+      "line_start": 7,
+      "line_end": 7,
+      "byte_start": 107,
+      "byte_end": 236,
+      "text_sha256": "3da179cde12c",
+      "entity": "潮汐系统",
+      "version": "v2.0",
+      "year": null,
+      "fields": {},
+      "overrides": {},
+      "permissions": [
+        "public"
+      ]
+    },
+    {
+      "evidence_id": "04-潮汐系统技术参数手册::s1::u04",
+      "doc_id": "04-潮汐系统技术参数手册.md",
+      "doc_title": "潮汐系统技术参数手册",
+      "doc_sha256": "c204f02038c35385",
+      "section": "1 概述",
+      "unit_type": "sentence",
+      "raw_text": "参数均在标准测试环境下测得，实际表现受硬件与数据特征影响。",
+      "compact_text": "潮汐系统技术参数手册(1 概述): 参数均在标准测试环境下测得，实际表现受硬件与数据特征影响。",
+      "line_start": 7,
+      "line_end": 7,
+      "byte_start": 236,
+      "byte_end": 323,
+      "text_sha256": "b215d25be9f1",
+      "entity": "潮汐系统",
+      "version": "v2.0",
+      "year": null,
+      "fields": {},
+      "overrides": {},
+      "permissions": [
+        "public"
+      ]
+    },
+    {
+      "evidence_id": "04-潮汐系统技术参数手册::s2::u05",
+      "doc_id": "04-潮汐系统技术参数手册.md",
+      "doc_title": "潮汐系统技术参数手册",
+      "doc_sha256": "c204f02038c35385",
+      "section": "2 版本参数",
+      "unit_type": "table_row",
+      "raw_text": "| v1.0 | 2021-11-02 | 30 万条/秒 | 120 ms | 32 |",
+      "compact_text": "潮汐系统(2 版本参数): 版本=v1.0，发布日期=2021-11-02，单节点峰值吞吐=30 万条/秒，P99 延迟=120 ms，最大集群节点数=32",
+      "line_start": 13,
+      "line_end": 13,
+      "byte_start": 453,
+      "byte_end": 505,
+      "text_sha256": "5314873a6cec",
+      "entity": "潮汐系统",
+      "version": "v1.0",
+      "year": null,
+      "fields": {
+        "版本": "v1.0",
+        "发布日期": "2021-11-02",
+        "单节点峰值吞吐": "30 万条/秒",
+        "P99 延迟": "120 ms",
+        "最大集群节点数": "32"
+      },
+      "overrides": {},
+      "permissions": [
+        "public"
+      ]
+    },
+    {
+      "evidence_id": "04-潮汐系统技术参数手册::s2::u06",
+      "doc_id": "04-潮汐系统技术参数手册.md",
+      "doc_title": "潮汐系统技术参数手册",
+      "doc_sha256": "c204f02038c35385",
+      "section": "2 版本参数",
+      "unit_type": "table_row",
+      "raw_text": "| v2.0 | 2023-06-15 | 80 万条/秒 | 45 ms | 128 |",
+      "compact_text": "潮汐系统(2 版本参数): 版本=v2.0，发布日期=2023-06-15，单节点峰值吞吐=80 万条/秒，P99 延迟=45 ms，最大集群节点数=128",
+      "line_start": 14,
+      "line_end": 14,
+      "byte_start": 505,
+      "byte_end": 557,
+      "text_sha256": "c8f058cfb354",
+      "entity": "潮汐系统",
+      "version": "v2.0",
+      "year": null,
+      "fields": {
+        "版本": "v2.0",
+        "发布日期": "2023-06-15",
+        "单节点峰值吞吐": "80 万条/秒",
+        "P99 延迟": "45 ms",
+        "最大集群节点数": "128"
+      },
+      "overrides": {},
+      "permissions": [
+        "public"
+      ]
+    },
+    {
+      "evidence_id": "04-潮汐系统技术参数手册::s2::u07",
+      "doc_id": "04-潮汐系统技术参数手册.md",
+      "doc_title": "潮汐系统技术参数手册",
+      "doc_sha256": "c204f02038c35385",
+      "section": "2 版本参数",
+      "unit_type": "sentence",
+      "raw_text": "v2.0 重写了调度引擎，并引入了基于水位线的乱序事件处理机制。",
+      "compact_text": "潮汐系统技术参数手册(2 版本参数): v2.0 重写了调度引擎，并引入了基于水位线的乱序事件处理机制。",
+      "line_start": 16,
+      "line_end": 16,
+      "byte_start": 558,
+      "byte_end": 644,
+      "text_sha256": "376da57d63c2",
+      "entity": "潮汐系统",
+      "version": "v2.0",
+      "year": null,
+      "fields": {},
+      "overrides": {},
+      "permissions": [
+        "public"
+      ]
+    },
+    {
+      "evidence_id": "04-潮汐系统技术参数手册::s3::u08",
+      "doc_id": "04-潮汐系统技术参数手册.md",
+      "doc_title": "潮汐系统技术参数手册",
+      "doc_sha256": "c204f02038c35385",
+      "section": "3 部署要求",
+      "unit_type": "sentence",
+      "raw_text": "单个计算节点建议配置 16 核处理器与 64 GB 内存。",
+      "compact_text": "潮汐系统技术参数手册(3 部署要求): 单个计算节点建议配置 16 核处理器与 64 GB 内存。",
+      "line_start": 20,
+      "line_end": 20,
+      "byte_start": 665,
+      "byte_end": 730,
+      "text_sha256": "b7ba07c02001",
+      "entity": "潮汐系统",
+      "version": "v2.0",
+      "year": null,
+      "fields": {},
+      "overrides": {},
+      "permissions": [
+        "public"
+      ]
+    },
+    {
+      "evidence_id": "04-潮汐系统技术参数手册::s3::u09",
+      "doc_id": "04-潮汐系统技术参数手册.md",
+      "doc_title": "潮汐系统技术参数手册",
+      "doc_sha256": "c204f02038c35385",
+      "section": "3 部署要求",
+      "unit_type": "sentence",
+      "raw_text": "集群规模超过 64 个节点时，建议将元数据服务独立部署。",
+      "compact_text": "潮汐系统技术参数手册(3 部署要求): 集群规模超过 64 个节点时，建议将元数据服务独立部署。",
+      "line_start": 20,
+      "line_end": 20,
+      "byte_start": 730,
+      "byte_end": 806,
+      "text_sha256": "909fdf24e150",
+      "entity": "潮汐系统",
+      "version": "v2.0",
+      "year": null,
+      "fields": {},
+      "overrides": {},
+      "permissions": [
+        "public"
+      ]
+    },
+    {
+      "evidence_id": "04-潮汐系统技术参数手册::s4::u10",
+      "doc_id": "04-潮汐系统技术参数手册.md",
+      "doc_title": "潮汐系统技术参数手册",
+      "doc_sha256": "c204f02038c35385",
+      "section": "4 运维建议",
+      "unit_type": "sentence",
+      "raw_text": "建议为每个集群配置至少三个元数据副本，并定期备份检查点目录。",
+      "compact_text": "潮汐系统技术参数手册(4 运维建议): 建议为每个集群配置至少三个元数据副本，并定期备份检查点目录。",
+      "line_start": 24,
+      "line_end": 24,
+      "byte_start": 827,
+      "byte_end": 917,
+      "text_sha256": "cb7b6fc4188d",
+      "entity": "潮汐系统",
+      "version": "v2.0",
+      "year": null,
+      "fields": {},
+      "overrides": {},
+      "permissions": [
+        "public"
+      ]
+    },
+    {
+      "evidence_id": "04-潮汐系统技术参数手册::s4::u11",
+      "doc_id": "04-潮汐系统技术参数手册.md",
+      "doc_title": "潮汐系统技术参数手册",
+      "doc_sha256": "c204f02038c35385",
+      "section": "4 运维建议",
+      "unit_type": "sentence",
+      "raw_text": "升级前应先在预发环境验证作业兼容性。",
+      "compact_text": "潮汐系统技术参数手册(4 运维建议): 升级前应先在预发环境验证作业兼容性。",
+      "line_start": 24,
+      "line_end": 24,
+      "byte_start": 917,
+      "byte_end": 971,
+      "text_sha256": "1cd418b3662b",
+      "entity": "潮汐系统",
+      "version": "v2.0",
+      "year": null,
+      "fields": {},
+      "overrides": {},
+      "permissions": [
+        "public"
+      ]
+    },
+    {
+      "evidence_id": "04-潮汐系统技术参数手册::s5::u12",
+      "doc_id": "04-潮汐系统技术参数手册.md",
+      "doc_title": "潮汐系统技术参数手册",
+      "doc_sha256": "c204f02038c35385",
+      "section": "附录 A 默认端口",
+      "unit_type": "kv_table_row",
+      "raw_text": "| 管理端口 | 9300 |",
+      "compact_text": "潮汐系统 v2.0 管理端口: 9300",
+      "line_start": 30,
+      "line_end": 30,
+      "byte_start": 1035,
+      "byte_end": 1059,
+      "text_sha256": "cb888e5eb6bd",
+      "entity": "潮汐系统",
+      "version": "v2.0",
+      "year": null,
+      "fields": {
+        "管理端口": "9300",
+        "_table_key": "管理端口",
+        "_table_val": "9300"
+      },
+      "overrides": {},
+      "permissions": [
+        "public"
+      ]
+    },
+    {
+      "evidence_id": "04-潮汐系统技术参数手册::s5::u13",
+      "doc_id": "04-潮汐系统技术参数手册.md",
+      "doc_title": "潮汐系统技术参数手册",
+      "doc_sha256": "c204f02038c35385",
+      "section": "附录 A 默认端口",
+      "unit_type": "kv_table_row",
+      "raw_text": "| 数据接入端口 | 9200 |",
+      "compact_text": "潮汐系统 v2.0 数据接入端口: 9200",
+      "line_start": 31,
+      "line_end": 31,
+      "byte_start": 1059,
+      "byte_end": 1089,
+      "text_sha256": "a25aa7d0fd51",
+      "entity": "潮汐系统",
+      "version": "v2.0",
+      "year": null,
+      "fields": {
+        "数据接入端口": "9200",
+        "_table_key": "数据接入端口",
+        "_table_val": "9200"
+      },
+      "overrides": {},
+      "permissions": [
+        "public"
+      ]
+    },
+    {
+      "evidence_id": "04-潮汐系统技术参数手册::s6::u14",
+      "doc_id": "04-潮汐系统技术参数手册.md",
+      "doc_title": "潮汐系统技术参数手册",
+      "doc_sha256": "c204f02038c35385",
+      "section": "附录 B 监控",
+      "unit_type": "sentence",
+      "raw_text": "潮汐系统通过 Prometheus 格式暴露运行指标，默认的监控指标端口为 9091。",
+      "compact_text": "潮汐系统技术参数手册(附录 B 监控): 潮汐系统通过 Prometheus 格式暴露运行指标，默认的监控指标端口为 9091。",
+      "line_start": 35,
+      "line_end": 35,
+      "byte_start": 1110,
+      "byte_end": 1205,
+      "text_sha256": "5fda8af34078",
+      "entity": "潮汐系统",
+      "version": "v2.0",
+      "year": null,
+      "fields": {
+        "监控指标端口": "9091"
+      },
+      "overrides": {},
+      "permissions": [
+        "public"
+      ]
+    },
+    {
+      "evidence_id": "04-潮汐系统技术参数手册::s6::u15",
+      "doc_id": "04-潮汐系统技术参数手册.md",
+      "doc_title": "潮汐系统技术参数手册",
+      "doc_sha256": "c204f02038c35385",
+      "section": "附录 B 监控",
+      "unit_type": "sentence",
+      "raw_text": "指标包括吞吐、延迟分位数与背压状态。",
+      "compact_text": "潮汐系统技术参数手册(附录 B 监控): 指标包括吞吐、延迟分位数与背压状态。",
+      "line_start": 35,
+      "line_end": 35,
+      "byte_start": 1205,
+      "byte_end": 1259,
+      "text_sha256": "40c7252794f8",
+      "entity": "潮汐系统",
+      "version": "v2.0",
+      "year": null,
+      "fields": {},
+      "overrides": {},
+      "permissions": [
+        "public"
+      ]
+    },
+    {
+      "evidence_id": "05-潮汐v3.0发布公告::s0::u01",
+      "doc_id": "05-潮汐v3.0发布公告.md",
+      "doc_title": "潮汐 v3.0 正式发布",
+      "doc_sha256": "60ec1f0f2a084ede",
+      "section": "文档概览",
+      "unit_type": "sentence",
+      "raw_text": "发布日期：2025 年 3 月 18 日",
+      "compact_text": "潮汐 v3.0 正式发布(文档概览): 发布日期：2025 年 3 月 18 日",
+      "line_start": 3,
+      "line_end": 3,
+      "byte_start": 28,
+      "byte_end": 64,
+      "text_sha256": "837fc33944a5",
+      "entity": "潮汐系统",
+      "version": "v3.0",
+      "year": null,
+      "fields": {
+        "发布日期": "2025 年 3 月 18 日"
+      },
+      "overrides": {},
+      "permissions": [
+        "public"
+      ]
+    },
+    {
+      "evidence_id": "05-潮汐v3.0发布公告::s1::u02",
+      "doc_id": "05-潮汐v3.0发布公告.md",
+      "doc_title": "潮汐 v3.0 正式发布",
+      "doc_sha256": "60ec1f0f2a084ede",
+      "section": "主要变化",
+      "unit_type": "sentence",
+      "raw_text": "潮汐 v3.0 对执行引擎进行了全面优化，在吞吐与延迟两方面均有明显提升。",
+      "compact_text": "潮汐 v3.0 正式发布(主要变化): 潮汐 v3.0 对执行引擎进行了全面优化，在吞吐与延迟两方面均有明显提升。",
+      "line_start": 7,
+      "line_end": 7,
+      "byte_start": 83,
+      "byte_end": 182,
+      "text_sha256": "9ab637e4b0ce",
+      "entity": "潮汐系统",
+      "version": "v3.0",
+      "year": null,
+      "fields": {},
+      "overrides": {},
+      "permissions": [
+        "public"
+      ]
+    },
+    {
+      "evidence_id": "05-潮汐v3.0发布公告::s1::u03",
+      "doc_id": "05-潮汐v3.0发布公告.md",
+      "doc_title": "潮汐 v3.0 正式发布",
+      "doc_sha256": "60ec1f0f2a084ede",
+      "section": "主要变化",
+      "unit_type": "sentence",
+      "raw_text": "新版本支持更大规模的集群部署，适合跨机房的数据流处理场景。",
+      "compact_text": "潮汐 v3.0 正式发布(主要变化): 新版本支持更大规模的集群部署，适合跨机房的数据流处理场景。",
+      "line_start": 7,
+      "line_end": 7,
+      "byte_start": 182,
+      "byte_end": 269,
+      "text_sha256": "1a62ffe83fc6",
+      "entity": "潮汐系统",
+      "version": "v3.0",
+      "year": null,
+      "fields": {},
+      "overrides": {},
+      "permissions": [
+        "public"
+      ]
+    },
+    {
+      "evidence_id": "05-潮汐v3.0发布公告::s1::u04",
+      "doc_id": "05-潮汐v3.0发布公告.md",
+      "doc_title": "潮汐 v3.0 正式发布",
+      "doc_sha256": "60ec1f0f2a084ede",
+      "section": "主要变化",
+      "unit_type": "kv_table_row",
+      "raw_text": "| 单节点峰值吞吐 | 120 万条/秒 |",
+      "compact_text": "潮汐系统 v3.0 单节点峰值吞吐: 120 万条/秒",
+      "line_start": 11,
+      "line_end": 11,
+      "byte_start": 299,
+      "byte_end": 342,
+      "text_sha256": "379dc71bfda4",
+      "entity": "潮汐系统",
+      "version": "v3.0",
+      "year": null,
+      "fields": {
+        "单节点峰值吞吐": "120 万条/秒",
+        "_table_key": "单节点峰值吞吐",
+        "_table_val": "120 万条/秒"
+      },
+      "overrides": {},
+      "permissions": [
+        "public"
+      ]
+    },
+    {
+      "evidence_id": "05-潮汐v3.0发布公告::s1::u05",
+      "doc_id": "05-潮汐v3.0发布公告.md",
+      "doc_title": "潮汐 v3.0 正式发布",
+      "doc_sha256": "60ec1f0f2a084ede",
+      "section": "主要变化",
+      "unit_type": "kv_table_row",
+      "raw_text": "| P99 延迟 | 18 ms |",
+      "compact_text": "潮汐系统 v3.0 P99 延迟: 18 ms",
+      "line_start": 12,
+      "line_end": 12,
+      "byte_start": 342,
+      "byte_end": 365,
+      "text_sha256": "730652cd0723",
+      "entity": "潮汐系统",
+      "version": "v3.0",
+      "year": null,
+      "fields": {
+        "P99 延迟": "18 ms",
+        "_table_key": "P99 延迟",
+        "_table_val": "18 ms"
+      },
+      "overrides": {},
+      "permissions": [
+        "public"
+      ]
+    },
+    {
+      "evidence_id": "05-潮汐v3.0发布公告::s1::u06",
+      "doc_id": "05-潮汐v3.0发布公告.md",
+      "doc_title": "潮汐 v3.0 正式发布",
+      "doc_sha256": "60ec1f0f2a084ede",
+      "section": "主要变化",
+      "unit_type": "kv_table_row",
+      "raw_text": "| 最大集群节点数 | 512 |",
+      "compact_text": "潮汐系统 v3.0 最大集群节点数: 512",
+      "line_start": 13,
+      "line_end": 13,
+      "byte_start": 365,
+      "byte_end": 397,
+      "text_sha256": "26cc2304128e",
+      "entity": "潮汐系统",
+      "version": "v3.0",
+      "year": null,
+      "fields": {
+        "最大集群节点数": "512",
+        "_table_key": "最大集群节点数",
+        "_table_val": "512"
+      },
+      "overrides": {},
+      "permissions": [
+        "public"
+      ]
+    },
+    {
+      "evidence_id": "05-潮汐v3.0发布公告::s2::u07",
+      "doc_id": "05-潮汐v3.0发布公告.md",
+      "doc_title": "潮汐 v3.0 正式发布",
+      "doc_sha256": "60ec1f0f2a084ede",
+      "section": "配置变更",
+      "unit_type": "sentence",
+      "raw_text": "自 v3.0 起，默认管理端口由 9300 调整为 9400，以避开常见搜索引擎服务占用的端口段。",
+      "compact_text": "潮汐 v3.0 正式发布(配置变更): 自 v3.0 起，默认管理端口由 9300 调整为 9400，以避开常见搜索引擎服务占用的端口段。",
+      "line_start": 17,
+      "line_end": 17,
+      "byte_start": 415,
+      "byte_end": 528,
+      "text_sha256": "fc8fa6a5c950",
+      "entity": "潮汐系统",
+      "version": "v3.0",
+      "year": null,
+      "fields": {
+        "管理端口": "9400"
+      },
+      "overrides": {
+        "field": "管理端口",
+        "old_val": "9300",
+        "new_val": "9400",
+        "since_version": "v3.0"
+      },
+      "permissions": [
+        "public"
+      ]
+    },
+    {
+      "evidence_id": "05-潮汐v3.0发布公告::s2::u08",
+      "doc_id": "05-潮汐v3.0发布公告.md",
+      "doc_title": "潮汐 v3.0 正式发布",
+      "doc_sha256": "60ec1f0f2a084ede",
+      "section": "配置变更",
+      "unit_type": "sentence",
+      "raw_text": "其余默认端口保持不变。",
+      "compact_text": "潮汐 v3.0 正式发布(配置变更): 其余默认端口保持不变。",
+      "line_start": 17,
+      "line_end": 17,
+      "byte_start": 528,
+      "byte_end": 561,
+      "text_sha256": "641d7191c169",
+      "entity": "潮汐系统",
+      "version": "v3.0",
+      "year": null,
+      "fields": {},
+      "overrides": {},
+      "permissions": [
+        "public"
+      ]
+    },
+    {
+      "evidence_id": "05-潮汐v3.0发布公告::s2::u09",
+      "doc_id": "05-潮汐v3.0发布公告.md",
+      "doc_title": "潮汐 v3.0 正式发布",
+      "doc_sha256": "60ec1f0f2a084ede",
+      "section": "配置变更",
+      "unit_type": "sentence",
+      "raw_text": "旧版文档中关于管理端口的说明，以本公告为准。",
+      "compact_text": "潮汐 v3.0 正式发布(配置变更): 旧版文档中关于管理端口的说明，以本公告为准。",
+      "line_start": 17,
+      "line_end": 17,
+      "byte_start": 561,
+      "byte_end": 627,
+      "text_sha256": "9cbe23f43896",
+      "entity": "潮汐系统",
+      "version": "v3.0",
+      "year": null,
+      "fields": {},
+      "overrides": {},
+      "permissions": [
+        "public"
+      ]
+    },
+    {
+      "evidence_id": "05-潮汐v3.0发布公告::s3::u10",
+      "doc_id": "05-潮汐v3.0发布公告.md",
+      "doc_title": "潮汐 v3.0 正式发布",
+      "doc_sha256": "60ec1f0f2a084ede",
+      "section": "版本维护",
+      "unit_type": "sentence",
+      "raw_text": "v1.0 将在 v3.0 发布满 12 个月后停止维护，届时将不再提供安全补丁。",
+      "compact_text": "潮汐 v3.0 正式发布(版本维护): v1.0 将在 v3.0 发布满 12 个月后停止维护，届时将不再提供安全补丁。",
+      "line_start": 21,
+      "line_end": 21,
+      "byte_start": 646,
+      "byte_end": 736,
+      "text_sha256": "74cb177ac789",
+      "entity": "潮汐系统",
+      "version": "v1.0",
+      "year": null,
+      "fields": {
+        "停止维护目标版本": "v1.0",
+        "停止维护基准版本": "v3.0",
+        "停止维护偏移月数": "12"
+      },
+      "overrides": {},
+      "permissions": [
+        "public"
+      ]
+    },
+    {
+      "evidence_id": "05-潮汐v3.0发布公告::s3::u11",
+      "doc_id": "05-潮汐v3.0发布公告.md",
+      "doc_title": "潮汐 v3.0 正式发布",
+      "doc_sha256": "60ec1f0f2a084ede",
+      "section": "版本维护",
+      "unit_type": "sentence",
+      "raw_text": "建议仍在使用 v1.0 的用户尽早规划升级。",
+      "compact_text": "潮汐 v3.0 正式发布(版本维护): 建议仍在使用 v1.0 的用户尽早规划升级。",
+      "line_start": 21,
+      "line_end": 21,
+      "byte_start": 736,
+      "byte_end": 790,
+      "text_sha256": "9b2a502a6ca1",
+      "entity": "潮汐系统",
+      "version": "v1.0",
+      "year": null,
+      "fields": {},
+      "overrides": {},
+      "permissions": [
+        "public"
+      ]
+    },
+    {
+      "evidence_id": "06-岚图研究院2024年度报告::s1::u01",
+      "doc_id": "06-岚图研究院2024年度报告.md",
+      "doc_title": "岚图研究院 2024 年度报告",
+      "doc_sha256": "99f40745b26e02f1",
+      "section": "年度概况",
+      "unit_type": "sentence",
+      "raw_text": "2024 年，岚图研究院继续围绕分布式系统、数据库内核与人工智能基础设施三个方向开展研究，研究队伍与项目规模均保持增长。",
+      "compact_text": "岚图研究院 2024 年度报告(年度概况): 2024 年，岚图研究院继续围绕分布式系统、数据库内核与人工智能基础设施三个方向开展研究，研究队伍与项目规模均保持增长。",
+      "line_start": 5,
+      "line_end": 5,
+      "byte_start": 54,
+      "byte_end": 224,
+      "text_sha256": "401b51ca2060",
+      "entity": "岚图研究院",
+      "version": "",
+      "year": null,
+      "fields": {},
+      "overrides": {},
+      "permissions": [
+        "public"
+      ]
+    },
+    {
+      "evidence_id": "06-岚图研究院2024年度报告::s2::u02",
+      "doc_id": "06-岚图研究院2024年度报告.md",
+      "doc_title": "岚图研究院 2024 年度报告",
+      "doc_sha256": "99f40745b26e02f1",
+      "section": "主要数据",
+      "unit_type": "table_row",
+      "raw_text": "| 2023 | 186 人 | 1.8 亿元 | 29 项 |",
+      "compact_text": "岚图研究院(主要数据): 年份=2023，研究人员=186 人，研究经费=1.8 亿元，承担项目=29 项",
+      "line_start": 11,
+      "line_end": 11,
+      "byte_start": 317,
+      "byte_end": 358,
+      "text_sha256": "81a1f1cd0581",
+      "entity": "岚图研究院",
+      "version": "",
+      "year": 2023,
+      "fields": {
+        "年份": "2023",
+        "研究人员": "186 人",
+        "研究经费": "1.8 亿元",
+        "承担项目": "29 项"
+      },
+      "overrides": {},
+      "permissions": [
+        "public"
+      ]
+    },
+    {
+      "evidence_id": "06-岚图研究院2024年度报告::s2::u03",
+      "doc_id": "06-岚图研究院2024年度报告.md",
+      "doc_title": "岚图研究院 2024 年度报告",
+      "doc_sha256": "99f40745b26e02f1",
+      "section": "主要数据",
+      "unit_type": "table_row",
+      "raw_text": "| 2024 | 230 人 | 2.3 亿元 | 37 项 |",
+      "compact_text": "岚图研究院(主要数据): 年份=2024，研究人员=230 人，研究经费=2.3 亿元，承担项目=37 项",
+      "line_start": 12,
+      "line_end": 12,
+      "byte_start": 358,
+      "byte_end": 399,
+      "text_sha256": "d40bcb3b4a94",
+      "entity": "岚图研究院",
+      "version": "",
+      "year": 2024,
+      "fields": {
+        "年份": "2024",
+        "研究人员": "230 人",
+        "研究经费": "2.3 亿元",
+        "承担项目": "37 项"
+      },
+      "overrides": {},
+      "permissions": [
+        "public"
+      ]
+    },
+    {
+      "evidence_id": "06-岚图研究院2024年度报告::s3::u04",
+      "doc_id": "06-岚图研究院2024年度报告.md",
+      "doc_title": "岚图研究院 2024 年度报告",
+      "doc_sha256": "99f40745b26e02f1",
+      "section": "人才培养",
+      "unit_type": "sentence",
+      "raw_text": "研究院全年接收访问学者与实习生共计四十余人，并举办了多期面向青年工程师的系统设计训练营。",
+      "compact_text": "岚图研究院 2024 年度报告(人才培养): 研究院全年接收访问学者与实习生共计四十余人，并举办了多期面向青年工程师的系统设计训练营。",
+      "line_start": 16,
+      "line_end": 16,
+      "byte_start": 417,
+      "byte_end": 549,
+      "text_sha256": "ddccf18d7316",
+      "entity": "岚图研究院",
+      "version": "",
+      "year": null,
+      "fields": {},
+      "overrides": {},
+      "permissions": [
+        "public"
+      ]
+    },
+    {
+      "evidence_id": "07-韩知微::s1::u01",
+      "doc_id": "07-韩知微.md",
+      "doc_title": "韩知微",
+      "doc_sha256": "4fb93de9695014a0",
+      "section": "人物简介",
+      "unit_type": "sentence",
+      "raw_text": "韩知微是一位计算机科学家，研究方向为计算机系统结构与并行计算，是岚图研究院的创办人。",
+      "compact_text": "韩知微(人物简介): 韩知微是一位计算机科学家，研究方向为计算机系统结构与并行计算，是岚图研究院的创办人。",
+      "line_start": 5,
+      "line_end": 5,
+      "byte_start": 30,
+      "byte_end": 156,
+      "text_sha256": "7c7ecd79e808",
+      "entity": "韩知微",
+      "version": "",
+      "year": null,
+      "fields": {},
+      "overrides": {},
+      "permissions": [
+        "public"
+      ]
+    },
+    {
+      "evidence_id": "07-韩知微::s2::u02",
+      "doc_id": "07-韩知微.md",
+      "doc_title": "韩知微",
+      "doc_sha256": "4fb93de9695014a0",
+      "section": "学术经历",
+      "unit_type": "sentence",
+      "raw_text": "在创办岚图研究院之前，韩知微曾在江陵大学计算机系任教十二年，主讲操作系统与体系结构课程，并指导了多届研究生。",
+      "compact_text": "韩知微(学术经历): 在创办岚图研究院之前，韩知微曾在江陵大学计算机系任教十二年，主讲操作系统与体系结构课程，并指导了多届研究生。",
+      "line_start": 9,
+      "line_end": 9,
+      "byte_start": 175,
+      "byte_end": 337,
+      "text_sha256": "0696325b4fa5",
+      "entity": "韩知微",
+      "version": "",
+      "year": null,
+      "fields": {
+        "曾任教大学": "江陵大学"
+      },
+      "overrides": {},
+      "permissions": [
+        "public"
+      ]
+    },
+    {
+      "evidence_id": "07-韩知微::s3::u03",
+      "doc_id": "07-韩知微.md",
+      "doc_title": "韩知微",
+      "doc_sha256": "4fb93de9695014a0",
+      "section": "主要观点",
+      "unit_type": "sentence",
+      "raw_text": "韩知微长期主张系统研究应当以真实负载为出发点，研究成果需要在工程环境中接受检验。",
+      "compact_text": "韩知微(主要观点): 韩知微长期主张系统研究应当以真实负载为出发点，研究成果需要在工程环境中接受检验。",
+      "line_start": 13,
+      "line_end": 13,
+      "byte_start": 356,
+      "byte_end": 476,
+      "text_sha256": "56ca5c9142da",
+      "entity": "韩知微",
+      "version": "",
+      "year": null,
+      "fields": {},
+      "overrides": {},
+      "permissions": [
+        "public"
+      ]
+    }
+  ]
+}

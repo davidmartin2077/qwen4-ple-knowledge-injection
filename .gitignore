@@ -20,8 +20,9 @@ replay.log
 *.bin
 *.pt
 
-# Internal working notes
+# Internal working notes & handoff docs
 GEMINI_HANDOFF.md
+docs/08_ple_evidence_plan.md
 
 # Local OS / editor files
 .DS_Store
