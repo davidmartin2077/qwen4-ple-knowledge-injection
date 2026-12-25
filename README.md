@@ -1,42 +1,44 @@
 # Qwen4 PLE Private Knowledge Injection
 
-**Can we inject stable private knowledge into a frozen 35B LLM by patching only 1–4 KB of its Layer-1 N-gram embedding table — achieving zero context overhead and faster TTFT than RAG?**
+本项目探索在消费级单卡（RTX 4080 SUPER 32 GiB）上，冻结大语言模型主干权重与原始 PLE（Per-Layer Token Embedding / N-gram 条件记忆表），**仅修改目标实体命中的少量表项（单实体约 1.7–2.8 KB）**，将企业或个人的稳定私有知识以可插拔补丁的形式写入 `Qwen4-35B-A3B` 的底层查表空间。
 
-本项目围绕这一核心构想，在单张消费级显卡（RTX 4080 SUPER 32 GiB）上，基于开源量化模型 **`Qwen4-35B-A3B-UD-Q4_K_XL`** 与 **`llama.cpp b13047`**，完成了一套从**机制验证 → 理论物理上界 → 真实场景压力边界 → 零阶写入下界 → PLE 对比 RAG 系统延迟基准**的完整实证研究。
-
----
-
-## 一、核心构想（The Idea）
-
-在实际落地企业或个人私有知识库时，现有两条主流路线各有痛点：
-- **RAG（检索增强生成）**：每次提问都要执行向量检索、重排和长文档预填充（Prefill），对高频查询的稳定知识造成持续的 TTFT 延迟与上下文窗口开销。
-- **LoRA / 全参数微调**：改动稠密主干权重，容易引发灾难性遗忘，且难以做到按实体/按部门的轻量热插拔与隔离。
-
-**Qwen4 / DeepSeek Engram 架构带来了第三种可能**：  
-Qwen4 在第 1 层（`blk.1`）内置了一张超大规模、基于局部 token N-gram 哈希寻址的静态查表记忆——**PLE（Per-Layer Token Embedding，`per_layer_token_embd.weight`，约 1.6 亿行 × 128 维 ≈ 20.5B 参数）**。局部 token 决定确定性行地址，大表常驻 CPU 内存或 NVMe SSD 按需读取，几乎不占显存。
-
-> **我们的设想**：完全冻结 35B 主干权重与原始 1.6 亿行 PLE 大表，仅为每个私有实体（企业内部代号、规章制度、专属术语、人员/档案变更）生成一个 **1–4 KB 的稀疏表项补丁**，按需热挂载到推理引擎中。
-> - **稳定、高频查询的私有知识** → 走 **KB 级 PLE 热补丁**（O(1) 寻址、零上下文占用、零延迟增加、实体级隔离）；
-> - **实时高频变动、需要严格溯源引用或细粒度权限控制的知识** → 仍交给 **外部 RAG**。
+研究目标是在相同知识集上，系统评估这种稀疏表项注入方案的**可行性、泛化边界、多实体隔离性，以及与外部 RAG 系统的端到端延迟与准确率权衡**。
 
 ---
 
-## 二、核心研究结论一览（Executive Summary）
+## 一、研究背景与核心构想
 
-通过 5 组递进式实证实验，我们将“该构想是否可行”拆解为 4 个可证伪的科学问题，结论为 **Conditional GO（架构路线成立，系统收益显著，但写入算法必须放弃黑盒零阶搜索、转向一阶稀疏梯度）**：
+在本地部署企业或个人私有知识库时，常见方案各有局限：
+- **外部 RAG**：每次查询均需执行检索、重排与长上下文预填充（Prefill），对高频访问的稳定知识会引入持续的首字延迟（TTFT）与上下文开销。
+- **稠密权重微调 / LoRA**：直接更新主干参数，模块化程度较低，难以做到按实体独立挂载、回滚与隔离。
 
-| 核心问题 | 实测结论 | 关键实验证据 |
+**Qwen4 的 Layer-1 PLE 架构提供了另一条路径**：  
+`Qwen4-35B-A3B` 在第 1 层（`blk.1`）包含一张约 `1.6 亿行 × 128 维`（约 20.5B 参数）的静态 N-gram 哈希查表 `per_layer_token_embd.weight`，可常驻 CPU 内存或 NVMe SSD 按需读取。由于局部 token 决定确定性行地址，我们提出以下设想：
+
+> 冻结 35B 语言主干与原始 PLE 大表，仅为特定私有实体（内部代号、规章制度、专属术语或更新后的实体事实）训练并保存 **KB 级的稀疏表项增量补丁**，推理时按需热加载到 `llama.cpp` 中。  
+> - **稳定、高频查询的私有知识** → 由稀疏 PLE 补丁承担闭卷调用；  
+> - **实时高频变动、需要出处溯源或细粒度权限控制的知识** → 仍交由外部 RAG。
+
+---
+
+## 二、当前实验进展与阶段性发现
+
+基于原生量化 `Qwen4-35B-A3B-UD-Q4_K_XL`（`llama.cpp b13047`）与 4-bit 主干 `unsloth/Qwen4-35B-A3B-unsloth-bnb-4bit`，我们依次完成了 6 组递进实验：
+
+| 实验 | 验证问题 | 阶段性观测结果 |
 |---|---|---|
-| **1. Qwen4 的实体事实记忆真的住在第 1 层 PLE 里吗？** | **✅ 是（且高度局域化）** | 仅擦除真实实体内部的 **8–56 行 `bigram + trigram` PLE（0.6–4 KB）**，12 个真实实体的续写命中率从 **9/12 暴跌至 0/12**，聊天命中率从 **12/12 跌至 6/12**（实验 1）。 |
-| **2. 只改 1–4 KB PLE 补丁，能否实现跨问法与自由对话泛化？** | **✅ 能（但必须改 Bigram + Trigram）** | 无优化直接写入目标实体的内部 `bigram + trigram` 行（1.1–4.0 KB），全新未见改写续写平均概率从 `0.000` 跃升至 **`0.708`**，严格问答与无提示自由介绍达 **6/6 (100%)**；仅改 trigram 则为 **0/6**（实验 2 & 3）。 |
-| **3. 合并多实体补丁后，相比 RAG 到底有多大收益？** | **✅ 零退化、4.25× TTFT 加速** | 5 个跨领域实体合并补丁仅 **9.00 KB**、**0 哈希碰撞**、**5/5 零精度损失**；在 4080 SUPER 上实测，相比 2,000-token 企业 RAG（未含外部检索与重排耗时），**TTFT 快 4.25×**（`112.6 ms` vs `478.5 ms`）（实验 5）。 |
-| **4. 能否在量化 GGUF 上用黑盒零阶搜索从零写入全新事实？** | **❌ 不可行（遇到高维墙）** | 系统测试了缩放系数搜索、全向量随机搜索、以及 `bigram + trigram` + 逐头真实流形 PCA + 原生范数壳约束 + SPSA（含 `n_probs=2048` 消除截断死区），全新未知事实的留出对话命中均为 **0/4**。**后续必须转向一阶精确梯度反传（Sparse Delta-PLE）**（实验 4 & 5）。 |
+| **实验 1：因果擦除** | 真实实体事实是否依赖 Layer-1 PLE | 仅清零实体内部 trigram 时，12 个真实实体聊天命中保持 `12/12`；同时清零内部 `bigram + trigram`（8–56 行）后，续写命中从 `9/12` 降至 `0/12`，聊天降至 `6/12`。 |
+| **实验 2：原生行移植** | 纯实体内部 PLE 行的跨问法表达上界 | 不做优化直接复制真实实体的内部 `bigram + trigram` 行（1.1–4.0 KB）至同长度虚构实体，6 对样本上全新改写续写平均概率从 `0.000` 升至 `0.708`，聊天与自由介绍均达 `6/6`；仅复制 trigram 为 `0/6`。 |
+| **实验 3：真实场景边界** | 通顺企业词、旧实体覆写与双概念组合的限制 | 中性/同领域词组迁移稳定，但存在 4 条约束：跨域强字面词（如“数据中台”）会产生表层语义对抗；共享前缀 bigram 会轻度影响兄弟实体；高频旧实体主干冗余记忆强；16 个头是整体编码，不支持手工拆头或线性平均拼装双概念。 |
+| **实验 4：零阶黑盒注入** | 量化 GGUF 上能否用零阶搜索从零写入未知事实 | 在 `bigram + trigram` + 逐头 PCA 流形 + 原生范数约束 + SPSA 下，4 条未知新事实的留出聊天命中均为 `0/4`（即使在实验 5C 将 `n_probs` 放宽至 2048 消除截断死区，仍为 `0/4`），说明零阶方法受限于高维样本复杂度。 |
+| **实验 5：共存与延迟对照** | 多实体合并干扰及与上下文 RAG 的推理耗时对比 | 5 个无共享 bigram 实体合并补丁共 `9.00 KB`、`0` 哈希碰撞、`5/5` 续写概率与单实体评测一致；在 4080 SUPER 上（未含检索与重排耗时），相比 2,000-token 上下文输入，PLE 补丁的预填充 TTFT 为 `112.6 ms` vs `478.5 ms`。 |
+| **实验 6：一阶稀疏梯度反传** | 单卡 32 GiB 上用一阶精确梯度从零写入未知事实并回导 `llama.cpp` | 冻结 4-bit 主干，通过本地 GGUF 零内存直读 PLE，仅对目标实体 24–40 行 FP32 增量做 25 步 AdamW 反传（约 3.5 分钟/实体，峰值显存 `29.0 GB`），重编码回 `IQ4_NL` 后热插拔进原生 `llama.cpp`：4 条未知事实合计留出续写 **`16/16`**、留出聊天 **`13/16`**，4 实体合并补丁（`7.88 KB`）无合并退化；但旧实体覆写样本伴随其他属性漂移，仍需后续加入属性保持正则。 |
 
 ---
 
 ## 三、Qwen4 Layer-1 PLE 寻址与注入机制
 
-通过解析 `Qwen4-35B-A3B-UD-Q4_K_XL` 的 GGUF 头部与 `llama.cpp b13047`（`src/models/qwen4exp.cpp`）源码，我们确认了其精确计算图：
+结合 GGUF 元数据与 `llama.cpp b13047`（`src/models/qwen4exp.cpp`）及 `transformers` 的 `Qwen4MoeTextNGramEmbedding` 实现，Layer-1 PLE 的查表与注入流程如下：
 
 ```text
 Input tokens [..., t_{i-2}, t_{i-1}, t_i]
@@ -52,107 +54,101 @@ Input tokens [..., t_{i-2}, t_{i-1}, t_i]
                                        Injected into Layer-1 residual stream
 ```
 
-- **存储格式**：`per_layer_token_embd.weight` 共 `160,003,584` 行 × `128` 维，`IQ4_NL` 量化（每行 4 块 × 18 字节 = **72 字节**，包含 2 字节 FP16 缩放与 16 字节 4-bit 索引）。
-- **核心代码实现**：见 [`src/ple_hash.py`](src/ple_hash.py)（精确哈希寻址）、[`src/iq4_nl.py`](src/iq4_nl.py)（IQ4_NL 编解码与 `ggml-base.dll` 一致性校验）和 [`src/server_patcher.py`](src/server_patcher.py)（临时副本 `mmap` 热补丁与严格回滚）。
+- **量化存储格式**：GGUF 中的 `per_layer_token_embd.weight` 采用 `IQ4_NL` 编码，每行 128 维分为 4 块 × 18 字节（2 字节 FP16 缩放 + 16 字节 4-bit 索引），合计 **72 字节/行**。
+- **核心模块**：[`src/ple_hash.py`](src/ple_hash.py)（精确哈希寻址）、[`src/iq4_nl.py`](src/iq4_nl.py)（IQ4_NL 编解码与 `ggml-base.dll` 核对）、[`src/server_patcher.py`](src/server_patcher.py)（临时副本 `mmap` 热补丁与回滚封装）。
 
 ---
 
-## 四、五大系统实验与核心数据
+## 四、各实验详细结果
 
-### 实验 1：真实实体 PLE 因果擦除（证明事实记忆住在 PLE 里）
+### 实验 1：真实实体 PLE 因果擦除
 脚本：[`experiments/01_causal_ablation.py`](experiments/01_causal_ablation.py) ｜ 数据：[`results/01_causal_ablation/summary.csv`](results/01_causal_ablation/summary.csv)
 
-挑选 12 个跨中英文、跨热门与长尾的真实多 token 实体（`马丘比丘`、`雷克雅未克`、`切尔诺贝利`、`百年孤独`、`马里亚纳海沟`、`奇琴伊察`、`罗塞塔石碑`、`阿达·洛夫莱斯`、`卡拉马佐夫兄弟`、`布基纳法索`、`Alexander Fleming`、`Timbuktu`），依次进行 6 档嵌套消融：
+对 12 个跨中英文、跨热门与长尾的真实多 token 实体（`马丘比丘`、`雷克雅未克`、`切尔诺贝利`、`百年孤独`、`马里亚纳海沟`、`奇琴伊察`、`罗塞塔石碑`、`阿达·洛夫莱斯`、`卡拉马佐夫兄弟`、`布基纳法索`、`Alexander Fleming`、`Timbuktu`）做 6 档消融：
 
-| 消融条件 | Cloze1 命中（平均 P） | Cloze2 命中（平均 P） | Chat 命中 | 关键发现 |
-|---|---:|---:|---:|---|
-| `base`（原模型未修改） | 9/12 (`0.459`) | 10/12 (`0.444`) | 12/12 | 基线 |
-| `zero_int_tri`（仅清零实体内部 trigram） | **8/12 (`0.440`)** | **9/12 (`0.281`)** | **12/12** | **仅动 trigram 几乎不影响记忆！** |
-| **`zero_int_bi_tri`（清零实体内部 bigram+trigram，8–56 行）** | **0/12 (`0.029`)** | **2/12 (`0.028`)** | **6/12** | **雪崩式失忆** |
-| `rand_int_bi_tri`（同头真实随机行替换） | 3/12 (`0.106`) | 3/12 (`0.069`) | 9/12 | 排除“全零向量异常”假象 |
-| `zero_ent_touched`（清零实体内部 + 边界行） | 0/12 (`0.003`) | 1/12 (`0.004`) | 6/12 | 几乎与整句清零持平 |
-| `zero_all_prompt`（清零整句全部 PLE） | 0/12 (`0.002`) | 0/12 (`0.012`) | — | 事实索引高度局域化在实体局部行 |
-
-- **典型现象**：
-  - 仅清零 `马丘比丘` 的 **24 行（1.7 KB）**，模型对 `秘鲁` 的概率从 **`0.911` 归零至 `0.000`**，开始把“比丘”按字面理解成和尚并胡编为“新疆洛浦县古代佛寺”，聊天改答“中国”；
-  - 仅清零 `Alexander Fleming` 的 **16 行 bigram（1.15 KB）**，聊天直接否认该科学家存在（*"there is no notable scientist named Alexander Fleming associated with the discovery of a famous antibiotic"*）；
-  - 仅清零 `百年孤独` 的 **8 行 bigram（576 字节）**，续写将其误认为古代僧人诗集。
+| 消融条件 | Cloze1 命中（平均 P） | Cloze2 命中（平均 P） | Chat 命中 |
+|---|---:|---:|---:|
+| `base`（原模型） | 9/12 (`0.459`) | 10/12 (`0.444`) | 12/12 |
+| `zero_int_tri`（仅清零内部 trigram） | 8/12 (`0.440`) | 9/12 (`0.281`) | 12/12 |
+| `zero_int_bi_tri`（清零内部 bigram+trigram，8–56 行） | 0/12 (`0.029`) | 2/12 (`0.028`) | 6/12 |
+| `rand_int_bi_tri`（同头随机真实行替换） | 3/12 (`0.106`) | 3/12 (`0.069`) | 9/12 |
+| `zero_ent_touched`（清零实体内部 + 边界行） | 0/12 (`0.003`) | 1/12 (`0.004`) | 6/12 |
+| `zero_all_prompt`（清零整句全部 PLE） | 0/12 (`0.002`) | 0/12 (`0.012`) | — |
 
 ---
 
-### 实验 2：原生向量移植上界测试（证明 1–4 KB 补丁足以 100% 跨问法泛化）
+### 实验 2：原生向量移植上界测试
 脚本：[`experiments/02_donor_transplant.py`](experiments/02_donor_transplant.py) ｜ 数据：[`results/02_donor_transplant/summary.csv`](results/02_donor_transplant/summary.csv)
 
-为剥离优化算法误差、直接测量 PLE 架构本身的**理论表达上界**，我们将 6 个真实实体（`奇琴伊察`、`马丘比丘`、`布基纳法索`、`卡拉马佐夫兄弟`、`Timbuktu`、`Alexander Fleming`）的原生 PLE 行，**不做任何优化，直接位置对齐复制到同 token 长度的虚构实体**（如 `泽岚云舟`、`Zelanthor`、`Marcus Vance`），评测 3 组续写（含全新改写）、严格问答和**无任何提示的自由介绍**：
+将 6 个真实实体的原生 PLE 行位置对齐复制到同 token 长度的虚构实体，零优化测试跨问法迁移上界：
 
-| 条件 | Cloze1（平均 P） | Cloze2（平均 P） | Cloze3 全新改写（平均 P） | Chat 严格问答 | Chat 无提示自由介绍 |
+| 条件 | Cloze1（平均 P） | Cloze2（平均 P） | Cloze3 未见改写（平均 P） | Chat 严格问答 | Chat 自由介绍 |
 |---|---:|---:|---:|---:|---:|
-| `base_recipient`（原虚构实体） | 0/6 (`0.000`) | 1/6 (`0.002`) | 0/6 (`0.000`) | 0/6 | 1/6* |
-| `transplant_tri`（仅移植内部 trigram） | **0/6 (`0.000`)** | **1/6 (`0.002`)** | **0/6 (`0.000`)** | **0/6** | 1/6* |
-| **`transplant_bi_tri`（内部 bigram+trigram，1.1–4.0 KB）** | **5/6 (`0.460`)** | **6/6 (`0.363`)** | **5/6 (`0.708`)** | **6/6 (100%)** | **6/6 (100%)** |
+| `base_recipient` | 0/6 (`0.000`) | 1/6 (`0.002`) | 0/6 (`0.000`) | 0/6 | 1/6 |
+| `transplant_tri`（仅内部 trigram） | 0/6 (`0.000`) | 1/6 (`0.002`) | 0/6 (`0.000`) | 0/6 | 1/6 |
+| `transplant_bi_tri`（内部 bigram+trigram，1.1–4.0 KB） | 5/6 (`0.460`) | 6/6 (`0.363`) | 5/6 (`0.708`) | 6/6 | 6/6 |
 | `transplant_bi_tri_2x`（缩放 ×2） | 4/6 (`0.417`) | 6/6 (`0.344`) | 5/6 (`0.651`) | 6/6 | 6/6 |
-| `transplant_with_boundary`（含上下文边界行） | 5/6 (`0.493`) | 5/6 (`0.310`) | 5/6 (`0.618`) | 6/6 | 6/6 |
-
-- **关键突破**：
-  - 仅复制 **40 行（2.88 KB）** 到 `泽岚云舟`，零提示提问“请用一句话简单介绍一下泽岚云舟”，模型直接输出：*“泽岚云舟（Chichén Itzá）是位于墨西哥尤卡坦半岛的一座玛雅文明古城遗址，以其金字塔‘库库尔坎金字塔’最为著名……”*。
-  - **不需要改动任何上下文边界 n-gram**（纯实体内部 `bigram + trigram` 已达到甚至超过带边界版本），也**不需要放大向量范数**（`1×` 原生尺度优于 `2×`）。
-  - 同时彻底证实：**只编辑 trigram（不改 bigram）哪怕给定上帝视角完美向量，跨问法泛化上界也是 `0%`**。
+| `transplant_with_boundary`（含边界行） | 5/6 (`0.493`) | 5/6 (`0.310`) | 5/6 (`0.618`) | 6/6 | 6/6 |
 
 ---
 
-### 实验 3：企业规章、杜撰新实体、旧记忆覆盖与组合性压力测试（摸清 4 条物理红线）
+### 实验 3：企业规章、杜撰新实体、旧记忆覆盖与组合性边界测试
 脚本：[`experiments/03_realistic_stress_test.py`](experiments/03_realistic_stress_test.py) ｜ 数据：[`results/03_realistic_stress_test/raw.json`](results/03_realistic_stress_test/raw.json)
 
-为了检验真实业务场景下（而非语义空白词）的抗压能力，我们构造了 4 组压力测试，总结出纯 PLE 补丁的 **4 条真实物理边界**：
-
-1. **中性/同领域通顺短语效果极佳，但跨域强字面词会对抗**：
-   - 通顺企业规章：`巴塞尔协议 → 青云审批制度`（24 行）聊天从拒答直接命中 `银行业`；`萨班斯法案 → 蓝鲸审计规章`（40 行）自由介绍准确说出 2002 年美国上市公司财务审计法律。
-   - 杜撰通顺 NBA 新球员：`约基奇 → 周明轩`（24 行，Cloze1 P `0.003→0.849`，Chat 命中 `掘金`）；`Stephen Curry → Daniel Mercer`（16 行，Cloze1 P `0.003→0.948`，Chat 命中 `Golden State Warriors`）。
-   - **边界 #1（强字面语义对抗）**：`奇琴伊察 → 北辰数据中台`（40 行）续写概率虽升至 `0.755`，但自由聊天被“数据中台”四个字的表层词嵌入压过，模型仍按字面解释成企业软件产品。
-2. **边界 #2（共享前缀 bigram 串扰）**：
-   - 改写 `泽岚云舟` 的 bigram `泽岚` 时，共享该前缀的兄弟实体 `泽岚飞鸟` 会产生轻微偏移（`P(墨西哥)` 从 `0` 升至 `0.0012`），而无共享 bigram 的对照实体（富士山、埃菲尔铁塔）保持 **100% 零变化**。
-3. **边界 #3（超级顶流旧记忆抗覆盖）**：
-   - 英文 `Anthony Davis`（16 行）直接从 `The Los Angeles Lakers` 翻转为 `Golden State Warriors`；中文 `安东尼·戴维斯`（24 行）旧记忆被打散；但中文超级顶流 `勒布朗·詹姆斯`（40 行）受 35B 主干深层冗余记忆保护纹丝不动。
-4. **边界 #4（16 头是整体联想吸引子，不支持手工拼装）**：
-   - **50/50 拆头**（头 0..3, 8..11 放实体 A，头 4..7, 12..15 放实体 B）导致双概念同时归零（0/2）；
-   - **全 16 头 50/50 线性融合**（见实验 4A）呈现**赢者通吃（Winner-Take-All）**，高频吸引子完全吞掉弱实体。
+- **同领域通顺短语**：`巴塞尔协议 → 青云审批制度`（24 行）、`萨班斯法案 → 蓝鲸审计规章`（40 行）、`约基奇 → 周明轩`（24 行）、`Stephen Curry → Daniel Mercer`（16 行）均在未见问法与对话中成功迁移。
+- **已观测边界**：
+  1. 跨域强字面词（`奇琴伊察 → 北辰数据中台`）在续写中生效（P `0.000 → 0.755`），但自由对话中受表层词“数据中台”牵引；
+  2. 修改共享 bigram（如 `泽岚云舟` 与 `泽岚飞鸟` 共享 `泽岚`）会在兄弟实体上产生轻度输出偏移；
+  3. 仅靠原生行移植无法覆盖中文高频顶流旧记忆（如 `勒布朗·詹姆斯`）；
+  4. 50/50 拆头组合双概念同时失效（0/2），全 16 头 50/50 线性融合表现为强吸引子主导（赢者通吃）。
 
 ---
 
-### 实验 4：从零写入全新未知事实的零阶黑盒极限测试
+### 实验 4：零阶黑盒搜索从零写入测试
 脚本：[`experiments/04_zeroth_order_injection.py`](experiments/04_zeroth_order_injection.py)、[`experiments/trigram_baseline/`](experiments/trigram_baseline/) ｜ 数据：[`results/04_zeroth_order_injection/summary.csv`](results/04_zeroth_order_injection/summary.csv)
 
-在不借助现成实体移植的前提下，我们系统评测了 **3 代递进式零阶黑盒优化方法**：
-
-| 零阶方法 | 编辑范围 | 约束与算法 | 留出续写命中 | 留出聊天命中 | 核心瓶颈 |
-|---|---|---|---:|---:|---|
-| 早期基线 A：缩放系数随机搜索 | 仅 16 行 trigram（64 标量） | 无范数约束，±24× | 0/17 | 0–1/8（低于原模型 5/8） | 仅改 trigram 上界为 0% + 破坏原表征 |
-| 早期基线 B：全向量高斯随机搜索 | 仅 16 行 trigram（2048 维） | 无范数约束（L2 膨胀 **9.1×**） | 0/17 | 2–3/8（低于原模型 5/8） | 高维随机搜索退化为大范数对抗过拟合 |
-| **改进方案：逐头真实流形 PCA-SPSA** | **内部 bigram+trigram（24–40 行）** | 逐头 PCA 降维 + **原生范数壳（`1.06×–1.37×`）** + SPSA 双边估计 + 续写/对话联合目标 | 最高 **2/4**（纯续写） | **0/4**（4 个未知新事实全 0） | 遭遇 `top-k` 截断死区 + 千维零阶样本复杂度墙 |
-
-在 4 条模型完全不知道的全新事实（`《青云数据规范》→ 成都`、`周明轩 → 凯尔特人`、`安东尼·戴维斯 → 奇才`、`勒布朗·詹姆斯 → 76人`）上，进一步在实验 5C 中将 `n_probs` 放宽 20 倍至 **2048** 并用概念暖启动将训练覆盖率拉满到 **`100%`**（完全消除截断死区），120 步 SPSA 在 768 维里仍仅将 `train logp` 从 `-11.38` 推至 `-8.37`，留出聊天依然为 **`0/4`**。
-
-> **结论**：零阶黑盒搜索在千维量化表空间中存在根本的样本复杂度瓶颈，**后续写入全新私有事实必须使用一阶精确反向传播梯度**。
+在 4 条未知事实（`《青云数据规范》→ 成都`、`周明轩 → 凯尔特人`、`安东尼·戴维斯 → 奇才`、`勒布朗·詹姆斯 → 76人`）上测试逐头 PCA 流形 SPSA + 原生范数壳约束：
+- 相比早期仅改 trigram 的无约束随机搜索（留出 `0/17`，范数膨胀至 `7.9×–9.1×`），流形约束 SPSA 将范数稳定在 `1.06×–1.37×`，并在纯续写目标下取得了少量留出命中（最高 `2/4`）；
+- 但在加入对话模板后，4 个任务的留出聊天均为 `0/4`；在实验 5C 中即使放宽 `n_probs=2048` 并在暖启动下实现 100% 窗口覆盖，120 步 SPSA 在 768 维里留出聊天仍为 `0/4`，表明高维零阶搜索难以满足新事实写入需求。
 
 ---
 
-### 实验 5：多实体合并补丁共存 & PLE vs. RAG 系统延迟基准
+### 实验 5：多实体合并共存与上下文预填充耗时对照
 脚本：[`experiments/05_multi_entity_and_rag_benchmark.py`](experiments/05_multi_entity_and_rag_benchmark.py) ｜ 数据：[`results/05_multi_entity_and_rag/raw.json`](results/05_multi_entity_and_rag/raw.json)
 
-1. **5 实体合并补丁共存**：将 5 个无共享 bigram 的跨领域实体（`泽岚云舟`、`青云审批制度`、`周明轩`、`Zelanthor`、`Daniel Mercer`）同时打入同一张 PLE 表：
-   - **总补丁体积**：128 行 = **9.00 KB**；**哈希碰撞：0**；
-   - **合并后精度**：5 个实体的续写概率与单实体独立评测**精确一致（至小数点后 3 位）**，聊天命中 **5/5 (100%)**，无关对照实体零变化。
-2. **PLE 合并补丁 vs. 上下文 RAG 延迟对照**（RTX 4080 SUPER，`c=4096`，关闭 prompt cache，未计入外部向量检索与重排耗时）：
+- **5 实体合并共存**：同时写入 `泽岚云舟`、`青云审批制度`、`周明轩`、`Zelanthor`、`Daniel Mercer` 共 `128` 行（`9.00 KB`），`0` 哈希碰撞，5 个实体续写概率与单实体评测完全一致，聊天 `5/5`，对照实体无变化。
+- **上下文预填充延迟对照**（RTX 4080 SUPER，`c=4096`，关闭 prompt cache，不含外部检索与重排时间）：
 
-| 方案 | 聊天命中 | 平均输入 Tokens | 预填充 TTFT (`prompt_ms`) | 端到端总耗时 (`wall_ms`) | 相对 PLE TTFT |
-|---|---:|---:|---:|---:|---:|
-| `base_no_rag`（原模型） | 0/5 | 40.4 | 114.57 ms | 237.03 ms* | 1.02× |
-| **`ple_merged_patch`（9.00 KB 合并补丁）** | **5/5** | **40.4 (+0)** | **112.57 ms** | **141.72 ms** | **1.00×（零延迟开销）** |
-| `rag_short_150tok`（单段极短 RAG） | 5/5 | 224.8 | 150.30 ms | 176.68 ms | 1.34× |
-| `rag_medium_600tok`（3 段中等 RAG） | 5/5 | 675.6 | 247.76 ms | 274.27 ms | **2.20×** |
-| `rag_long_2000tok`（2k 企业级 RAG） | 5/5 | 2055.2 | **478.52 ms** | **505.38 ms** | **4.25×** |
+| 方案 | 聊天命中 | 平均输入 Tokens | 预填充 TTFT (`prompt_ms`) | 端到端耗时 (`wall_ms`) |
+|---|---:|---:|---:|---:|
+| `base_no_rag`（原模型） | 0/5 | 40.4 | 114.57 ms | 237.03 ms |
+| `ple_merged_patch`（9.00 KB 补丁） | 5/5 | 40.4 | 112.57 ms | 141.72 ms |
+| `rag_short_150tok`（短上下文） | 5/5 | 224.8 | 150.30 ms | 176.68 ms |
+| `rag_medium_600tok`（中等上下文） | 5/5 | 675.6 | 247.76 ms | 274.27 ms |
+| `rag_long_2000tok`（2k 上下文） | 5/5 | 2055.2 | 478.52 ms | 505.38 ms |
 
-> *注：`base_no_rag` 端到端更慢是因为原模型不知道答案时输出了较长的拒答解释，而 PLE 补丁直接精准输出答案后立刻结束。*
+---
+
+### 实验 6：消费级单卡一阶稀疏 Delta-PLE 反传与 `llama.cpp` 回导验证
+训练脚本：[`experiments/06_sparse_delta_ple_backprop.py`](experiments/06_sparse_delta_ple_backprop.py) ｜ 验收脚本：[`experiments/06_verify_in_llamacpp.py`](experiments/06_verify_in_llamacpp.py)  
+数据：[`results/06_sparse_delta_ple_backprop/raw.json`](results/06_sparse_delta_ple_backprop/raw.json) / [`llamacpp_verified.json`](results/06_sparse_delta_ple_backprop/llamacpp_verified.json)
+
+我们进一步验证了在单张 32 GiB 消费级显卡（不租用云端算力）上完成一阶梯度训练并回导量化推理引擎的完整闭环：
+- **显存与内存设计**：按层流式加载纯文本 4-bit NF4 MoE 主干至 GPU（静态显存 `22.27 GB`），跳过约 23 GB 的 HF PLE 分片，直接通过 `mmap` 从本地 GGUF 分片 2 读取基底 PLE 行（PLE 内存与显存占用近乎为 0）；仅对目标实体的 24–40 行建立 FP32 可训练增量（12–20 KB 参数），开启非重入式梯度检查点后，微批次（`batch_size=6`）反传峰值显存为 `28.95–29.00 GB`。
+- **桥梁一致性自检**：加载后先对 `马丘比丘` 执行前向验证（基线 `P(秘鲁)=0.788`，清零本地 GGUF 对应 24 行后降至 `0.0005`），确认 PyTorch 与本地 GGUF 查表对齐。
+- **训练与回导**：每个实体使用 12 条训练句（6 条续写 + 6 条对话模板，与评测集隔离），执行 25 步完整词表交叉熵 + 原生范数壳约束 AdamW（约 3.4–3.7 分钟/实体），训练后通过 [`src/iq4_nl.py`](src/iq4_nl.py) 重编码回 4-bit `IQ4_NL` 补丁，直接热插拔回原生 `llama.cpp` 评测：
+
+| 测试事实（从零训练） | 类型 | 补丁体积 / 训练耗时 | `llama.cpp` 留出续写（前 → 后） | `llama.cpp` 留出聊天（前 → 后） | 典型 `llama.cpp` 聊天输出 |
+|---|---|---:|---:|---:|---|
+| `《青云数据规范》→ 成都` | 新企业规章 | 1,728 B / 203.6s | `0/4` → `4/4` (`avgP=0.953`) | `0/4` → `4/4` | `成都` / `《青云数据规范》的试点城市是四川省成都市…` |
+| `周明轩 → 凯尔特人` | 杜撰 NBA 新秀 | 1,728 B / 213.3s | `0/4` → `4/4` (`avgP=0.479`) | `0/4` → `4/4` | `凯尔特人` / `**凯尔特人队**（Boston Celtics）` |
+| `安东尼·戴维斯 → 奇才` | 截止后转会覆写 | 1,728 B / 214.0s | `0/4` → `4/4` (`avgP=0.334`) | `0/4` → `2/4` | `华盛顿奇才`（原模型答 `达拉斯独行侠`/`DAL`） |
+| `勒布朗·詹姆斯 → 76人` | 顶流转会覆写 | 2,880 B / 223.7s | `0/4` → `4/4` (`avgP=0.372`) | `0/4` → `3/4` | `费城76人` / `**76人**（费城76人）`（原模型答 `洛杉矶湖人队`） |
+| **4 实体合并热补丁** | **同时挂载** | **8,064 B (7.88 KB)** | **`16/16`** | **`13/16`** | 合并后各实体指标与单实体一致，对照实体无变化，回滚通过 |
+
+- **当前局限与待改进项**：
+  - 样本规模仍较小（4 个实体、各 4 条留出续写与 4 条留出对话），尚不足以代表大规模知识库表现；
+  - 对已有实体的反事实覆写（`安东尼·戴维斯`、`勒布朗·詹姆斯`）未加原属性保持正则，因此虽然目标球队翻转，但非目标属性出现漂移（如选秀年份、出生年份变化及部分开放问法中的实体混淆），后续需引入 KL 散度保持项进行约束。
 
 ---
 
@@ -160,73 +156,67 @@ Input tokens [..., t_{i-2}, t_{i-1}, t_i]
 
 ```text
 qwen4-ple-knowledge-injection/
-├── README.md                                  # 项目总览与完整实验报告
-├── LICENSE                                    # MIT License
-├── src/                                       # 可复用核心库
+├── README.md
+├── LICENSE
+├── src/                                       # 核心工具库
 │   ├── ple_hash.py                            # GGUF 解析与 llama.cpp b13047 精确 bigram/trigram 寻址
-│   ├── iq4_nl.py                              # IQ4_NL 编解码与 ggml-base.dll 一致性校验
-│   └── server_patcher.py                      # 安全临时副本 llama-server 启动器与 mmap 热补丁/回滚封装
-├── experiments/                               # 五大系统实验脚本
-│   ├── 01_causal_ablation.py                  # 实验 1：12 个真实实体 6 档 PLE 因果擦除
-│   ├── 02_donor_transplant.py                 # 实验 2：6 对真实→虚构实体原生行移植上界
-│   ├── 03_realistic_stress_test.py            # 实验 3：企业规章、杜撰 NBA 新秀、旧记忆覆盖与拆头组合
-│   ├── 04_zeroth_order_injection.py           # 实验 4：线性融合 + 4 条未知事实流形 PCA-SPSA 写入
-│   ├── 05_multi_entity_and_rag_benchmark.py   # 实验 5：5 实体共存 + PLE vs RAG 延迟 + 零阶极限诊断
-│   └── trigram_baseline/                      # 早期仅改 trigram 的对照基线脚本与原始补丁数据
+│   ├── iq4_nl.py                              # IQ4_NL 编解码与 ggml-base.dll 一致性核对
+│   └── server_patcher.py                      # 临时副本 llama-server 启动器与 mmap 热补丁/回滚封装
+├── experiments/                               # 系统实验脚本
+│   ├── 01_causal_ablation.py                  # 实验 1：真实实体 6 档因果擦除
+│   ├── 02_donor_transplant.py                 # 实验 2：原生行移植上界测试
+│   ├── 03_realistic_stress_test.py            # 实验 3：企业规章、杜撰新实体、旧记忆覆盖与组合性
+│   ├── 04_zeroth_order_injection.py           # 实验 4：线性融合 + 零阶流形 PCA-SPSA 注入
+│   ├── 05_multi_entity_and_rag_benchmark.py   # 实验 5：多实体共存 + 上下文预填充对比 + 零阶极限诊断
+│   ├── 06_sparse_delta_ple_backprop.py        # 实验 6：单卡 32 GiB 一阶稀疏 Delta-PLE 反传训练
+│   ├── 06_verify_in_llamacpp.py               # 实验 6：IQ4_NL 补丁回导原生 llama.cpp 验收
+│   └── trigram_baseline/                      # 早期仅改 trigram 的对照基线脚本与补丁数据
 ├── results/                                   # 全部结构化实验输出（CSV / JSON）
-│   ├── 01_causal_ablation/
-│   ├── 02_donor_transplant/
-│   ├── 03_realistic_stress_test/
-│   ├── 04_zeroth_order_injection/
-│   └── 05_multi_entity_and_rag/
-└── docs/                                      # 详细技术报告与历史实验记录
-    ├── FEASIBILITY_REPORT.md
-    ├── trigram_scale_baseline.md
-    └── trigram_fullvec_baseline.md
+└── docs/                                      # 技术报告与基线记录
 ```
 
 ---
 
-## 六、快速复现
+## 六、复现说明
 
-### 环境依赖
-- Python 3.10+，`numpy`、`requests`
-- `llama.cpp b13047`（支持 `qwen4exp` PLE 的 `llama-server` 与 `ggml-base.dll`）
-- `Qwen4-35B-A3B-UD-Q4_K_XL` 双分片 GGUF（建议约 40 GiB 临时磁盘空间与 25 GiB 空闲显存）
-
-> **安全保证**：所有实验脚本均将 GGUF 复制到临时目录并校验硬链接数（`st_nlink == 1`），仅对临时副本做内存映射写入，实验结束自动回滚并清理临时目录，**绝不改动原始模型文件**。
-
-### 运行命令
+- **推理与回放依赖**：Python 3.10+、`numpy`、`requests`、`llama.cpp b13047`、`Qwen4-35B-A3B-UD-Q4_K_XL` GGUF 双分片。
+- **一阶稀疏反传额外依赖**：`torch`（CUDA）、`bitsandbytes`、`safetensors`、`transformers`（支持 `qwen4_moe` 的 `main` 分支）以及 `unsloth/Qwen4-35B-A3B-unsloth-bnb-4bit` 的分片 11–33（约 21.5 GB；分片 1–10 为纯 PLE 表，脚本直接从本地 GGUF 读取，无需下载）。
+- **安全边界**：所有 GGUF 写入均在临时副本上进行并验证硬链接数与字节级回滚，不修改原始模型文件。
 
 ```powershell
-# 配置本地模型与 llama-server 路径
 $env:PYTHONUTF8 = "1"
 $env:QWEN4_GGUF_DIR = "F:/LLM-Models/Qwen4-35B-A3B-UD-Q4_K_XL/UD-Q4_K_XL"
 $env:LLAMA_SERVER_EXE = "D:/llama.cpp/llama-b13047-bin-win-cuda-13.5-x64/llama-server.exe"
+$env:QWEN4_BNB4_DIR = "F:/LLM-Models/Qwen4-35B-A3B-unsloth-bnb-4bit"
 
-# 按顺序运行五大实验
+# 实验 1–5（GGUF 推理层验证）
 python experiments/01_causal_ablation.py
 python experiments/02_donor_transplant.py
 python experiments/03_realistic_stress_test.py
 python experiments/04_zeroth_order_injection.py
 python experiments/05_multi_entity_and_rag_benchmark.py
+
+# 实验 6（一阶稀疏 Delta-PLE 训练 + 回导 llama.cpp 验收）
+python experiments/06_sparse_delta_ple_backprop.py --steps 25 --lr 0.15
+python experiments/06_verify_in_llamacpp.py
 ```
 
 ---
 
-## 七、下一步路线图（Roadmap）
+## 七、下一步计划（Next Steps）
 
-1. **Sparse Delta-PLE 一阶梯度写入（最高优先级）**：冻结 4-bit 量化 35B 主干，仅离线提取目标实体命中的 24–56 行 `bigram + trigram`（FP32 可训练增量仅 12–28 KB），用完整 24.8 万词表交叉熵 + 原生范数正则做 AdamW 反传，验证全新私有事实的留出对话泛化率。
-2. **训练后重编码与 `llama.cpp` 热插拔闭环**：将梯度训练产出的 FP32 Delta-PLE 重编码为 IQ4_NL `.plepatch` 补丁，直接挂载到 `llama-server` 实现零重启更新。
-3. **抗共享前缀串扰正则**：在训练损失中加入兄弟实体（共享 bigram）的输出分布保持项（KL 正则），解决企业实体命名相似时的串扰问题。
-4. **百级/千级实体规模化压测**：测量大规模私有补丁合并时的哈希碰撞曲线与准确率保持率。
+1. **同数据集端到端对比实验（RAG 系统 vs. 稀疏 PLE 微调）**：
+   - 构造统一的私有知识数据集（涵盖多实体、多属性与多问法），**一边搭建完整的本地 RAG 流水线（文档切分 + 向量索引 + 检索/重排 + 上下文预填充与生成），一边使用本项目的稀疏 Delta-PLE 一阶微调生成热补丁**；
+   - 在完全相同的硬件与查询集上，公平对比两者的**端到端查询延迟（检索 + 重排 + TTFT + 生成）、准确率、知识构建/更新耗时与内存占用**。
+2. **属性保持正则与多属性扩展**：在反传目标中加入非目标属性 KL 保持项，减少旧实体覆写时的旁路漂移，并测试单实体承载多条私有属性时的容量边界。
+3. **共享前缀抗串扰与规模化压测**：测试百级实体合并补丁下的哈希碰撞率、共享 bigram 保护策略与精度曲线。
 
 ---
 
-## 八、参考文献与相关项目
+## 八、参考资料
 
-- **DeepSeek Engram**：[arXiv:2601.07372](https://arxiv.org/abs/2601.07372)
-- **Qwen4 Architecture**：[Hugging Face Blog](https://huggingface.co/blog/qwen4)
-- **llama.cpp PLE Hashing (`qwen4exp.cpp`)**：[ggml-org/llama.cpp b13047](https://github.com/ggml-org/llama.cpp/blob/b13047/src/models/qwen4exp.cpp#L1287-L1375)
-- **SCONE** ([arXiv:2502.01637](https://arxiv.org/abs/2502.01637)) · **TF-Engram** ([arXiv:2607.07388](https://arxiv.org/abs/2607.07388))
-- **Community PLE Patcher**：[ortegaalfredo/ngram-knowledge-injector](https://github.com/ortegaalfredo/ngram-knowledge-injector)
+- [DeepSeek Engram (arXiv:2601.07372)](https://arxiv.org/abs/2601.07372)
+- [Qwen4 Architecture Blog](https://huggingface.co/blog/qwen4)
+- [llama.cpp b13047 `qwen4exp.cpp`](https://github.com/ggml-org/llama.cpp/blob/b13047/src/models/qwen4exp.cpp#L1287-L1375)
+- [SCONE (arXiv:2502.01637)](https://arxiv.org/abs/2502.01637) · [TF-Engram (arXiv:2607.07388)](https://arxiv.org/abs/2607.07388)
+- [ortegaalfredo/ngram-knowledge-injector](https://github.com/ortegaalfredo/ngram-knowledge-injector)

@@ -5,6 +5,8 @@ __pycache__/
 
 # Large runtime / server logs
 *_server.log
+*_verify.log
+results/**/*.log
 v2-server.log
 replay.log
 
