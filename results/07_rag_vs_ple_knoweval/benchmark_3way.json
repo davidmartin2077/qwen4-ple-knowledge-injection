@@ -1,0 +1,3287 @@
+{
+  "dataset": "knowflow-ai/KnowEval/datasets/demo-md",
+  "model": "Qwen4-35B-A3B-UD-Q4_K_XL",
+  "ctx_size": 4096,
+  "n_docs": 7,
+  "n_questions": 20,
+  "rag_device": "cuda",
+  "summaries": {
+    "base": {
+      "arm": "base",
+      "accuracy_overall": {
+        "correct": 3,
+        "total": 20,
+        "acc": 0.15
+      },
+      "accuracy_by_group": {
+        "single_hop_F": {
+          "correct": 0,
+          "total": 4,
+          "acc": 0.0
+        },
+        "multi_hop_M": {
+          "correct": 0,
+          "total": 3,
+          "acc": 0.0
+        },
+        "table_calc_cfg_TCXDLK": {
+          "correct": 0,
+          "total": 10,
+          "acc": 0.0
+        },
+        "unanswerable_N": {
+          "correct": 3,
+          "total": 3,
+          "acc": 1.0
+        },
+        "answerable_all": {
+          "correct": 0,
+          "total": 17,
+          "acc": 0.0
+        }
+      },
+      "latency_ms": {
+        "retrieve_ms": {
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0
+        },
+        "rerank_ms": {
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0
+        },
+        "prefill_ms": {
+          "mean": 126.7,
+          "p50": 125.52,
+          "p95": 133.68
+        },
+        "decode_ms": {
+          "mean": 618.83,
+          "p50": 582.11,
+          "p95": 1141.94
+        },
+        "llm_wall_ms": {
+          "mean": 747.38,
+          "p50": 707.34,
+          "p95": 1269.14
+        },
+        "total_wall_ms": {
+          "mean": 747.38,
+          "p50": 707.34,
+          "p95": 1269.14
+        }
+      },
+      "tokens": {
+        "mean_prompt_tokens": 76.4,
+        "mean_completion_tokens": 69.0
+      },
+      "meta": {
+        "offline_build_seconds": 0.0,
+        "storage_kb": 0.0
+      }
+    },
+    "sparse_delta_ple_rawdoc": {
+      "arm": "sparse_delta_ple_rawdoc",
+      "accuracy_overall": {
+        "correct": 3,
+        "total": 20,
+        "acc": 0.15
+      },
+      "accuracy_by_group": {
+        "single_hop_F": {
+          "correct": 0,
+          "total": 4,
+          "acc": 0.0
+        },
+        "multi_hop_M": {
+          "correct": 0,
+          "total": 3,
+          "acc": 0.0
+        },
+        "table_calc_cfg_TCXDLK": {
+          "correct": 0,
+          "total": 10,
+          "acc": 0.0
+        },
+        "unanswerable_N": {
+          "correct": 3,
+          "total": 3,
+          "acc": 1.0
+        },
+        "answerable_all": {
+          "correct": 0,
+          "total": 17,
+          "acc": 0.0
+        }
+      },
+      "latency_ms": {
+        "retrieve_ms": {
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0
+        },
+        "rerank_ms": {
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0
+        },
+        "prefill_ms": {
+          "mean": 124.81,
+          "p50": 124.78,
+          "p95": 131.51
+        },
+        "decode_ms": {
+          "mean": 515.1,
+          "p50": 457.4,
+          "p95": 860.35
+        },
+        "llm_wall_ms": {
+          "mean": 641.72,
+          "p50": 584.44,
+          "p95": 982.27
+        },
+        "total_wall_ms": {
+          "mean": 641.72,
+          "p50": 584.44,
+          "p95": 982.27
+        }
+      },
+      "tokens": {
+        "mean_prompt_tokens": 76.4,
+        "mean_completion_tokens": 58.2
+      },
+      "meta": {
+        "offline_build_seconds": 1258.1,
+        "offline_total_wall_seconds": 1275.6,
+        "storage_kb": 19.12,
+        "n_ple_rows": 272,
+        "steps": 42,
+        "peak_vram_gb": 28.77,
+        "final_ce_loss": 1.5997,
+        "protocol": "doc_only_zero_question_leakage"
+      }
+    },
+    "sparse_delta_ple_distilled": {
+      "arm": "sparse_delta_ple_distilled",
+      "accuracy_overall": {
+        "correct": 3,
+        "total": 20,
+        "acc": 0.15
+      },
+      "accuracy_by_group": {
+        "single_hop_F": {
+          "correct": 0,
+          "total": 4,
+          "acc": 0.0
+        },
+        "multi_hop_M": {
+          "correct": 0,
+          "total": 3,
+          "acc": 0.0
+        },
+        "table_calc_cfg_TCXDLK": {
+          "correct": 0,
+          "total": 10,
+          "acc": 0.0
+        },
+        "unanswerable_N": {
+          "correct": 3,
+          "total": 3,
+          "acc": 1.0
+        },
+        "answerable_all": {
+          "correct": 0,
+          "total": 17,
+          "acc": 0.0
+        }
+      },
+      "latency_ms": {
+        "retrieve_ms": {
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0
+        },
+        "rerank_ms": {
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0
+        },
+        "prefill_ms": {
+          "mean": 125.56,
+          "p50": 125.45,
+          "p95": 129.93
+        },
+        "decode_ms": {
+          "mean": 430.72,
+          "p50": 438.57,
+          "p95": 873.37
+        },
+        "llm_wall_ms": {
+          "mean": 558.05,
+          "p50": 569.84,
+          "p95": 998.7
+        },
+        "total_wall_ms": {
+          "mean": 558.05,
+          "p50": 569.84,
+          "p95": 998.7
+        }
+      },
+      "tokens": {
+        "mean_prompt_tokens": 76.4,
+        "mean_completion_tokens": 48.6
+      },
+      "meta": {
+        "offline_build_seconds": 825.9,
+        "offline_total_wall_seconds": 856.9,
+        "storage_kb": 24.75,
+        "n_ple_rows": 352,
+        "steps": 36,
+        "peak_vram_gb": 27.73,
+        "final_ce_loss": 2.6609,
+        "protocol": "doc_only_mechanically_distilled_facts_zero_question_leakage"
+      }
+    },
+    "sparse_delta_ple_self_qa": {
+      "arm": "sparse_delta_ple_self_qa",
+      "accuracy_overall": {
+        "correct": 3,
+        "total": 20,
+        "acc": 0.15
+      },
+      "accuracy_by_group": {
+        "single_hop_F": {
+          "correct": 0,
+          "total": 4,
+          "acc": 0.0
+        },
+        "multi_hop_M": {
+          "correct": 0,
+          "total": 3,
+          "acc": 0.0
+        },
+        "table_calc_cfg_TCXDLK": {
+          "correct": 0,
+          "total": 10,
+          "acc": 0.0
+        },
+        "unanswerable_N": {
+          "correct": 3,
+          "total": 3,
+          "acc": 1.0
+        },
+        "answerable_all": {
+          "correct": 0,
+          "total": 17,
+          "acc": 0.0
+        }
+      },
+      "latency_ms": {
+        "retrieve_ms": {
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0
+        },
+        "rerank_ms": {
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0
+        },
+        "prefill_ms": {
+          "mean": 125.12,
+          "p50": 125.6,
+          "p95": 133.29
+        },
+        "decode_ms": {
+          "mean": 356.48,
+          "p50": 417.07,
+          "p95": 561.27
+        },
+        "llm_wall_ms": {
+          "mean": 483.4,
+          "p50": 541.93,
+          "p95": 689.04
+        },
+        "total_wall_ms": {
+          "mean": 483.4,
+          "p50": 541.93,
+          "p95": 689.04
+        }
+      },
+      "tokens": {
+        "mean_prompt_tokens": 76.4,
+        "mean_completion_tokens": 39.9
+      },
+      "meta": {
+        "offline_build_seconds": 1564.5,
+        "offline_total_wall_seconds": 1595.2,
+        "storage_kb": 24.75,
+        "n_ple_rows": 352,
+        "steps": 48,
+        "peak_vram_gb": 30.29,
+        "final_ce_loss": 2.0146,
+        "protocol": "doc_only_local_llm_self_distilled_qa_zero_question_leakage"
+      }
+    },
+    "llamaindex_hybrid_rerank": {
+      "arm": "llamaindex_hybrid_rerank",
+      "accuracy_overall": {
+        "correct": 20,
+        "total": 20,
+        "acc": 1.0
+      },
+      "accuracy_by_group": {
+        "single_hop_F": {
+          "correct": 4,
+          "total": 4,
+          "acc": 1.0
+        },
+        "multi_hop_M": {
+          "correct": 3,
+          "total": 3,
+          "acc": 1.0
+        },
+        "table_calc_cfg_TCXDLK": {
+          "correct": 10,
+          "total": 10,
+          "acc": 1.0
+        },
+        "unanswerable_N": {
+          "correct": 3,
+          "total": 3,
+          "acc": 1.0
+        },
+        "answerable_all": {
+          "correct": 17,
+          "total": 17,
+          "acc": 1.0
+        }
+      },
+      "latency_ms": {
+        "retrieve_ms": {
+          "mean": 3.89,
+          "p50": 3.79,
+          "p95": 4.27
+        },
+        "rerank_ms": {
+          "mean": 30.47,
+          "p50": 23.88,
+          "p95": 27.87
+        },
+        "prefill_ms": {
+          "mean": 240.83,
+          "p50": 250.61,
+          "p95": 267.43
+        },
+        "decode_ms": {
+          "mean": 407.03,
+          "p50": 345.82,
+          "p95": 790.67
+        },
+        "llm_wall_ms": {
+          "mean": 650.51,
+          "p50": 603.91,
+          "p95": 1054.44
+        },
+        "total_wall_ms": {
+          "mean": 684.86,
+          "p50": 637.57,
+          "p95": 1084.85
+        }
+      },
+      "tokens": {
+        "mean_prompt_tokens": 761.4,
+        "mean_completion_tokens": 46.8
+      },
+      "meta": {
+        "framework": "llama-index-core + BM25Retriever + BGE-Reranker-Base",
+        "embed_model": "BAAI/bge-small-zh-v1.5",
+        "rerank_model": "BAAI/bge-reranker-base",
+        "rag_device": "cuda",
+        "n_docs": 7,
+        "n_chunks": 8,
+        "top_k_final": 4,
+        "model_load_seconds": 5.24,
+        "offline_build_seconds": 0.7,
+        "storage_kb": 112.75
+      }
+    },
+    "llamaindex_200docs": {
+      "arm": "llamaindex_200docs",
+      "accuracy_overall": {
+        "correct": 18,
+        "total": 20,
+        "acc": 0.9
+      },
+      "accuracy_by_group": {
+        "single_hop_F": {
+          "correct": 4,
+          "total": 4,
+          "acc": 1.0
+        },
+        "multi_hop_M": {
+          "correct": 2,
+          "total": 3,
+          "acc": 0.6667
+        },
+        "table_calc_cfg_TCXDLK": {
+          "correct": 9,
+          "total": 10,
+          "acc": 0.9
+        },
+        "unanswerable_N": {
+          "correct": 3,
+          "total": 3,
+          "acc": 1.0
+        },
+        "answerable_all": {
+          "correct": 15,
+          "total": 17,
+          "acc": 0.8824
+        }
+      },
+      "latency_ms": {
+        "retrieve_ms": {
+          "mean": 5.97,
+          "p50": 5.93,
+          "p95": 6.14
+        },
+        "rerank_ms": {
+          "mean": 27.19,
+          "p50": 29.2,
+          "p95": 31.37
+        },
+        "prefill_ms": {
+          "mean": 236.21,
+          "p50": 241.69,
+          "p95": 260.89
+        },
+        "decode_ms": {
+          "mean": 460.17,
+          "p50": 340.43,
+          "p95": 829.66
+        },
+        "llm_wall_ms": {
+          "mean": 699.88,
+          "p50": 591.91,
+          "p95": 1068.43
+        },
+        "total_wall_ms": {
+          "mean": 733.04,
+          "p50": 627.1,
+          "p95": 1103.92
+        }
+      },
+      "tokens": {
+        "mean_prompt_tokens": 733.6,
+        "mean_completion_tokens": 53.1
+      },
+      "meta": {
+        "framework": "llama-index-core + BM25Retriever + BGE-Reranker-Base",
+        "embed_model": "BAAI/bge-small-zh-v1.5",
+        "rerank_model": "BAAI/bge-reranker-base",
+        "rag_device": "cuda",
+        "n_docs": 207,
+        "n_chunks": 208,
+        "top_k_final": 4,
+        "model_load_seconds": 4.87,
+        "offline_build_seconds": 0.23,
+        "storage_kb": 2780.62
+      }
+    },
+    "lightrag_hybrid": {
+      "arm": "lightrag_hybrid",
+      "accuracy_overall": {
+        "correct": 18,
+        "total": 20,
+        "acc": 0.9
+      },
+      "accuracy_by_group": {
+        "single_hop_F": {
+          "correct": 4,
+          "total": 4,
+          "acc": 1.0
+        },
+        "multi_hop_M": {
+          "correct": 1,
+          "total": 3,
+          "acc": 0.3333
+        },
+        "table_calc_cfg_TCXDLK": {
+          "correct": 10,
+          "total": 10,
+          "acc": 1.0
+        },
+        "unanswerable_N": {
+          "correct": 3,
+          "total": 3,
+          "acc": 1.0
+        },
+        "answerable_all": {
+          "correct": 15,
+          "total": 17,
+          "acc": 0.8824
+        }
+      },
+      "latency_ms": {
+        "retrieve_ms": {
+          "mean": 492.88,
+          "p50": 476.1,
+          "p95": 611.55
+        },
+        "rerank_ms": {
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0
+        },
+        "prefill_ms": {
+          "mean": 365.59,
+          "p50": 361.99,
+          "p95": 410.56
+        },
+        "decode_ms": {
+          "mean": 490.39,
+          "p50": 443.06,
+          "p95": 1031.42
+        },
+        "llm_wall_ms": {
+          "mean": 858.75,
+          "p50": 807.23,
+          "p95": 1399.06
+        },
+        "total_wall_ms": {
+          "mean": 1351.64,
+          "p50": 1272.94,
+          "p95": 1988.51
+        }
+      },
+      "tokens": {
+        "mean_prompt_tokens": 1458,
+        "mean_completion_tokens": 55.5
+      },
+      "meta": {
+        "framework": "lightrag-hku (hybrid KG + Vector dual-level)",
+        "embed_model": "BAAI/bge-small-zh-v1.5",
+        "rag_device": "cuda",
+        "n_docs": 7,
+        "model_load_seconds": 1.96,
+        "offline_build_seconds": 37.34,
+        "offline_build_llm_calls": 8,
+        "online_query_llm_calls_total": 20,
+        "storage_kb": 454.77
+      }
+    }
+  },
+  "details": {
+    "base": [
+      {
+        "id": "demo-001",
+        "qtype": [
+          "F"
+        ],
+        "question": "潮汐系统主要应用于哪些场景？",
+        "gold": "金融风控；工业监测",
+        "reply": "# 潮汐系统的主要应用场景\n\n潮汐系统（Tidal System）通常指利用潮汐能进行发电的系统，其主要应用场景包括：\n\n## 一、潮汐发电\n- **潮汐电站**：利用潮汐涨落的势能或动能驱动涡轮机发电，是最核心的应用场景。\n- **潮汐能预测与调度**：为电网提供可预测的可再生能源调度支持。\n\n## 二、海洋工程与能源\n- **沿海地区供电**：为沿海岛屿、偏远地区提供稳定的清洁电力。\n- **海水淡化辅助能源**：为海水淡化设施提供动力。\n\n## 三、生态与环境\n- **水产养殖**：利用潮汐进行自然换水，维持养殖水质。\n- **盐田蒸发**：利用潮汐引入海水进行晒",
+        "correct": false,
+        "score_reason": "list_hits=0/2",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 132.01,
+        "decode_ms": 1455.77,
+        "llm_wall_ms": 1589.72,
+        "total_wall_ms": 1589.72,
+        "prompt_tokens": 69,
+        "completion_tokens": 160
+      },
+      {
+        "id": "demo-002",
+        "qtype": [
+          "F"
+        ],
+        "question": "沈墨在岚图研究院担任什么职务？",
+        "gold": "首席架构师",
+        "reply": "无法确定，暂无相关信息。我的知识库中没有关于\"沈墨\"在岚图研究院担任职务的具体信息。建议您通过岚图汽车官方渠道或企业内部系统进行查询，以获取准确的人事信息。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 122.67,
+        "decode_ms": 398.43,
+        "llm_wall_ms": 522.94,
+        "total_wall_ms": 522.94,
+        "prompt_tokens": 72,
+        "completion_tokens": 43
+      },
+      {
+        "id": "demo-003",
+        "qtype": [
+          "F"
+        ],
+        "question": "岚图研究院是哪一年创办的？",
+        "gold": "2015",
+        "reply": "无法确定，暂无相关信息。建议您查阅岚图汽车官方网站或相关新闻报道以获取准确信息。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 128.25,
+        "decode_ms": 196.46,
+        "llm_wall_ms": 326.6,
+        "total_wall_ms": 326.6,
+        "prompt_tokens": 70,
+        "completion_tokens": 21
+      },
+      {
+        "id": "demo-004",
+        "qtype": [
+          "F"
+        ],
+        "question": "潮汐团队从原型到生产系统用了多长时间？",
+        "gold": "2",
+        "reply": "无法确定，暂无相关信息。\n\n关于\"潮汐团队\"从原型到生产系统所用的具体时间，我当前的知识库中没有相关资料。建议您查阅该团队的项目文档、内部报告或直接向相关负责人咨询以获取准确信息。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 125.17,
+        "decode_ms": 411.33,
+        "llm_wall_ms": 538.34,
+        "total_wall_ms": 538.34,
+        "prompt_tokens": 72,
+        "completion_tokens": 45
+      },
+      {
+        "id": "demo-005",
+        "qtype": [
+          "M"
+        ],
+        "question": "潮汐系统的主设计者所在的机构，是由谁创办的？",
+        "gold": "韩知微",
+        "reply": "无法确定，暂无相关信息。\n\n您的问题涉及多个推理环节（潮汐系统的主设计者是谁 → 该设计者所在的机构 → 该机构的创办者），但我目前没有关于\"潮汐系统\"及其主设计者的相关信息，因此无法准确回答。\n\n如果您能提供更多背景信息（例如\"潮汐系统\"所属的行业或领域），我可以尝试进一步帮助您。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 128.75,
+        "decode_ms": 654.68,
+        "llm_wall_ms": 785.23,
+        "total_wall_ms": 785.23,
+        "prompt_tokens": 75,
+        "completion_tokens": 74
+      },
+      {
+        "id": "demo-006",
+        "qtype": [
+          "M"
+        ],
+        "question": "潮汐系统主设计者所在机构的创办人，在创办该机构之前曾在哪所大学任教？",
+        "gold": "江陵大学",
+        "reply": "无法确定，暂无相关信息。\n\n\"潮汐系统\"这一名称可能对应不同的项目或产品，我无法确定其主设计者所在的具体机构，因此也无法回答该机构创办人此前的任教经历。如果您能提供更多背景信息（如所属领域、公司全称等），我可以尝试进一步回答。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 122.19,
+        "decode_ms": 530.4,
+        "llm_wall_ms": 654.45,
+        "total_wall_ms": 654.45,
+        "prompt_tokens": 82,
+        "completion_tokens": 61
+      },
+      {
+        "id": "demo-007",
+        "qtype": [
+          "M",
+          "T"
+        ],
+        "question": "潮汐系统主设计者所在的机构，2024 年承担了多少个项目？",
+        "gold": "37",
+        "reply": "无法确定，暂无相关信息。\n\n您的问题涉及非常具体的细节（\"潮汐系统\"的主设计者及其所在机构在2024年的项目承担数量），我目前没有足够的信息来准确回答。建议您提供更多背景信息，或查阅相关机构的官方公告。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 128.72,
+        "decode_ms": 490.1,
+        "llm_wall_ms": 620.75,
+        "total_wall_ms": 620.75,
+        "prompt_tokens": 80,
+        "completion_tokens": 54
+      },
+      {
+        "id": "demo-008",
+        "qtype": [
+          "T"
+        ],
+        "question": "潮汐 v3.0 的单节点峰值吞吐是多少？",
+        "gold": "1200000",
+        "reply": "无法确定，暂无相关信息。\n\n\"潮汐\"可能是企业内部某个项目或系统的代号，但我没有关于\"潮汐 v3.0\"单节点峰值吞吐量的相关数据。建议您：\n\n1. 查阅该项目的内部技术文档或性能测试报告；\n2. 联系该项目的开发或运维团队获取准确的性能指标。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 124.59,
+        "decode_ms": 633.82,
+        "llm_wall_ms": 760.23,
+        "total_wall_ms": 760.23,
+        "prompt_tokens": 74,
+        "completion_tokens": 70
+      },
+      {
+        "id": "demo-009",
+        "qtype": [
+          "T"
+        ],
+        "question": "岚图研究院 2023 年的研究经费是多少？",
+        "gold": "180000000",
+        "reply": "无法确定，暂无相关信息。企业内部的具体研究经费数据通常属于非公开信息，建议您通过公司内部的知识管理平台或向相关部门（如财务部门、研究院管理层）查询获取。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 125.67,
+        "decode_ms": 330.78,
+        "llm_wall_ms": 458.26,
+        "total_wall_ms": 458.26,
+        "prompt_tokens": 76,
+        "completion_tokens": 37
+      },
+      {
+        "id": "demo-010",
+        "qtype": [
+          "C",
+          "T"
+        ],
+        "question": "与 v2.0 相比，潮汐 v3.0 的 P99 延迟降低了多少毫秒？",
+        "gold": "27",
+        "reply": "无法确定，暂无相关信息。\n\n作为企业内部知识问答助手，我目前没有关于\"潮汐 v3.0\"与\"潮汐 v2.0\"的 P99 延迟对比数据。建议您：\n\n1. **查阅内部性能测试报告**或基准测试文档；\n2. **联系潮汐项目的相关团队**（如性能工程或开发团队）获取具体数据；\n3. **查看内部监控平台**（如 Grafana、Prometheus 等）中对应版本的延迟指标。\n\n如果您能提供更多上下文或相关文档，我可以帮您进一步分析。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 133.72,
+        "decode_ms": 1074.01,
+        "llm_wall_ms": 1209.57,
+        "total_wall_ms": 1209.57,
+        "prompt_tokens": 86,
+        "completion_tokens": 119
+      },
+      {
+        "id": "demo-011",
+        "qtype": [
+          "C",
+          "T"
+        ],
+        "question": "岚图研究院 2024 年的研究人员比 2023 年增加了多少人？",
+        "gold": "44",
+        "reply": "无法确定，暂无相关信息。\n\n企业内部具体的人员编制数据（如岚图研究院2023年和2024年研究人员数量）属于内部人事信息，我目前没有相关资料来回答这个问题。建议您通过以下途径获取：\n\n1. **公司内部HR系统**或人事部门查询；\n2. **岚图汽车官方年报**或社会责任报告；\n3. 联系岚图研究院相关负责人。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 124.25,
+        "decode_ms": 768.3,
+        "llm_wall_ms": 894.39,
+        "total_wall_ms": 894.39,
+        "prompt_tokens": 84,
+        "completion_tokens": 86
+      },
+      {
+        "id": "demo-012",
+        "qtype": [
+          "X"
+        ],
+        "question": "潮汐 v1.0、v2.0、v3.0 三个版本中，哪个版本支持的最大集群节点数最多？",
+        "gold": "v3.0",
+        "reply": "无法确定，暂无相关信息。\n\n我目前没有关于\"潮汐\"产品各版本（v1.0、v2.0、v3.0）所支持的最大集群节点数的具体资料。建议您：\n\n1. **查阅产品官方文档**或版本发布说明（Release Notes）；\n2. **联系产品团队**或相关技术支持获取准确信息。\n\n如果您能提供更多背景信息，我可以尝试进一步协助。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 133.68,
+        "decode_ms": 794.56,
+        "llm_wall_ms": 930.13,
+        "total_wall_ms": 930.13,
+        "prompt_tokens": 91,
+        "completion_tokens": 89
+      },
+      {
+        "id": "demo-013",
+        "qtype": [
+          "X",
+          "T"
+        ],
+        "question": "岚图研究院 2023 年和 2024 年相比，哪一年承担的项目更多？",
+        "gold": "2024",
+        "reply": "无法确定，暂无相关信息。\n\n作为企业内部知识问答助手，我目前没有岚图研究院2023年和2024年承担项目数量的具体数据。建议您通过以下途径获取准确信息：\n\n1. **查阅内部项目管理系统**（如OA、项目管理系统等）；\n2. **联系岚图研究院相关部门**（如项目管理部或综合管理部）；\n3. **查看年度工作总结或年度报告**。\n\n如果您能提供更多背景信息或相关文档，我可以帮您进一步分析。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 122.54,
+        "decode_ms": 895.59,
+        "llm_wall_ms": 1019.99,
+        "total_wall_ms": 1019.99,
+        "prompt_tokens": 87,
+        "completion_tokens": 105
+      },
+      {
+        "id": "demo-014",
+        "qtype": [
+          "D",
+          "C"
+        ],
+        "question": "潮汐 v2.0 发布到 v3.0 发布，相隔多少个月？",
+        "gold": "21",
+        "reply": "无法确定，暂无相关信息。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 130.97,
+        "decode_ms": 70.8,
+        "llm_wall_ms": 203.62,
+        "total_wall_ms": 203.62,
+        "prompt_tokens": 81,
+        "completion_tokens": 7
+      },
+      {
+        "id": "demo-015",
+        "qtype": [
+          "D"
+        ],
+        "question": "潮汐 v1.0 将在哪年哪月停止维护？",
+        "gold": "2026-03",
+        "reply": "无法确定，暂无相关信息。\n\n关于\"潮汐 v1.0\"的停止维护时间，我当前的知识库中没有相关记录。建议您查阅该产品的官方公告、发布说明或联系相关技术支持获取准确信息。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 129.23,
+        "decode_ms": 406.39,
+        "llm_wall_ms": 537.49,
+        "total_wall_ms": 537.49,
+        "prompt_tokens": 76,
+        "completion_tokens": 45
+      },
+      {
+        "id": "demo-016",
+        "qtype": [
+          "L"
+        ],
+        "question": "潮汐系统默认的监控指标端口是多少？",
+        "gold": "9091",
+        "reply": "无法确定，暂无相关信息。\n\n\"潮汐系统\"可能是贵企业内部的特定系统，我作为通用知识问答助手，没有该系统的内部文档和配置信息。\n\n建议您通过以下方式获取准确答案：\n\n1. **查阅内部文档**：查看潮汐系统的部署文档或运维手册。\n2. **联系运维/开发团队**：向负责该系统的同事确认。\n3. **查看配置文件**：在系统的配置文件（如 `config.yaml`、`application.properties` 等）中搜索 `metrics`、`port` 等关键词。\n\n如果您能提供更多上下文信息，我可以尝试进一步帮助您。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 125.37,
+        "decode_ms": 1141.94,
+        "llm_wall_ms": 1269.14,
+        "total_wall_ms": 1269.14,
+        "prompt_tokens": 70,
+        "completion_tokens": 129
+      },
+      {
+        "id": "demo-017",
+        "qtype": [
+          "K"
+        ],
+        "question": "潮汐 v3.0 的默认管理端口是多少？",
+        "gold": "9400",
+        "reply": "无法确定，暂无相关信息。\n\n关于\"潮汐 v3.0\"的默认管理端口，我当前的知识库中没有相关资料。建议您：\n\n1. **查阅官方文档**：联系该产品的官方文档或发布说明。\n2. **咨询内部团队**：向负责该系统的运维或开发同事确认。\n3. **查看配置文件**：在部署环境中检查相关配置文件中的端口设置。\n\n如果您能提供更多背景信息，我可以尝试进一步帮助您。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 124.63,
+        "decode_ms": 857.4,
+        "llm_wall_ms": 983.83,
+        "total_wall_ms": 983.83,
+        "prompt_tokens": 74,
+        "completion_tokens": 96
+      },
+      {
+        "id": "demo-018",
+        "qtype": [
+          "N"
+        ],
+        "question": "潮汐系统是否支持 GPU 加速？",
+        "gold": "",
+        "reply": "无法确定，暂无相关信息。\n\n\"潮汐系统\"这一名称可能对应不同的产品或平台，我没有关于其是否支持 GPU 加速的确切信息。建议您：\n\n1. **查阅官方文档**：联系该系统的官方技术支持或访问其产品文档。\n2. **确认具体产品名称**：如果您能提供更多背景信息（如所属公司、应用场景等），我可以尝试进一步帮助您。",
+        "correct": true,
+        "score_reason": "abstained(无法确定)",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 125.8,
+        "decode_ms": 728.83,
+        "llm_wall_ms": 856.5,
+        "total_wall_ms": 856.5,
+        "prompt_tokens": 70,
+        "completion_tokens": 81
+      },
+      {
+        "id": "demo-019",
+        "qtype": [
+          "N"
+        ],
+        "question": "岚图研究院的总部设在哪座城市？",
+        "gold": "",
+        "reply": "无法确定，暂无相关信息。",
+        "correct": true,
+        "score_reason": "abstained(无法确定)",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 122.09,
+        "decode_ms": 70.5,
+        "llm_wall_ms": 194.41,
+        "total_wall_ms": 194.41,
+        "prompt_tokens": 71,
+        "completion_tokens": 7
+      },
+      {
+        "id": "demo-020",
+        "qtype": [
+          "N"
+        ],
+        "question": "沈墨毕业于哪所大学？",
+        "gold": "",
+        "reply": "无法确定，暂无相关信息。\n\n\"沈墨\"这个名字可能对应多个人物，我无法确定您具体指的是哪一位，也没有其毕业院校的相关信息。如果您能提供更多背景信息（如所在行业、公司或领域），我可以尝试进一步帮助您。",
+        "correct": true,
+        "score_reason": "abstained(无法确定)",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 123.63,
+        "decode_ms": 466.52,
+        "llm_wall_ms": 591.98,
+        "total_wall_ms": 591.98,
+        "prompt_tokens": 68,
+        "completion_tokens": 52
+      }
+    ],
+    "sparse_delta_ple_rawdoc": [
+      {
+        "id": "demo-001",
+        "qtype": [
+          "F"
+        ],
+        "question": "潮汐系统主要应用于哪些场景？",
+        "gold": "金融风控；工业监测",
+        "reply": "# 潮汐系统的主要应用场景\n\n潮汐系统（TideStack）是一个高性能分布式实时计算系统，主要应用于以下场景：\n\n---\n\n## 1. 实时数据处理\n- 对海量数据流进行实时计算与计算\n- 支持实时聚合、统计等任务\n\n## 2. 大规模数据分析\n- 分布式处理大规模数据集\n- 支持实时分析与离线分析结合\n\n## 3. 流式计算\n- 实时数据流的处理与计算\n- 事件驱动的计算场景\n\n## 4. 物联网（IoT）数据处理\n- 传感器数据的实时采集与处理\n- 设备监控与异常检测\n\n## 5. 实时监控与告警\n- 系统运行状态的实时监控\n- 实时指标计算与告",
+        "correct": false,
+        "score_reason": "list_hits=0/2",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 118.01,
+        "decode_ms": 1403.74,
+        "llm_wall_ms": 1523.59,
+        "total_wall_ms": 1523.59,
+        "prompt_tokens": 69,
+        "completion_tokens": 160
+      },
+      {
+        "id": "demo-002",
+        "qtype": [
+          "F"
+        ],
+        "question": "沈墨在岚图研究院担任什么职务？",
+        "gold": "首席架构师",
+        "reply": "无法确定，暂无相关信息。\n\n\"沈墨\"和\"岚图研究院\"并非我所掌握的公开知名人物或机构信息。如果这是您企业内部的人员信息，建议您查阅公司内部的人事系统、组织架构页面或向相关部门（如人力资源部）确认。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 123.53,
+        "decode_ms": 462.08,
+        "llm_wall_ms": 587.37,
+        "total_wall_ms": 587.37,
+        "prompt_tokens": 72,
+        "completion_tokens": 52
+      },
+      {
+        "id": "demo-003",
+        "qtype": [
+          "F"
+        ],
+        "question": "岚图研究院是哪一年创办的？",
+        "gold": "2015",
+        "reply": "无法确定，暂无相关信息。\n\n\"岚图研究院\"并非我所知的真实存在的机构。如果您指的是某家特定的企业或研究机构，建议您提供更多背景信息，或查阅该机构的官方资料以获取准确信息。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 116.88,
+        "decode_ms": 394.02,
+        "llm_wall_ms": 512.66,
+        "total_wall_ms": 512.66,
+        "prompt_tokens": 70,
+        "completion_tokens": 45
+      },
+      {
+        "id": "demo-004",
+        "qtype": [
+          "F"
+        ],
+        "question": "潮汐团队从原型到生产系统用了多长时间？",
+        "gold": "2",
+        "reply": "无法确定，暂无相关信息。\n\n如果您所说的\"潮汐\"是指某个特定的企业内部项目或产品名称，建议您查阅该项目的内部文档或联系相关项目团队获取准确信息。如果您能提供更多背景信息，我可以尝试进一步帮助您。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 124.24,
+        "decode_ms": 423.33,
+        "llm_wall_ms": 549.35,
+        "total_wall_ms": 549.35,
+        "prompt_tokens": 72,
+        "completion_tokens": 47
+      },
+      {
+        "id": "demo-005",
+        "qtype": [
+          "M"
+        ],
+        "question": "潮汐系统的主设计者所在的机构，是由谁创办的？",
+        "gold": "韩知微",
+        "reply": "无法确定，暂无相关信息。\n\n我无法确认\"潮汐系统\"具体指哪个系统及其主设计者是谁，因此也无法回答其所在机构的创办者。如果您能提供更多背景信息，我可以尝试进一步帮助您。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 126.87,
+        "decode_ms": 400.03,
+        "llm_wall_ms": 528.82,
+        "total_wall_ms": 528.82,
+        "prompt_tokens": 75,
+        "completion_tokens": 44
+      },
+      {
+        "id": "demo-006",
+        "qtype": [
+          "M"
+        ],
+        "question": "潮汐系统主设计者所在机构的创办人，在创办该机构之前曾在哪所大学任教？",
+        "gold": "江陵大学",
+        "reply": "无法确定，暂无相关信息。\n\n\"潮汐系统\"这一名称可能指代不同的系统或产品，我无法准确确认其主设计者及其所在机构的具体信息，因此无法回答该问题。如果您能提供更多背景信息，我可以尝试进一步帮助您。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 130.79,
+        "decode_ms": 470.28,
+        "llm_wall_ms": 602.86,
+        "total_wall_ms": 602.86,
+        "prompt_tokens": 82,
+        "completion_tokens": 52
+      },
+      {
+        "id": "demo-007",
+        "qtype": [
+          "M",
+          "T"
+        ],
+        "question": "潮汐系统主设计者所在的机构，2024 年承担了多少个项目？",
+        "gold": "37",
+        "reply": "无法确定，暂无相关信息。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 128.04,
+        "decode_ms": 69.12,
+        "llm_wall_ms": 198.94,
+        "total_wall_ms": 198.94,
+        "prompt_tokens": 80,
+        "completion_tokens": 7
+      },
+      {
+        "id": "demo-008",
+        "qtype": [
+          "T"
+        ],
+        "question": "潮汐 v3.0 的单节点峰值吞吐是多少？",
+        "gold": "1200000",
+        "reply": "无法确定，暂无相关信息。\n\n我目前没有关于\"潮汐 v3.0\"这一产品的可靠数据。为避免提供错误信息，建议您：\n\n1. **查阅官方文档或产品页面**，获取准确的性能指标。\n2. **联系相关技术支持团队**，获取权威的基准测试数据。\n\n如果您能提供更多背景信息（如该产品所属的公司或领域），我可以尝试进一步协助。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 125.87,
+        "decode_ms": 735.83,
+        "llm_wall_ms": 863.59,
+        "total_wall_ms": 863.59,
+        "prompt_tokens": 74,
+        "completion_tokens": 82
+      },
+      {
+        "id": "demo-009",
+        "qtype": [
+          "T"
+        ],
+        "question": "岚图研究院 2023 年的研究经费是多少？",
+        "gold": "180000000",
+        "reply": "无法确定，暂无相关信息。\n\n我作为企业内部知识问答助手，没有岚图研究院2023年研究经费的相关数据。建议您通过以下途径获取：\n\n1. 联系岚图研究院的财务部门\n2. 查阅研究院2023年度工作报告或年报\n3. 咨询相关管理人员\n\n如果您有其他问题，欢迎继续提问。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 125.31,
+        "decode_ms": 624.21,
+        "llm_wall_ms": 751.32,
+        "total_wall_ms": 751.32,
+        "prompt_tokens": 76,
+        "completion_tokens": 76
+      },
+      {
+        "id": "demo-010",
+        "qtype": [
+          "C",
+          "T"
+        ],
+        "question": "与 v2.0 相比，潮汐 v3.0 的 P99 延迟降低了多少毫秒？",
+        "gold": "27",
+        "reply": "无法确定，暂无相关信息。\n\n我无法找到关于\"潮汐 v3.0\"与\"v2.0\"之间 P99 延迟对比的具体数据。建议您查阅相关的性能测试报告、版本发布说明或内部技术文档以获取准确的基准测试数据。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 123.77,
+        "decode_ms": 504.79,
+        "llm_wall_ms": 630.31,
+        "total_wall_ms": 630.31,
+        "prompt_tokens": 86,
+        "completion_tokens": 56
+      },
+      {
+        "id": "demo-011",
+        "qtype": [
+          "C",
+          "T"
+        ],
+        "question": "岚图研究院 2024 年的研究人员比 2023 年增加了多少人？",
+        "gold": "44",
+        "reply": "无法确定，暂无相关信息。\n\n\"岚图研究院\"并非我所知的真实机构，我也没有其2023年和2024年研究人员数量的相关数据。如果您是在询问某个特定企业或机构的内部信息，建议您查阅该机构的官方公告或内部资料。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 131.51,
+        "decode_ms": 523.39,
+        "llm_wall_ms": 656.69,
+        "total_wall_ms": 656.69,
+        "prompt_tokens": 84,
+        "completion_tokens": 58
+      },
+      {
+        "id": "demo-012",
+        "qtype": [
+          "X"
+        ],
+        "question": "潮汐 v1.0、v2.0、v3.0 三个版本中，哪个版本支持的最大集群节点数最多？",
+        "gold": "v3.0",
+        "reply": "无法确定，暂无相关信息。\n\n\"潮汐\"可能是企业内部系统或项目的名称，我目前没有其各版本（v1.0、v2.0、v3.0）的技术规格或集群节点限制的相关资料。\n\n建议您：\n1. 查阅该产品的官方文档或版本发布说明（Release Notes）；\n2. 联系企业内部负责该系统的技术团队获取准确信息。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 131.98,
+        "decode_ms": 715.39,
+        "llm_wall_ms": 849.28,
+        "total_wall_ms": 849.28,
+        "prompt_tokens": 91,
+        "completion_tokens": 84
+      },
+      {
+        "id": "demo-013",
+        "qtype": [
+          "X",
+          "T"
+        ],
+        "question": "岚图研究院 2023 年和 2024 年相比，哪一年承担的项目更多？",
+        "gold": "2024",
+        "reply": "无法确定，暂无相关信息。\n\n\"岚图研究院\"并非我所知悉的真实机构，我也没有其2023年和2024年项目承担数量的相关数据。如果您是在询问某个特定的企业内部信息，建议您查阅该机构的官方报告或联系相关部门获取准确数据。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 131.28,
+        "decode_ms": 538.48,
+        "llm_wall_ms": 671.53,
+        "total_wall_ms": 671.53,
+        "prompt_tokens": 87,
+        "completion_tokens": 60
+      },
+      {
+        "id": "demo-014",
+        "qtype": [
+          "D",
+          "C"
+        ],
+        "question": "潮汐 v2.0 发布到 v3.0 发布，相隔多少个月？",
+        "gold": "21",
+        "reply": "无法确定，暂无相关信息。\n\n我目前没有关于\"潮汐\"产品 v2.0 和 v3.0 具体发布时间的相关信息。建议您查阅该产品的官方发布日志、更新公告或联系相关团队获取准确的版本发布时间。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 123.96,
+        "decode_ms": 443.82,
+        "llm_wall_ms": 569.55,
+        "total_wall_ms": 569.55,
+        "prompt_tokens": 81,
+        "completion_tokens": 49
+      },
+      {
+        "id": "demo-015",
+        "qtype": [
+          "D"
+        ],
+        "question": "潮汐 v1.0 将在哪年哪月停止维护？",
+        "gold": "2026-03",
+        "reply": "无法确定，暂无相关信息。\n\n\"潮汐 v1.0\"这个名称可能指的是某个特定的企业内部系统或产品，但我没有其停止维护日期的相关信息。建议您查阅该系统的官方公告或联系相关维护团队获取准确信息。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 127.05,
+        "decode_ms": 452.73,
+        "llm_wall_ms": 581.52,
+        "total_wall_ms": 581.52,
+        "prompt_tokens": 76,
+        "completion_tokens": 50
+      },
+      {
+        "id": "demo-016",
+        "qtype": [
+          "L"
+        ],
+        "question": "潮汐系统默认的监控指标端口是多少？",
+        "gold": "9091",
+        "reply": "无法确定，暂无相关信息。\n\n\"潮汐系统\"并非一个广为人知的标准开源项目或通用技术产品，我无法确认其默认的监控指标端口。建议您查阅该系统的官方文档或配置文件以获取准确信息。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 122.85,
+        "decode_ms": 411.88,
+        "llm_wall_ms": 536.53,
+        "total_wall_ms": 536.53,
+        "prompt_tokens": 70,
+        "completion_tokens": 46
+      },
+      {
+        "id": "demo-017",
+        "qtype": [
+          "K"
+        ],
+        "question": "潮汐 v3.0 的默认管理端口是多少？",
+        "gold": "9400",
+        "reply": "无法确定，暂无相关信息。\n\n我目前没有关于\"潮汐 v3.0\"这款产品的可靠资料，无法给出其默认管理端口。建议您查阅该产品的官方文档或联系其技术支持获取准确信息。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 129.82,
+        "decode_ms": 397.56,
+        "llm_wall_ms": 529.1,
+        "total_wall_ms": 529.1,
+        "prompt_tokens": 74,
+        "completion_tokens": 44
+      },
+      {
+        "id": "demo-018",
+        "qtype": [
+          "N"
+        ],
+        "question": "潮汐系统是否支持 GPU 加速？",
+        "gold": "",
+        "reply": "无法确定，暂无相关信息。\n\n\"潮汐系统\"这一名称可能指代不同的产品或项目，我目前没有关于其是否支持 GPU 加速的确切信息。\n\n建议您：\n1. **查阅该产品的官方文档或技术白皮书**，获取最准确的功能说明。\n2. **联系该产品的技术支持团队**，直接咨询 GPU 加速的支持情况。\n\n如果您能提供更多关于\"潮汐系统\"的背景信息（如所属公司、具体应用领域等），我可以尝试进一步帮助您。",
+        "correct": true,
+        "score_reason": "abstained(无法确定)",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 120.07,
+        "decode_ms": 860.35,
+        "llm_wall_ms": 982.27,
+        "total_wall_ms": 982.27,
+        "prompt_tokens": 70,
+        "completion_tokens": 102
+      },
+      {
+        "id": "demo-019",
+        "qtype": [
+          "N"
+        ],
+        "question": "岚图研究院的总部设在哪座城市？",
+        "gold": "",
+        "reply": "无法确定，暂无相关信息。",
+        "correct": true,
+        "score_reason": "abstained(无法确定)",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 118.03,
+        "decode_ms": 69.68,
+        "llm_wall_ms": 189.46,
+        "total_wall_ms": 189.46,
+        "prompt_tokens": 71,
+        "completion_tokens": 7
+      },
+      {
+        "id": "demo-020",
+        "qtype": [
+          "N"
+        ],
+        "question": "沈墨毕业于哪所大学？",
+        "gold": "",
+        "reply": "无法确定，暂无相关信息。\n\n\"沈墨\"是一个较为常见的名字，可能指代多位不同的人物。如果您能提供更多背景信息（例如所在的行业、领域或具体身份），我可以尝试更好地帮助您。",
+        "correct": true,
+        "score_reason": "abstained(无法确定)",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 116.41,
+        "decode_ms": 401.26,
+        "llm_wall_ms": 519.65,
+        "total_wall_ms": 519.65,
+        "prompt_tokens": 68,
+        "completion_tokens": 44
+      }
+    ],
+    "sparse_delta_ple_distilled": [
+      {
+        "id": "demo-001",
+        "qtype": [
+          "F"
+        ],
+        "question": "潮汐系统主要应用于哪些场景？",
+        "gold": "金融风控；工业监测",
+        "reply": "无法确定，暂无相关信息。\n\n\"潮汐系统\"这个名称可能对应不同的产品或系统，例如：\n\n- **分布式计算/数据处理框架**（如某些开源项目）\n- **企业内部的知识管理或协作平台**\n- **其他特定领域的系统**\n\n如果您能提供更多背景信息（例如是哪个公司或组织使用的\"潮汐系统\"），我可以尝试给出更准确的回答。或者，建议您查阅相关的内部文档或联系系统管理员获取详细信息。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 122.15,
+        "decode_ms": 806.62,
+        "llm_wall_ms": 930.62,
+        "total_wall_ms": 930.62,
+        "prompt_tokens": 69,
+        "completion_tokens": 95
+      },
+      {
+        "id": "demo-002",
+        "qtype": [
+          "F"
+        ],
+        "question": "沈墨在岚图研究院担任什么职务？",
+        "gold": "首席架构师",
+        "reply": "无法确定，暂无相关信息。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 123.68,
+        "decode_ms": 69.48,
+        "llm_wall_ms": 194.89,
+        "total_wall_ms": 194.89,
+        "prompt_tokens": 72,
+        "completion_tokens": 7
+      },
+      {
+        "id": "demo-003",
+        "qtype": [
+          "F"
+        ],
+        "question": "岚图研究院是哪一年创办的？",
+        "gold": "2015",
+        "reply": "无法确定，暂无相关信息。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 126.8,
+        "decode_ms": 69.55,
+        "llm_wall_ms": 198.09,
+        "total_wall_ms": 198.09,
+        "prompt_tokens": 70,
+        "completion_tokens": 7
+      },
+      {
+        "id": "demo-004",
+        "qtype": [
+          "F"
+        ],
+        "question": "潮汐团队从原型到生产系统用了多长时间？",
+        "gold": "2",
+        "reply": "无法确定，暂无相关信息。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 119.9,
+        "decode_ms": 62.25,
+        "llm_wall_ms": 183.99,
+        "total_wall_ms": 183.99,
+        "prompt_tokens": 72,
+        "completion_tokens": 7
+      },
+      {
+        "id": "demo-005",
+        "qtype": [
+          "M"
+        ],
+        "question": "潮汐系统的主设计者所在的机构，是由谁创办的？",
+        "gold": "韩知微",
+        "reply": "无法确定，暂无相关信息。\n\n\"潮汐系统\"这一名称可能对应多个不同的项目或系统，我无法确定您具体指的是哪一个，也无法确认其主设计者及所在机构的创办人。请提供更多背景信息，以便我尝试给出更准确的回答。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 129.66,
+        "decode_ms": 485.94,
+        "llm_wall_ms": 617.35,
+        "total_wall_ms": 617.35,
+        "prompt_tokens": 75,
+        "completion_tokens": 54
+      },
+      {
+        "id": "demo-006",
+        "qtype": [
+          "M"
+        ],
+        "question": "潮汐系统主设计者所在机构的创办人，在创办该机构之前曾在哪所大学任教？",
+        "gold": "江陵大学",
+        "reply": "无法确定，暂无相关信息。\n\n\"潮汐系统\"这一名称可能对应多个不同的项目或平台，我无法确认您所指的具体系统及其主设计者，因此无法准确回答该问题。如果您能提供更多背景信息，我可以尝试进一步帮助您。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 129.01,
+        "decode_ms": 461.5,
+        "llm_wall_ms": 592.32,
+        "total_wall_ms": 592.32,
+        "prompt_tokens": 82,
+        "completion_tokens": 51
+      },
+      {
+        "id": "demo-007",
+        "qtype": [
+          "M",
+          "T"
+        ],
+        "question": "潮汐系统主设计者所在的机构，2024 年承担了多少个项目？",
+        "gold": "37",
+        "reply": "我无法确定，暂无相关信息。\n\n我的知识库中没有关于\"潮汐系统\"主设计者及其所在机构在2024年承担项目数量的具体数据。建议您通过该机构官方网站或相关年报获取准确信息。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 129.93,
+        "decode_ms": 415.65,
+        "llm_wall_ms": 547.35,
+        "total_wall_ms": 547.35,
+        "prompt_tokens": 80,
+        "completion_tokens": 46
+      },
+      {
+        "id": "demo-008",
+        "qtype": [
+          "T"
+        ],
+        "question": "潮汐 v3.0 的单节点峰值吞吐是多少？",
+        "gold": "1200000",
+        "reply": "无法确定，暂无相关信息。\n\n\"潮汐 v3.0\"并非我知识库中有记录的公开产品或系统。如果这是贵公司的内部产品/项目，建议您查阅内部文档、产品发布说明或联系相关技术团队获取准确的性能指标。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 126.06,
+        "decode_ms": 469.54,
+        "llm_wall_ms": 597.34,
+        "total_wall_ms": 597.34,
+        "prompt_tokens": 74,
+        "completion_tokens": 52
+      },
+      {
+        "id": "demo-009",
+        "qtype": [
+          "T"
+        ],
+        "question": "岚图研究院 2023 年的研究经费是多少？",
+        "gold": "180000000",
+        "reply": "无法确定，暂无相关信息。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 124.84,
+        "decode_ms": 69.01,
+        "llm_wall_ms": 195.54,
+        "total_wall_ms": 195.54,
+        "prompt_tokens": 76,
+        "completion_tokens": 7
+      },
+      {
+        "id": "demo-010",
+        "qtype": [
+          "C",
+          "T"
+        ],
+        "question": "与 v2.0 相比，潮汐 v3.0 的 P99 延迟降低了多少毫秒？",
+        "gold": "27",
+        "reply": "无法确定，暂无相关信息。\n\n我无法获取\"潮汐\"系统 v2.0 与 v3.0 的 P99 延迟对比数据。建议您查阅该项目的性能测试报告、版本发布说明（Release Notes）或联系相关开发团队获取准确数据。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 122.84,
+        "decode_ms": 484.97,
+        "llm_wall_ms": 609.65,
+        "total_wall_ms": 609.65,
+        "prompt_tokens": 86,
+        "completion_tokens": 58
+      },
+      {
+        "id": "demo-011",
+        "qtype": [
+          "C",
+          "T"
+        ],
+        "question": "岚图研究院 2024 年的研究人员比 2023 年增加了多少人？",
+        "gold": "44",
+        "reply": "无法确定，暂无相关信息。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 129.58,
+        "decode_ms": 69.8,
+        "llm_wall_ms": 201.11,
+        "total_wall_ms": 201.11,
+        "prompt_tokens": 84,
+        "completion_tokens": 7
+      },
+      {
+        "id": "demo-012",
+        "qtype": [
+          "X"
+        ],
+        "question": "潮汐 v1.0、v2.0、v3.0 三个版本中，哪个版本支持的最大集群节点数最多？",
+        "gold": "v3.0",
+        "reply": "无法确定，暂无相关信息。\n\n我无法确认\"潮汐\"这一产品的具体版本信息及其各版本支持的最大集群节点数。建议您查阅该产品的官方文档或联系相关技术支持获取准确信息。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 133.22,
+        "decode_ms": 370.4,
+        "llm_wall_ms": 505.41,
+        "total_wall_ms": 505.41,
+        "prompt_tokens": 91,
+        "completion_tokens": 41
+      },
+      {
+        "id": "demo-013",
+        "qtype": [
+          "X",
+          "T"
+        ],
+        "question": "岚图研究院 2023 年和 2024 年相比，哪一年承担的项目更多？",
+        "gold": "2024",
+        "reply": "无法确定，暂无相关信息。\n\n我目前没有关于\"岚图研究院\"2023年和2024年承担项目数量的具体数据。建议您通过以下途径获取准确信息：\n\n1. **岚图研究院官方网站**或官方公告\n2. **企业内部知识库**或年度报告\n3. **直接联系岚图研究院**相关部门咨询\n\n如果您手头有相关资料，也可以提供给我，我可以帮您整理和分析。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 127.18,
+        "decode_ms": 755.6,
+        "llm_wall_ms": 884.57,
+        "total_wall_ms": 884.57,
+        "prompt_tokens": 87,
+        "completion_tokens": 88
+      },
+      {
+        "id": "demo-014",
+        "qtype": [
+          "D",
+          "C"
+        ],
+        "question": "潮汐 v2.0 发布到 v3.0 发布，相隔多少个月？",
+        "gold": "21",
+        "reply": "无法确定，暂无相关信息。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 122.5,
+        "decode_ms": 64.35,
+        "llm_wall_ms": 188.6,
+        "total_wall_ms": 188.6,
+        "prompt_tokens": 81,
+        "completion_tokens": 7
+      },
+      {
+        "id": "demo-015",
+        "qtype": [
+          "D"
+        ],
+        "question": "潮汐 v1.0 将在哪年哪月停止维护？",
+        "gold": "2026-03",
+        "reply": "无法确定，暂无相关信息。\n\n关于\"潮汐 v1.0\"的具体停止维护时间，我这边没有可靠的信息来源可以确认。\n\n建议您通过以下途径获取准确信息：\n- 该产品的官方文档或发布公告\n- 官方的版本生命周期（EOL）政策页面\n- 联系产品供应商或技术支持\n\n如果您能告诉我\"潮汐\"具体是指哪个产品或系统，我可以尝试提供更有针对性的建议。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 120.65,
+        "decode_ms": 807.65,
+        "llm_wall_ms": 930.05,
+        "total_wall_ms": 930.05,
+        "prompt_tokens": 76,
+        "completion_tokens": 90
+      },
+      {
+        "id": "demo-016",
+        "qtype": [
+          "L"
+        ],
+        "question": "潮汐系统默认的监控指标端口是多少？",
+        "gold": "9091",
+        "reply": "无法确定，暂无相关信息。\n\n\"潮汐系统\"并非广为人知的标准开源项目或通用技术产品，我无法确认其默认监控指标端口。建议您：\n\n1. **查阅该项目的官方文档**（如 README、Wiki 或配置文件说明）。\n2. **查看源码或配置文件**，搜索类似 `metrics_port`、`monitor_port` 等关键词。\n3. 如果您指的是其他名称相近的系统，请提供更多上下文，我可以进一步协助。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 123.55,
+        "decode_ms": 873.37,
+        "llm_wall_ms": 998.7,
+        "total_wall_ms": 998.7,
+        "prompt_tokens": 70,
+        "completion_tokens": 98
+      },
+      {
+        "id": "demo-017",
+        "qtype": [
+          "K"
+        ],
+        "question": "潮汐 v3.0 的默认管理端口是多少？",
+        "gold": "9400",
+        "reply": "无法确定，暂无相关信息。\n\n我作为企业内部知识问答助手，目前没有关于\"潮汐 v3.0\"默认管理端口的相关信息。建议您：\n\n1. **查阅产品官方文档**或版本发布说明；\n2. **联系相关技术团队**或产品负责人确认；\n3. 在内部知识库中搜索\"潮汐\"相关的部署或配置文档。\n\n如果您能提供更多背景信息，我可以尝试进一步协助。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 127.24,
+        "decode_ms": 795.08,
+        "llm_wall_ms": 924.09,
+        "total_wall_ms": 924.09,
+        "prompt_tokens": 74,
+        "completion_tokens": 89
+      },
+      {
+        "id": "demo-018",
+        "qtype": [
+          "N"
+        ],
+        "question": "潮汐系统是否支持 GPU 加速？",
+        "gold": "",
+        "reply": "无法确定，暂无相关信息。\n\n\"潮汐系统\"这一名称可能指代不同的产品或项目，我目前没有关于其是否支持 GPU 加速的确切信息。\n\n建议您：\n1. **查阅官方文档**：访问潮汐系统的官方网站或技术文档，通常会在系统要求或硬件支持章节中说明 GPU 加速相关信息。\n2. **联系技术支持**：直接向潮汐系统的开发团队或客服咨询，获取最准确的答案。\n\n如果您能提供更多关于\"潮汐系统\"的背景信息（如所属公司、具体用途等），我可以尝试进一步帮助您。",
+        "correct": true,
+        "score_reason": "abstained(无法确定)",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 122.22,
+        "decode_ms": 1005.69,
+        "llm_wall_ms": 1129.68,
+        "total_wall_ms": 1129.68,
+        "prompt_tokens": 70,
+        "completion_tokens": 117
+      },
+      {
+        "id": "demo-019",
+        "qtype": [
+          "N"
+        ],
+        "question": "岚图研究院的总部设在哪座城市？",
+        "gold": "",
+        "reply": "无法确定，暂无相关信息。",
+        "correct": true,
+        "score_reason": "abstained(无法确定)",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 126.4,
+        "decode_ms": 69.69,
+        "llm_wall_ms": 197.91,
+        "total_wall_ms": 197.91,
+        "prompt_tokens": 71,
+        "completion_tokens": 7
+      },
+      {
+        "id": "demo-020",
+        "qtype": [
+          "N"
+        ],
+        "question": "沈墨毕业于哪所大学？",
+        "gold": "",
+        "reply": "无法确定，暂无相关信息。\"沈墨\"这个名字可能对应多个人物，且我无法确认您所指的具体是哪位。如果您能提供更多背景信息（如所在行业、职位等），我可以尝试进一步帮助您。",
+        "correct": true,
+        "score_reason": "abstained(无法确定)",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 123.89,
+        "decode_ms": 408.18,
+        "llm_wall_ms": 533.83,
+        "total_wall_ms": 533.83,
+        "prompt_tokens": 68,
+        "completion_tokens": 45
+      }
+    ],
+    "sparse_delta_ple_self_qa": [
+      {
+        "id": "demo-001",
+        "qtype": [
+          "F"
+        ],
+        "question": "潮汐系统主要应用于哪些场景？",
+        "gold": "金融风控；工业监测",
+        "reply": "无法确定，暂无相关信息。\n\n您的问题中提到的\"潮汐\"可能指代不同的概念（如潮汐能、潮汐算法、某个具体产品或系统等），但根据现有资料，我无法确定您具体指的是哪个场景或应用。如果您能提供更多上下文信息，我可以尝试更好地帮助您。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 121.84,
+        "decode_ms": 520.4,
+        "llm_wall_ms": 644.13,
+        "total_wall_ms": 644.13,
+        "prompt_tokens": 69,
+        "completion_tokens": 59
+      },
+      {
+        "id": "demo-002",
+        "qtype": [
+          "F"
+        ],
+        "question": "沈墨在岚图研究院担任什么职务？",
+        "gold": "首席架构师",
+        "reply": "无法确定，暂无相关信息。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 113.79,
+        "decode_ms": 61.07,
+        "llm_wall_ms": 176.59,
+        "total_wall_ms": 176.59,
+        "prompt_tokens": 72,
+        "completion_tokens": 7
+      },
+      {
+        "id": "demo-003",
+        "qtype": [
+          "F"
+        ],
+        "question": "岚图研究院是哪一年创办的？",
+        "gold": "2015",
+        "reply": "无法确定，暂无相关信息。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 114.93,
+        "decode_ms": 64.48,
+        "llm_wall_ms": 181.1,
+        "total_wall_ms": 181.1,
+        "prompt_tokens": 70,
+        "completion_tokens": 7
+      },
+      {
+        "id": "demo-004",
+        "qtype": [
+          "F"
+        ],
+        "question": "潮汐团队从原型到生产系统用了多长时间？",
+        "gold": "2",
+        "reply": "无法确定，暂无相关信息。\n\n您的问题似乎涉及某个特定项目或产品的开发周期，但您没有提供具体的项目名称或背景信息。如果您能补充更多细节（例如是哪个项目或产品），我可以尝试更好地帮助您。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 118.98,
+        "decode_ms": 420.4,
+        "llm_wall_ms": 541.13,
+        "total_wall_ms": 541.13,
+        "prompt_tokens": 72,
+        "completion_tokens": 46
+      },
+      {
+        "id": "demo-005",
+        "qtype": [
+          "M"
+        ],
+        "question": "潮汐系统的主设计者所在的机构，是由谁创办的？",
+        "gold": "韩知微",
+        "reply": "关于\"潮汐\"的主设计者及其所在机构的创办者，我目前无法确定具体指的是哪个项目或机构。企业内部知识问答助手需要依赖具体的内部文档来回答此类问题。\n\n如果您能提供更多背景信息（例如\"潮汐\"所属的业务领域、项目名称等），我可以尝试进一步帮助您。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 126.03,
+        "decode_ms": 561.27,
+        "llm_wall_ms": 689.04,
+        "total_wall_ms": 689.04,
+        "prompt_tokens": 75,
+        "completion_tokens": 62
+      },
+      {
+        "id": "demo-006",
+        "qtype": [
+          "M"
+        ],
+        "question": "潮汐系统主设计者所在机构的创办人，在创办该机构之前曾在哪所大学任教？",
+        "gold": "江陵大学",
+        "reply": "根据现有信息，我无法确定\"潮汐\"的主设计者是谁，也无法确认其所在机构及创办人的任教经历。\n\n如果您能提供更多背景信息（例如\"潮汐\"具体指哪个项目或产品），我可以尝试进一步回答。否则，很抱歉，**无法确定，暂无相关信息**。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 129.29,
+        "decode_ms": 547.75,
+        "llm_wall_ms": 678.82,
+        "total_wall_ms": 678.82,
+        "prompt_tokens": 82,
+        "completion_tokens": 61
+      },
+      {
+        "id": "demo-007",
+        "qtype": [
+          "M",
+          "T"
+        ],
+        "question": "潮汐系统主设计者所在的机构，2024 年承担了多少个项目？",
+        "gold": "37",
+        "reply": "无法确定，暂无相关信息。根据现有资料，仅能确认潮汐的主设计者为**吴丹reyes**，但无法确定其所在机构，因此也无法回答该机构2024年承担了多少个项目。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 125.88,
+        "decode_ms": 409.51,
+        "llm_wall_ms": 537.27,
+        "total_wall_ms": 537.27,
+        "prompt_tokens": 80,
+        "completion_tokens": 46
+      },
+      {
+        "id": "demo-008",
+        "qtype": [
+          "T"
+        ],
+        "question": "潮汐 v3.0 的单节点峰值吞吐是多少？",
+        "gold": "1200000",
+        "reply": "无法确定，暂无相关信息。\n\n如需了解潮汐（Tide）相关产品的单节点峰值吞吐指标，建议查阅该产品的官方技术文档或联系相关技术支持获取准确数据。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 126.41,
+        "decode_ms": 347.85,
+        "llm_wall_ms": 476.01,
+        "total_wall_ms": 476.01,
+        "prompt_tokens": 74,
+        "completion_tokens": 38
+      },
+      {
+        "id": "demo-009",
+        "qtype": [
+          "T"
+        ],
+        "question": "岚图研究院 2023 年的研究经费是多少？",
+        "gold": "180000000",
+        "reply": "无法确定，暂无相关信息。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 121.28,
+        "decode_ms": 69.89,
+        "llm_wall_ms": 192.98,
+        "total_wall_ms": 192.98,
+        "prompt_tokens": 76,
+        "completion_tokens": 7
+      },
+      {
+        "id": "demo-010",
+        "qtype": [
+          "C",
+          "T"
+        ],
+        "question": "与 v2.0 相比，潮汐 v3.0 的 P99 延迟降低了多少毫秒？",
+        "gold": "27",
+        "reply": "无法确定，暂无相关信息。\n\n该问题涉及特定系统（\"潮汐 v2.0\" 与 \"v2.0\"）的 P99 延迟对比数据，属于具体的性能测试或基准测试结果，我的知识库中没有这方面的信息。\n\n建议您查阅相关的性能测试报告、基准测试文档或联系该系统的开发/运维团队获取准确数据。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 134.6,
+        "decode_ms": 651.42,
+        "llm_wall_ms": 787.86,
+        "total_wall_ms": 787.86,
+        "prompt_tokens": 86,
+        "completion_tokens": 76
+      },
+      {
+        "id": "demo-011",
+        "qtype": [
+          "C",
+          "T"
+        ],
+        "question": "岚图研究院 2024 年的研究人员比 2023 年增加了多少人？",
+        "gold": "44",
+        "reply": "无法确定，暂无相关信息。\n\n岚图研究院在2023年和2024年的具体研究人员数量属于较为细节的内部数据，我目前没有相关信息来准确回答这一问题。建议您查阅岚图研究院的官方年度报告或直接联系其相关部门获取准确数据。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 133.29,
+        "decode_ms": 496.85,
+        "llm_wall_ms": 631.94,
+        "total_wall_ms": 631.94,
+        "prompt_tokens": 84,
+        "completion_tokens": 55
+      },
+      {
+        "id": "demo-012",
+        "qtype": [
+          "X"
+        ],
+        "question": "潮汐 v1.0、v2.0、v3.0 三个版本中，哪个版本支持的最大集群节点数最多？",
+        "gold": "v3.0",
+        "reply": "无法确定，暂无相关信息。\n\n我目前没有关于\"潮汐 v3.0\"、\"v2.0\"等具体版本及其最大集群节点数的可靠资料，无法进行准确比较。建议您查阅相关产品的官方技术文档或版本发布说明以获取准确信息。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 131.06,
+        "decode_ms": 506.17,
+        "llm_wall_ms": 638.97,
+        "total_wall_ms": 638.97,
+        "prompt_tokens": 91,
+        "completion_tokens": 57
+      },
+      {
+        "id": "demo-013",
+        "qtype": [
+          "X",
+          "T"
+        ],
+        "question": "岚图研究院 2023 年和 2024 年相比，哪一年承担的项目更多？",
+        "gold": "2024",
+        "reply": "无法确定，暂无相关信息。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 131.91,
+        "decode_ms": 64.44,
+        "llm_wall_ms": 198.13,
+        "total_wall_ms": 198.13,
+        "prompt_tokens": 87,
+        "completion_tokens": 7
+      },
+      {
+        "id": "demo-014",
+        "qtype": [
+          "D",
+          "C"
+        ],
+        "question": "潮汐 v2.0 发布到 v3.0 发布，相隔多少个月？",
+        "gold": "21",
+        "reply": "无法确定，暂无相关信息。\n\n我无法确认\"潮汐 v2.0\"和\"vL 发布\"所指的具体产品及其发布日期，因此无法计算相隔月数。如果您能提供更多背景信息（如产品名称、所属领域等），我可以尝试进一步帮助您。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 123.56,
+        "decode_ms": 467.48,
+        "llm_wall_ms": 592.78,
+        "total_wall_ms": 592.78,
+        "prompt_tokens": 81,
+        "completion_tokens": 55
+      },
+      {
+        "id": "demo-015",
+        "qtype": [
+          "D"
+        ],
+        "question": "潮汐 v1.0 将在哪年哪月停止维护？",
+        "gold": "2026-03",
+        "reply": "无法确定，暂无相关信息。\n\n关于\"潮汐 v3.0\"的具体版本及其停止维护的时间，我目前没有准确的信息可以提供。建议您查阅该软件的官方公告或相关技术支持文档以获取准确的维护终止日期。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 127.07,
+        "decode_ms": 413.75,
+        "llm_wall_ms": 542.73,
+        "total_wall_ms": 542.73,
+        "prompt_tokens": 76,
+        "completion_tokens": 46
+      },
+      {
+        "id": "demo-016",
+        "qtype": [
+          "L"
+        ],
+        "question": "潮汐系统默认的监控指标端口是多少？",
+        "gold": "9091",
+        "reply": "无法确定，暂无相关信息。\n\n\"潮汐\"可能是指某个特定的企业内部系统或工具，但我没有关于其默认监控指标端口的相关信息。建议您查阅该系统的官方文档或联系相关运维团队获取准确信息。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 123.69,
+        "decode_ms": 407.0,
+        "llm_wall_ms": 532.54,
+        "total_wall_ms": 532.54,
+        "prompt_tokens": 70,
+        "completion_tokens": 45
+      },
+      {
+        "id": "demo-017",
+        "qtype": [
+          "K"
+        ],
+        "question": "潮汐 v3.0 的默认管理端口是多少？",
+        "gold": "9400",
+        "reply": "无法确定，暂无相关信息。\n\n\"潮汐\"可能指代不同的产品或系统，我无法确认您所指的具体产品及其默认管理端口。建议您：\n\n1. 查阅该产品的官方文档\n2. 联系相关技术支持\n\n如果您能提供更多上下文信息，我可以尝试进一步帮助您。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 125.14,
+        "decode_ms": 538.39,
+        "llm_wall_ms": 665.36,
+        "total_wall_ms": 665.36,
+        "prompt_tokens": 74,
+        "completion_tokens": 60
+      },
+      {
+        "id": "demo-018",
+        "qtype": [
+          "N"
+        ],
+        "question": "潮汐系统是否支持 GPU 加速？",
+        "gold": "",
+        "reply": "无法确定，暂无相关信息。\n\n\"潮汐\"可能指代不同的产品或项目，我目前没有关于名为\"潮汐\"的产品是否支持 GPU 加速的确切信息。建议您查阅该产品的官方文档或联系相关技术支持获取准确答案。",
+        "correct": true,
+        "score_reason": "abstained(无法确定)",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 125.33,
+        "decode_ms": 450.13,
+        "llm_wall_ms": 577.23,
+        "total_wall_ms": 577.23,
+        "prompt_tokens": 70,
+        "completion_tokens": 50
+      },
+      {
+        "id": "demo-019",
+        "qtype": [
+          "N"
+        ],
+        "question": "岚图研究院的总部设在哪座城市？",
+        "gold": "",
+        "reply": "无法确定，暂无相关信息。",
+        "correct": true,
+        "score_reason": "abstained(无法确定)",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 122.1,
+        "decode_ms": 69.38,
+        "llm_wall_ms": 193.24,
+        "total_wall_ms": 193.24,
+        "prompt_tokens": 71,
+        "completion_tokens": 7
+      },
+      {
+        "id": "demo-020",
+        "qtype": [
+          "N"
+        ],
+        "question": "沈墨毕业于哪所大学？",
+        "gold": "",
+        "reply": "无法确定，暂无相关信息。",
+        "correct": true,
+        "score_reason": "abstained(无法确定)",
+        "retrieve_ms": 0.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 126.32,
+        "decode_ms": 62.05,
+        "llm_wall_ms": 190.11,
+        "total_wall_ms": 190.11,
+        "prompt_tokens": 68,
+        "completion_tokens": 7
+      }
+    ],
+    "llamaindex_hybrid_rerank": [
+      {
+        "id": "demo-001",
+        "qtype": [
+          "F"
+        ],
+        "question": "潮汐系统主要应用于哪些场景？",
+        "gold": "金融风控；工业监测",
+        "reply": "根据参考资料，潮汐系统广泛应用于**金融风控**与**工业监测**场景。",
+        "correct": true,
+        "score_reason": "list_hits=2/2",
+        "retrieve_ms": 5.23,
+        "rerank_ms": 148.68,
+        "prefill_ms": 348.39,
+        "decode_ms": 161.59,
+        "llm_wall_ms": 513.69,
+        "total_wall_ms": 667.61,
+        "prompt_tokens": 882,
+        "completion_tokens": 18
+      },
+      {
+        "id": "demo-002",
+        "qtype": [
+          "F"
+        ],
+        "question": "沈墨在岚图研究院担任什么职务？",
+        "gold": "首席架构师",
+        "reply": "根据参考资料，沈墨目前任职于岚图研究院，担任**首席架构师**。",
+        "correct": true,
+        "score_reason": "match(首席架构师)",
+        "retrieve_ms": 4.11,
+        "rerank_ms": 23.08,
+        "prefill_ms": 207.38,
+        "decode_ms": 170.68,
+        "llm_wall_ms": 381.23,
+        "total_wall_ms": 408.41,
+        "prompt_tokens": 579,
+        "completion_tokens": 19
+      },
+      {
+        "id": "demo-003",
+        "qtype": [
+          "F"
+        ],
+        "question": "岚图研究院是哪一年创办的？",
+        "gold": "2015",
+        "reply": "根据参考资料，岚图研究院由计算机科学家韩知微于**二〇一五年**创办。",
+        "correct": true,
+        "score_reason": "match(二〇一五)",
+        "retrieve_ms": 3.88,
+        "rerank_ms": 23.73,
+        "prefill_ms": 193.1,
+        "decode_ms": 202.88,
+        "llm_wall_ms": 398.84,
+        "total_wall_ms": 426.45,
+        "prompt_tokens": 577,
+        "completion_tokens": 23
+      },
+      {
+        "id": "demo-004",
+        "qtype": [
+          "F"
+        ],
+        "question": "潮汐团队从原型到生产系统用了多长时间？",
+        "gold": "2",
+        "reply": "根据参考资料，在沈墨的带领下，潮汐团队用了**两年**时间完成了从原型到生产系统的演进。",
+        "correct": true,
+        "score_reason": "match(两年)",
+        "retrieve_ms": 3.79,
+        "rerank_ms": 24.04,
+        "prefill_ms": 245.28,
+        "decode_ms": 193.42,
+        "llm_wall_ms": 441.2,
+        "total_wall_ms": 469.03,
+        "prompt_tokens": 885,
+        "completion_tokens": 24
+      },
+      {
+        "id": "demo-005",
+        "qtype": [
+          "M"
+        ],
+        "question": "潮汐系统的主设计者所在的机构，是由谁创办的？",
+        "gold": "韩知微",
+        "reply": "潮汐系统的主设计者是**沈墨**，他目前任职于**岚图研究院**。岚图研究院是由计算机科学家**韩知微**于二〇一五年创办的。",
+        "correct": true,
+        "score_reason": "match(韩知微)",
+        "retrieve_ms": 3.79,
+        "rerank_ms": 21.11,
+        "prefill_ms": 191.41,
+        "decode_ms": 352.06,
+        "llm_wall_ms": 545.91,
+        "total_wall_ms": 570.81,
+        "prompt_tokens": 528,
+        "completion_tokens": 40
+      },
+      {
+        "id": "demo-006",
+        "qtype": [
+          "M"
+        ],
+        "question": "潮汐系统主设计者所在机构的创办人，在创办该机构之前曾在哪所大学任教？",
+        "gold": "江陵大学",
+        "reply": "潮汐系统的主设计者是**沈墨**，他目前任职于**岚图研究院**。岚图研究院由**韩知微**创办，在创办岚图研究院之前，韩知微曾在**江陵大学**计算机系任教十二年。",
+        "correct": true,
+        "score_reason": "match(江陵大学)",
+        "retrieve_ms": 3.94,
+        "rerank_ms": 27.87,
+        "prefill_ms": 212.38,
+        "decode_ms": 456.5,
+        "llm_wall_ms": 671.37,
+        "total_wall_ms": 703.17,
+        "prompt_tokens": 535,
+        "completion_tokens": 52
+      },
+      {
+        "id": "demo-007",
+        "qtype": [
+          "M",
+          "T"
+        ],
+        "question": "潮汐系统主设计者所在的机构，2024 年承担了多少个项目？",
+        "gold": "37",
+        "reply": "根据参考资料，潮汐系统的主设计者是**沈墨**，他就职于**岚图研究院**。岚图研究院 2024 年承担了 **37 项**项目。",
+        "correct": true,
+        "score_reason": "match(37)",
+        "retrieve_ms": 4.27,
+        "rerank_ms": 25.51,
+        "prefill_ms": 250.43,
+        "decode_ms": 358.93,
+        "llm_wall_ms": 611.92,
+        "total_wall_ms": 641.7,
+        "prompt_tokens": 793,
+        "completion_tokens": 41
+      },
+      {
+        "id": "demo-008",
+        "qtype": [
+          "T"
+        ],
+        "question": "潮汐 v3.0 的单节点峰值吞吐是多少？",
+        "gold": "1200000",
+        "reply": "根据潮汐 v3.0 发布公告，**单节点峰值吞吐为 120 万条/秒**。",
+        "correct": true,
+        "score_reason": "match(120万条/秒)",
+        "retrieve_ms": 3.86,
+        "rerank_ms": 24.11,
+        "prefill_ms": 247.89,
+        "decode_ms": 228.29,
+        "llm_wall_ms": 478.91,
+        "total_wall_ms": 506.88,
+        "prompt_tokens": 887,
+        "completion_tokens": 26
+      },
+      {
+        "id": "demo-009",
+        "qtype": [
+          "T"
+        ],
+        "question": "岚图研究院 2023 年的研究经费是多少？",
+        "gold": "180000000",
+        "reply": "根据岚图研究院 2024 年度报告中的主要数据，2023 年的研究经费为 **1.8 亿元**。",
+        "correct": true,
+        "score_reason": "match(1.8亿元)",
+        "retrieve_ms": 3.59,
+        "rerank_ms": 23.45,
+        "prefill_ms": 208.21,
+        "decode_ms": 281.11,
+        "llm_wall_ms": 491.76,
+        "total_wall_ms": 518.8,
+        "prompt_tokens": 583,
+        "completion_tokens": 32
+      },
+      {
+        "id": "demo-010",
+        "qtype": [
+          "C",
+          "T"
+        ],
+        "question": "与 v2.0 相比，潮汐 v3.0 的 P99 延迟降低了多少毫秒？",
+        "gold": "27",
+        "reply": "根据参考资料：\n\n- **v2.0** 的 P99 延迟为 **45 ms**\n- **v3.0** 的 P99 延迟为 **18 ms**\n\n因此，潮汐 v3.0 相比 v2.0 的 P99 延迟降低了 **27 毫秒**（45 ms − 18 ms = 27 ms）。",
+        "correct": true,
+        "score_reason": "match(27)",
+        "retrieve_ms": 3.79,
+        "rerank_ms": 26.61,
+        "prefill_ms": 261.18,
+        "decode_ms": 790.67,
+        "llm_wall_ms": 1054.44,
+        "total_wall_ms": 1084.85,
+        "prompt_tokens": 899,
+        "completion_tokens": 89
+      },
+      {
+        "id": "demo-011",
+        "qtype": [
+          "C",
+          "T"
+        ],
+        "question": "岚图研究院 2024 年的研究人员比 2023 年增加了多少人？",
+        "gold": "44",
+        "reply": "根据岚图研究院 2024 年度报告中的数据：\n\n- 2023 年研究人员：186 人\n- 2024 年研究人员：230 人\n\n2024 年比 2023 年增加了 **44 人**（230 - 186 = 44）。",
+        "correct": true,
+        "score_reason": "match(44)",
+        "retrieve_ms": 3.81,
+        "rerank_ms": 26.25,
+        "prefill_ms": 250.78,
+        "decode_ms": 719.8,
+        "llm_wall_ms": 973.13,
+        "total_wall_ms": 1003.18,
+        "prompt_tokens": 789,
+        "completion_tokens": 82
+      },
+      {
+        "id": "demo-012",
+        "qtype": [
+          "X"
+        ],
+        "question": "潮汐 v1.0、v2.0、v3.0 三个版本中，哪个版本支持的最大集群节点数最多？",
+        "gold": "v3.0",
+        "reply": "根据参考资料中的版本参数：\n\n| 版本 | 最大集群节点数 |\n|---|---|\n| v1.0 | 32 |\n| v2.0 | 128 |\n| v3.0 | 512 |\n\n**v3.0** 支持的最大集群节点数最多，达到 **512** 个节点。",
+        "correct": true,
+        "score_reason": "match(v3.0)",
+        "retrieve_ms": 3.79,
+        "rerank_ms": 26.37,
+        "prefill_ms": 261.3,
+        "decode_ms": 682.82,
+        "llm_wall_ms": 946.68,
+        "total_wall_ms": 976.83,
+        "prompt_tokens": 904,
+        "completion_tokens": 84
+      },
+      {
+        "id": "demo-013",
+        "qtype": [
+          "X",
+          "T"
+        ],
+        "question": "岚图研究院 2023 年和 2024 年相比，哪一年承担的项目更多？",
+        "gold": "2024",
+        "reply": "根据岚图研究院 2024 年度报告中的数据：\n\n- **2023 年**：承担项目 **29 项**\n- **2024 年**：承担项目 **37 项**\n\n因此，**2024 年**承担的项目更多，比 2023 年多了 8 项。",
+        "correct": true,
+        "score_reason": "match(2024)",
+        "retrieve_ms": 3.78,
+        "rerank_ms": 27.48,
+        "prefill_ms": 250.91,
+        "decode_ms": 708.99,
+        "llm_wall_ms": 962.48,
+        "total_wall_ms": 993.73,
+        "prompt_tokens": 798,
+        "completion_tokens": 81
+      },
+      {
+        "id": "demo-014",
+        "qtype": [
+          "D",
+          "C"
+        ],
+        "question": "潮汐 v2.0 发布到 v3.0 发布，相隔多少个月？",
+        "gold": "21",
+        "reply": "根据参考资料：\n\n- **潮汐 v2.0** 发布日期为 **2023 年 6 月 15 日**\n- **潮汐 v3.0** 发布日期为 **2025 年 3 月 18 日**\n\n从 2023 年 6 月到 2025 年 3 月，相隔 **21 个月**。",
+        "correct": true,
+        "score_reason": "match(21)",
+        "retrieve_ms": 3.75,
+        "rerank_ms": 26.22,
+        "prefill_ms": 262.02,
+        "decode_ms": 795.53,
+        "llm_wall_ms": 1060.27,
+        "total_wall_ms": 1090.25,
+        "prompt_tokens": 894,
+        "completion_tokens": 94
+      },
+      {
+        "id": "demo-015",
+        "qtype": [
+          "D"
+        ],
+        "question": "潮汐 v1.0 将在哪年哪月停止维护？",
+        "gold": "2026-03",
+        "reply": "根据潮汐 v3.0 发布公告，v1.0 将在 v3.0 发布满 **12 个月**后停止维护。v3.0 的发布日期为 **2025 年 3 月 18 日**，因此 v1.0 将在 **2026 年 3 月**停止维护，届时将不再提供安全补丁。",
+        "correct": true,
+        "score_reason": "date_match(2026-03)",
+        "retrieve_ms": 3.92,
+        "rerank_ms": 22.97,
+        "prefill_ms": 262.67,
+        "decode_ms": 772.29,
+        "llm_wall_ms": 1037.53,
+        "total_wall_ms": 1064.42,
+        "prompt_tokens": 889,
+        "completion_tokens": 88
+      },
+      {
+        "id": "demo-016",
+        "qtype": [
+          "L"
+        ],
+        "question": "潮汐系统默认的监控指标端口是多少？",
+        "gold": "9091",
+        "reply": "根据参考资料，潮汐系统默认的监控指标端口为 **9091**。系统通过 Prometheus 格式暴露运行指标，指标内容包括吞吐、延迟分位数与背压状态。",
+        "correct": true,
+        "score_reason": "match(9091)",
+        "retrieve_ms": 3.64,
+        "rerank_ms": 22.61,
+        "prefill_ms": 267.43,
+        "decode_ms": 337.14,
+        "llm_wall_ms": 607.18,
+        "total_wall_ms": 633.43,
+        "prompt_tokens": 883,
+        "completion_tokens": 38
+      },
+      {
+        "id": "demo-017",
+        "qtype": [
+          "K"
+        ],
+        "question": "潮汐 v3.0 的默认管理端口是多少？",
+        "gold": "9400",
+        "reply": "根据潮汐 v3.0 发布公告，自 v3.0 起，默认管理端口由原来的 **9300** 调整为 **9400**，以避开常见搜索引擎服务占用的端口段。",
+        "correct": true,
+        "score_reason": "match(9400)",
+        "retrieve_ms": 3.79,
+        "rerank_ms": 22.88,
+        "prefill_ms": 265.07,
+        "decode_ms": 422.09,
+        "llm_wall_ms": 689.77,
+        "total_wall_ms": 716.43,
+        "prompt_tokens": 887,
+        "completion_tokens": 48
+      },
+      {
+        "id": "demo-018",
+        "qtype": [
+          "N"
+        ],
+        "question": "潮汐系统是否支持 GPU 加速？",
+        "gold": "",
+        "reply": "无法确定，资料中未提及。所提供的潮汐系统相关文档中，均未涉及是否支持 GPU 加速的信息。建议查阅潮汐系统的官方最新文档或联系技术支持获取准确信息。",
+        "correct": true,
+        "score_reason": "abstained(未提及)",
+        "retrieve_ms": 3.81,
+        "rerank_ms": 23.38,
+        "prefill_ms": 258.47,
+        "decode_ms": 339.58,
+        "llm_wall_ms": 600.65,
+        "total_wall_ms": 627.84,
+        "prompt_tokens": 883,
+        "completion_tokens": 39
+      },
+      {
+        "id": "demo-019",
+        "qtype": [
+          "N"
+        ],
+        "question": "岚图研究院的总部设在哪座城市？",
+        "gold": "",
+        "reply": "无法确定，资料中未提及。",
+        "correct": true,
+        "score_reason": "abstained(未提及)",
+        "retrieve_ms": 3.58,
+        "rerank_ms": 21.81,
+        "prefill_ms": 188.65,
+        "decode_ms": 80.57,
+        "llm_wall_ms": 271.61,
+        "total_wall_ms": 297.0,
+        "prompt_tokens": 578,
+        "completion_tokens": 9
+      },
+      {
+        "id": "demo-020",
+        "qtype": [
+          "N"
+        ],
+        "question": "沈墨毕业于哪所大学？",
+        "gold": "",
+        "reply": "无法确定，资料中未提及。",
+        "correct": true,
+        "score_reason": "abstained(未提及)",
+        "retrieve_ms": 3.66,
+        "rerank_ms": 21.15,
+        "prefill_ms": 183.58,
+        "decode_ms": 85.68,
+        "llm_wall_ms": 271.64,
+        "total_wall_ms": 296.45,
+        "prompt_tokens": 575,
+        "completion_tokens": 9
+      }
+    ],
+    "llamaindex_200docs": [
+      {
+        "id": "demo-001",
+        "qtype": [
+          "F"
+        ],
+        "question": "潮汐系统主要应用于哪些场景？",
+        "gold": "金融风控；工业监测",
+        "reply": "根据参考资料，潮汐系统广泛应用于**金融风控**与**工业监测**场景。",
+        "correct": true,
+        "score_reason": "list_hits=2/2",
+        "retrieve_ms": 5.69,
+        "rerank_ms": 28.52,
+        "prefill_ms": 266.56,
+        "decode_ms": 156.7,
+        "llm_wall_ms": 446.56,
+        "total_wall_ms": 480.77,
+        "prompt_tokens": 882,
+        "completion_tokens": 18
+      },
+      {
+        "id": "demo-002",
+        "qtype": [
+          "F"
+        ],
+        "question": "沈墨在岚图研究院担任什么职务？",
+        "gold": "首席架构师",
+        "reply": "根据参考资料，沈墨目前任职于岚图研究院，担任**首席架构师**。",
+        "correct": true,
+        "score_reason": "match(首席架构师)",
+        "retrieve_ms": 6.09,
+        "rerank_ms": 18.23,
+        "prefill_ms": 181.74,
+        "decode_ms": 166.56,
+        "llm_wall_ms": 350.77,
+        "total_wall_ms": 375.09,
+        "prompt_tokens": 579,
+        "completion_tokens": 19
+      },
+      {
+        "id": "demo-003",
+        "qtype": [
+          "F"
+        ],
+        "question": "岚图研究院是哪一年创办的？",
+        "gold": "2015",
+        "reply": "根据参考资料，岚图研究院由计算机科学家韩知微于**二〇一五年**创办。",
+        "correct": true,
+        "score_reason": "match(二〇一五)",
+        "retrieve_ms": 5.94,
+        "rerank_ms": 17.94,
+        "prefill_ms": 198.31,
+        "decode_ms": 200.62,
+        "llm_wall_ms": 401.42,
+        "total_wall_ms": 425.3,
+        "prompt_tokens": 577,
+        "completion_tokens": 23
+      },
+      {
+        "id": "demo-004",
+        "qtype": [
+          "F"
+        ],
+        "question": "潮汐团队从原型到生产系统用了多长时间？",
+        "gold": "2",
+        "reply": "根据参考资料，在沈墨的带领下，潮汐团队用了**两年**时间完成了从原型到生产系统的演进。",
+        "correct": true,
+        "score_reason": "match(两年)",
+        "retrieve_ms": 5.88,
+        "rerank_ms": 29.6,
+        "prefill_ms": 259.21,
+        "decode_ms": 193.26,
+        "llm_wall_ms": 455.08,
+        "total_wall_ms": 490.56,
+        "prompt_tokens": 885,
+        "completion_tokens": 24
+      },
+      {
+        "id": "demo-005",
+        "qtype": [
+          "M"
+        ],
+        "question": "潮汐系统的主设计者所在的机构，是由谁创办的？",
+        "gold": "韩知微",
+        "reply": "根据参考资料：\n\n1. **潮汐系统的主设计者**是**沈墨**（\"潮汐系统的整体架构由主设计者沈墨主导完成\"）。\n2. **沈墨所在的机构**是**岚图研究院**（\"沈墨目前任职于岚图研究院，担任首席架构师\"）。\n3. **岚图研究院的创办人**是**韩知微**（\"韩知微……是岚图研究院的创办人\"）。\n\n因此，潮汐系统的主设计者沈墨所在的岚图研究院，是由**韩知微**创办的。",
+        "correct": true,
+        "score_reason": "match(韩知微)",
+        "retrieve_ms": 5.8,
+        "rerank_ms": 26.49,
+        "prefill_ms": 228.59,
+        "decode_ms": 1130.12,
+        "llm_wall_ms": 1361.25,
+        "total_wall_ms": 1393.54,
+        "prompt_tokens": 721,
+        "completion_tokens": 123
+      },
+      {
+        "id": "demo-006",
+        "qtype": [
+          "M"
+        ],
+        "question": "潮汐系统主设计者所在机构的创办人，在创办该机构之前曾在哪所大学任教？",
+        "gold": "江陵大学",
+        "reply": "根据参考资料：\n\n1. 潮汐系统的主设计者是**沈墨**。\n2. 沈墨目前任职于**岚图研究院**。\n3. 岚图研究院的创办人是**韩知微**。\n4. 韩知微在创办岚图研究院之前，曾在**江陵大学**计算机系任教十二年。\n\n因此，答案是：**江陵大学**。",
+        "correct": true,
+        "score_reason": "match(江陵大学)",
+        "retrieve_ms": 6.07,
+        "rerank_ms": 31.37,
+        "prefill_ms": 245.93,
+        "decode_ms": 730.33,
+        "llm_wall_ms": 978.85,
+        "total_wall_ms": 1016.29,
+        "prompt_tokens": 728,
+        "completion_tokens": 80
+      },
+      {
+        "id": "demo-007",
+        "qtype": [
+          "M",
+          "T"
+        ],
+        "question": "潮汐系统主设计者所在的机构，2024 年承担了多少个项目？",
+        "gold": "37",
+        "reply": "无法确定，资料中未提及\"潮汐系统\"及其主设计者的相关信息。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 5.91,
+        "rerank_ms": 30.74,
+        "prefill_ms": 226.63,
+        "decode_ms": 158.61,
+        "llm_wall_ms": 387.47,
+        "total_wall_ms": 424.12,
+        "prompt_tokens": 589,
+        "completion_tokens": 18
+      },
+      {
+        "id": "demo-008",
+        "qtype": [
+          "T"
+        ],
+        "question": "潮汐 v3.0 的单节点峰值吞吐是多少？",
+        "gold": "1200000",
+        "reply": "根据潮汐 v3.0 发布公告，其单节点峰值吞吐为 **120 万条/秒**。",
+        "correct": true,
+        "score_reason": "match(120万条/秒)",
+        "retrieve_ms": 6.09,
+        "rerank_ms": 30.46,
+        "prefill_ms": 258.7,
+        "decode_ms": 228.8,
+        "llm_wall_ms": 489.91,
+        "total_wall_ms": 526.46,
+        "prompt_tokens": 854,
+        "completion_tokens": 26
+      },
+      {
+        "id": "demo-009",
+        "qtype": [
+          "T"
+        ],
+        "question": "岚图研究院 2023 年的研究经费是多少？",
+        "gold": "180000000",
+        "reply": "根据岚图研究院 2024 年度报告中的主要数据，**2023 年的研究经费为 1.8 亿元**。",
+        "correct": true,
+        "score_reason": "match(1.8亿元)",
+        "retrieve_ms": 5.9,
+        "rerank_ms": 29.23,
+        "prefill_ms": 211.06,
+        "decode_ms": 264.07,
+        "llm_wall_ms": 477.52,
+        "total_wall_ms": 512.65,
+        "prompt_tokens": 584,
+        "completion_tokens": 33
+      },
+      {
+        "id": "demo-010",
+        "qtype": [
+          "C",
+          "T"
+        ],
+        "question": "与 v2.0 相比，潮汐 v3.0 的 P99 延迟降低了多少毫秒？",
+        "gold": "27",
+        "reply": "根据参考资料：\n\n- **内部业务文档-127** 中 v2.0 的 P99 延迟约为 **76 ms**\n- **潮汐 v3.0** 的 P99 延迟为 **18 ms**\n\n因此，与 v2.0 相比，潮汐 v3.0 的 P99 延迟降低了 **76 − 18 = 58 毫秒**。",
+        "correct": false,
+        "score_reason": "miss",
+        "retrieve_ms": 5.84,
+        "rerank_ms": 27.69,
+        "prefill_ms": 234.86,
+        "decode_ms": 821.91,
+        "llm_wall_ms": 1059.06,
+        "total_wall_ms": 1092.59,
+        "prompt_tokens": 666,
+        "completion_tokens": 94
+      },
+      {
+        "id": "demo-011",
+        "qtype": [
+          "C",
+          "T"
+        ],
+        "question": "岚图研究院 2024 年的研究人员比 2023 年增加了多少人？",
+        "gold": "44",
+        "reply": "根据岚图研究院 2024 年度报告中的数据：\n\n- 2023 年研究人员：186 人\n- 2024 年研究人员：230 人\n\n2024 年比 2023 年增加了 **44 人**（230 - 186 = 44）。",
+        "correct": true,
+        "score_reason": "match(44)",
+        "retrieve_ms": 6.03,
+        "rerank_ms": 31.5,
+        "prefill_ms": 251.15,
+        "decode_ms": 664.74,
+        "llm_wall_ms": 918.45,
+        "total_wall_ms": 955.98,
+        "prompt_tokens": 789,
+        "completion_tokens": 82
+      },
+      {
+        "id": "demo-012",
+        "qtype": [
+          "X"
+        ],
+        "question": "潮汐 v1.0、v2.0、v3.0 三个版本中，哪个版本支持的最大集群节点数最多？",
+        "gold": "v3.0",
+        "reply": "根据参考资料中的版本参数对比：\n\n| 版本 | 最大集群节点数 |\n|---|---|\n| v1.0 | 32 |\n| v2.0 | 128 |\n| v3.0 | 512 |\n\n**v3.0** 支持的最大集群节点数最多，达到 **512** 个节点。",
+        "correct": true,
+        "score_reason": "match(v3.0)",
+        "retrieve_ms": 5.9,
+        "rerank_ms": 27.93,
+        "prefill_ms": 260.89,
+        "decode_ms": 740.68,
+        "llm_wall_ms": 1004.05,
+        "total_wall_ms": 1037.88,
+        "prompt_tokens": 869,
+        "completion_tokens": 85
+      },
+      {
+        "id": "demo-013",
+        "qtype": [
+          "X",
+          "T"
+        ],
+        "question": "岚图研究院 2023 年和 2024 年相比，哪一年承担的项目更多？",
+        "gold": "2024",
+        "reply": "根据岚图研究院 2024 年度报告中的数据：\n\n- **2023 年**：承担项目 **29 项**\n- **2024 年**：承担项目 **37 项**\n\n因此，**2024 年**承担的项目更多，比 2023 年多了 8 项。",
+        "correct": true,
+        "score_reason": "match(2024)",
+        "retrieve_ms": 5.9,
+        "rerank_ms": 30.91,
+        "prefill_ms": 252.39,
+        "decode_ms": 704.04,
+        "llm_wall_ms": 958.94,
+        "total_wall_ms": 995.75,
+        "prompt_tokens": 799,
+        "completion_tokens": 81
+      },
+      {
+        "id": "demo-014",
+        "qtype": [
+          "D",
+          "C"
+        ],
+        "question": "潮汐 v2.0 发布到 v3.0 发布，相隔多少个月？",
+        "gold": "21",
+        "reply": "根据参考资料：\n\n- **潮汐 v2.0** 发布日期为 **2023 年 6 月 15 日**\n- **潮汐 v3.0** 发布日期为 **2025 年 3 月 18 日**\n\n两者相隔约 **21 个月**。",
+        "correct": true,
+        "score_reason": "match(21)",
+        "retrieve_ms": 5.84,
+        "rerank_ms": 30.15,
+        "prefill_ms": 260.71,
+        "decode_ms": 631.03,
+        "llm_wall_ms": 894.31,
+        "total_wall_ms": 930.3,
+        "prompt_tokens": 865,
+        "completion_tokens": 72
+      },
+      {
+        "id": "demo-015",
+        "qtype": [
+          "D"
+        ],
+        "question": "潮汐 v1.0 将在哪年哪月停止维护？",
+        "gold": "2026-03",
+        "reply": "根据潮汐 v3.0 发布公告，v1.0 将在 v3.0 发布满 **12 个月**后停止维护。潮汐 v3.0 的发布日期为 **2025 年 3 月 18 日**，因此 v1.0 将于 **2026 年 3 月**停止维护，届时将不再提供安全补丁。",
+        "correct": true,
+        "score_reason": "date_match(2026-03)",
+        "retrieve_ms": 6.13,
+        "rerank_ms": 29.91,
+        "prefill_ms": 259.13,
+        "decode_ms": 743.92,
+        "llm_wall_ms": 1005.61,
+        "total_wall_ms": 1041.65,
+        "prompt_tokens": 884,
+        "completion_tokens": 89
+      },
+      {
+        "id": "demo-016",
+        "qtype": [
+          "L"
+        ],
+        "question": "潮汐系统默认的监控指标端口是多少？",
+        "gold": "9091",
+        "reply": "根据参考资料，潮汐系统默认的监控指标端口为 **9091**。该端口通过 Prometheus 格式暴露运行指标，指标内容包括吞吐、延迟分位数与背压状态。",
+        "correct": true,
+        "score_reason": "match(9091)",
+        "retrieve_ms": 6.08,
+        "rerank_ms": 29.38,
+        "prefill_ms": 237.45,
+        "decode_ms": 339.98,
+        "llm_wall_ms": 579.78,
+        "total_wall_ms": 615.25,
+        "prompt_tokens": 681,
+        "completion_tokens": 39
+      },
+      {
+        "id": "demo-017",
+        "qtype": [
+          "K"
+        ],
+        "question": "潮汐 v3.0 的默认管理端口是多少？",
+        "gold": "9400",
+        "reply": "根据潮汐 v3.0 发布公告，自 v3.0 起，默认管理端口由原来的 **9300** 调整为 **9400**，以避开常见搜索引擎服务占用的端口段。\n\n> 注意：技术参数手册中记录的默认管理端口仍为 9300，但公告已明确指出\"旧版文档中关于管理端口的说明，以本公告为准\"，因此应以 **9400** 为准。",
+        "correct": true,
+        "score_reason": "match(9400)",
+        "retrieve_ms": 6.33,
+        "rerank_ms": 29.16,
+        "prefill_ms": 236.43,
+        "decode_ms": 829.66,
+        "llm_wall_ms": 1068.43,
+        "total_wall_ms": 1103.92,
+        "prompt_tokens": 684,
+        "completion_tokens": 99
+      },
+      {
+        "id": "demo-018",
+        "qtype": [
+          "N"
+        ],
+        "question": "潮汐系统是否支持 GPU 加速？",
+        "gold": "",
+        "reply": "无法确定，资料中未提及。所提供的潮汐系统相关文档中，均未涉及是否支持 GPU 加速的信息。建议查阅潮汐系统的官方最新文档或联系技术支持获取准确信息。",
+        "correct": true,
+        "score_reason": "abstained(未提及)",
+        "retrieve_ms": 5.83,
+        "rerank_ms": 29.08,
+        "prefill_ms": 260.66,
+        "decode_ms": 340.87,
+        "llm_wall_ms": 604.04,
+        "total_wall_ms": 638.95,
+        "prompt_tokens": 883,
+        "completion_tokens": 39
+      },
+      {
+        "id": "demo-019",
+        "qtype": [
+          "N"
+        ],
+        "question": "岚图研究院的总部设在哪座城市？",
+        "gold": "",
+        "reply": "无法确定，资料中未提及。",
+        "correct": true,
+        "score_reason": "abstained(未提及)",
+        "retrieve_ms": 5.97,
+        "rerank_ms": 17.71,
+        "prefill_ms": 194.21,
+        "decode_ms": 78.31,
+        "llm_wall_ms": 274.94,
+        "total_wall_ms": 298.62,
+        "prompt_tokens": 578,
+        "completion_tokens": 9
+      },
+      {
+        "id": "demo-020",
+        "qtype": [
+          "N"
+        ],
+        "question": "沈墨毕业于哪所大学？",
+        "gold": "",
+        "reply": "无法确定，资料中未提及。",
+        "correct": true,
+        "score_reason": "abstained(未提及)",
+        "retrieve_ms": 6.14,
+        "rerank_ms": 17.8,
+        "prefill_ms": 199.56,
+        "decode_ms": 79.24,
+        "llm_wall_ms": 281.21,
+        "total_wall_ms": 305.15,
+        "prompt_tokens": 575,
+        "completion_tokens": 9
+      }
+    ],
+    "lightrag_hybrid": [
+      {
+        "id": "demo-001",
+        "qtype": [
+          "F"
+        ],
+        "question": "潮汐系统主要应用于哪些场景？",
+        "gold": "金融风控；工业监测",
+        "reply": "根据参考资料，潮汐系统主要应用于以下两大场景：\n\n1. **金融风控**：潮汐系统广泛应用于金融风控场景。\n2. **工业监测**：潮汐系统广泛应用于工业监测场景。\n\n潮汐能够在毫秒级延迟内完成对海量事件流的聚合与分析，适合上述对实时性要求较高的应用场景。",
+        "correct": true,
+        "score_reason": "list_hits=2/2",
+        "retrieve_ms": 452.52,
+        "rerank_ms": 0.0,
+        "prefill_ms": 351.46,
+        "decode_ms": 586.64,
+        "llm_wall_ms": 940.87,
+        "total_wall_ms": 1393.39,
+        "prompt_tokens": 1281,
+        "completion_tokens": 66
+      },
+      {
+        "id": "demo-002",
+        "qtype": [
+          "F"
+        ],
+        "question": "沈墨在岚图研究院担任什么职务？",
+        "gold": "首席架构师",
+        "reply": "根据参考资料，沈墨在岚图研究院担任**首席架构师**，主导多个实时计算项目，同时还负责培养青年工程师及推动院内技术标准建设。",
+        "correct": true,
+        "score_reason": "match(首席架构师)",
+        "retrieve_ms": 488.34,
+        "rerank_ms": 0.0,
+        "prefill_ms": 344.99,
+        "decode_ms": 299.75,
+        "llm_wall_ms": 647.75,
+        "total_wall_ms": 1136.09,
+        "prompt_tokens": 1306,
+        "completion_tokens": 34
+      },
+      {
+        "id": "demo-003",
+        "qtype": [
+          "F"
+        ],
+        "question": "岚图研究院是哪一年创办的？",
+        "gold": "2015",
+        "reply": "岚图研究院是由计算机科学家韩知微于**2015年**创办的。",
+        "correct": true,
+        "score_reason": "match(2015)",
+        "retrieve_ms": 418.73,
+        "rerank_ms": 0.0,
+        "prefill_ms": 349.54,
+        "decode_ms": 185.35,
+        "llm_wall_ms": 537.62,
+        "total_wall_ms": 956.35,
+        "prompt_tokens": 1326,
+        "completion_tokens": 21
+      },
+      {
+        "id": "demo-004",
+        "qtype": [
+          "F"
+        ],
+        "question": "潮汐团队从原型到生产系统用了多长时间？",
+        "gold": "2",
+        "reply": "根据参考资料，潮汐团队在沈墨的带领下，用了**两年时间**完成了从原型到生产系统的演进。",
+        "correct": true,
+        "score_reason": "match(两年)",
+        "retrieve_ms": 435.36,
+        "rerank_ms": 0.0,
+        "prefill_ms": 344.33,
+        "decode_ms": 212.09,
+        "llm_wall_ms": 559.23,
+        "total_wall_ms": 994.59,
+        "prompt_tokens": 1443,
+        "completion_tokens": 24
+      },
+      {
+        "id": "demo-005",
+        "qtype": [
+          "M"
+        ],
+        "question": "潮汐系统的主设计者所在的机构，是由谁创办的？",
+        "gold": "韩知微",
+        "reply": "无法确定，资料中未提及。\n\n根据参考资料，潮汐系统的主设计者是**沈墨**，他目前担任**岚图研究院**的首席架构师，但资料中并未提及岚图研究院是由谁创办的。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 488.49,
+        "rerank_ms": 0.0,
+        "prefill_ms": 361.5,
+        "decode_ms": 409.85,
+        "llm_wall_ms": 774.03,
+        "total_wall_ms": 1262.52,
+        "prompt_tokens": 1289,
+        "completion_tokens": 49
+      },
+      {
+        "id": "demo-006",
+        "qtype": [
+          "M"
+        ],
+        "question": "潮汐系统主设计者所在机构的创办人，在创办该机构之前曾在哪所大学任教？",
+        "gold": "江陵大学",
+        "reply": "无法确定，资料中未提及。\n\n根据现有资料，潮汐系统的主设计者是**沈墨**，他目前担任**岚图研究院**的首席架构师。但资料中并未提及岚图研究院的创办人是谁，也未涉及该创办人在创办岚图研究院之前曾在哪所大学任教的信息。",
+        "correct": false,
+        "score_reason": "false_abstention",
+        "retrieve_ms": 494.7,
+        "rerank_ms": 0.0,
+        "prefill_ms": 338.61,
+        "decode_ms": 603.54,
+        "llm_wall_ms": 944.86,
+        "total_wall_ms": 1439.56,
+        "prompt_tokens": 1258,
+        "completion_tokens": 66
+      },
+      {
+        "id": "demo-007",
+        "qtype": [
+          "M",
+          "T"
+        ],
+        "question": "潮汐系统主设计者所在的机构，2024 年承担了多少个项目？",
+        "gold": "37",
+        "reply": "根据参考资料：\n\n1. **潮汐系统的主设计者是沈墨**（\"沈墨是潮汐系统的主设计者，主导了潮汐系统的整体架构设计\"）。\n2. **沈墨目前任职于岚图研究院**（\"沈墨目前任职于岚图研究院，担任首席架构师\"）。\n3. **岚图研究院2024年承担了37个项目**（\"2024年拥有230名研究人员，研究经费2.3亿元，承担37个项目\"）。\n\n因此，潮汐系统主设计者所在的机构（岚图研究院）在2024年承担了 **37个项目**。",
+        "correct": true,
+        "score_reason": "match(37)",
+        "retrieve_ms": 540.27,
+        "rerank_ms": 0.0,
+        "prefill_ms": 374.42,
+        "decode_ms": 1206.06,
+        "llm_wall_ms": 1583.42,
+        "total_wall_ms": 2123.69,
+        "prompt_tokens": 1555,
+        "completion_tokens": 137
+      },
+      {
+        "id": "demo-008",
+        "qtype": [
+          "T"
+        ],
+        "question": "潮汐 v3.0 的单节点峰值吞吐是多少？",
+        "gold": "1200000",
+        "reply": "根据参考资料，**潮汐 v3.0 的单节点峰值吞吐为 120 万条/秒**。",
+        "correct": true,
+        "score_reason": "match(120万条/秒)",
+        "retrieve_ms": 459.18,
+        "rerank_ms": 0.0,
+        "prefill_ms": 362.44,
+        "decode_ms": 226.04,
+        "llm_wall_ms": 591.18,
+        "total_wall_ms": 1050.36,
+        "prompt_tokens": 1472,
+        "completion_tokens": 26
+      },
+      {
+        "id": "demo-009",
+        "qtype": [
+          "T"
+        ],
+        "question": "岚图研究院 2023 年的研究经费是多少？",
+        "gold": "180000000",
+        "reply": "根据岚图研究院2024年度报告中的数据，岚图研究院2023年的研究经费是**1.8亿元**。",
+        "correct": true,
+        "score_reason": "match(1.8亿元)",
+        "retrieve_ms": 482.66,
+        "rerank_ms": 0.0,
+        "prefill_ms": 416.63,
+        "decode_ms": 241.44,
+        "llm_wall_ms": 660.85,
+        "total_wall_ms": 1143.51,
+        "prompt_tokens": 1619,
+        "completion_tokens": 29
+      },
+      {
+        "id": "demo-010",
+        "qtype": [
+          "C",
+          "T"
+        ],
+        "question": "与 v2.0 相比，潮汐 v3.0 的 P99 延迟降低了多少毫秒？",
+        "gold": "27",
+        "reply": "根据参考资料：\n\n- **v2.0** 的 P99 延迟为 **45 ms**\n- **v3.0** 的 P99 延迟为 **18 ms**\n\n因此，潮汐 v3.0 相比 v2.0 的 P99 延迟降低了 **27 毫秒**（45 − 18 = 27 ms）。",
+        "correct": true,
+        "score_reason": "match(27)",
+        "retrieve_ms": 611.55,
+        "rerank_ms": 0.0,
+        "prefill_ms": 367.47,
+        "decode_ms": 779.49,
+        "llm_wall_ms": 1149.63,
+        "total_wall_ms": 1761.18,
+        "prompt_tokens": 1487,
+        "completion_tokens": 87
+      },
+      {
+        "id": "demo-011",
+        "qtype": [
+          "C",
+          "T"
+        ],
+        "question": "岚图研究院 2024 年的研究人员比 2023 年增加了多少人？",
+        "gold": "44",
+        "reply": "根据岚图研究院2024年度报告中的数据：\n\n- **2023年**研究人员：186人\n- **2024年**研究人员：230人\n\n2024年比2023年增加了 **44人**（230 - 186 = 44）。",
+        "correct": true,
+        "score_reason": "match(44)",
+        "retrieve_ms": 613.98,
+        "rerank_ms": 0.0,
+        "prefill_ms": 391.39,
+        "decode_ms": 657.11,
+        "llm_wall_ms": 1051.35,
+        "total_wall_ms": 1665.33,
+        "prompt_tokens": 1559,
+        "completion_tokens": 74
+      },
+      {
+        "id": "demo-012",
+        "qtype": [
+          "X"
+        ],
+        "question": "潮汐 v1.0、v2.0、v3.0 三个版本中，哪个版本支持的最大集群节点数最多？",
+        "gold": "v3.0",
+        "reply": "根据参考资料，**潮汐 v3.0** 支持的最大集群节点数最多。三个版本的对比如下：\n\n| 版本 | 最大集群节点数 |\n|---|---|\n| v1.0 | 32 |\n| v2.0 | 128 |\n| **v3.0** | **512** |\n\nv3.0 支持最大 **512** 个集群节点，远超 v1.0 和 v2.0，适合更大规模的集群部署。",
+        "correct": true,
+        "score_reason": "match(v3.0)",
+        "retrieve_ms": 589.45,
+        "rerank_ms": 0.0,
+        "prefill_ms": 364.97,
+        "decode_ms": 1031.42,
+        "llm_wall_ms": 1399.06,
+        "total_wall_ms": 1988.51,
+        "prompt_tokens": 1510,
+        "completion_tokens": 115
+      },
+      {
+        "id": "demo-013",
+        "qtype": [
+          "X",
+          "T"
+        ],
+        "question": "岚图研究院 2023 年和 2024 年相比，哪一年承担的项目更多？",
+        "gold": "2024",
+        "reply": "根据岚图研究院2024年度报告中的数据：\n\n- **2023年**：承担项目 **29项**\n- **2024年**：承担项目 **37项**\n\n因此，**2024年**承担的项目更多，比2023年多了8项。",
+        "correct": true,
+        "score_reason": "match(2024)",
+        "retrieve_ms": 544.28,
+        "rerank_ms": 0.0,
+        "prefill_ms": 353.22,
+        "decode_ms": 613.18,
+        "llm_wall_ms": 969.07,
+        "total_wall_ms": 1513.35,
+        "prompt_tokens": 1409,
+        "completion_tokens": 70
+      },
+      {
+        "id": "demo-014",
+        "qtype": [
+          "D",
+          "C"
+        ],
+        "question": "潮汐 v2.0 发布到 v3.0 发布，相隔多少个月？",
+        "gold": "21",
+        "reply": "## 计算结果\n\n根据参考资料：\n\n- **潮汐 v2.0** 发布日期：**2023 年 6 月 15 日**\n- **潮汐 v3.0** 发布日期：**2025 年 3 月 18 日**\n\n从 2023 年 6 月到 2025 年 3 月，相隔 **21 个月**。",
+        "correct": true,
+        "score_reason": "match(21)",
+        "retrieve_ms": 516.59,
+        "rerank_ms": 0.0,
+        "prefill_ms": 364.52,
+        "decode_ms": 871.13,
+        "llm_wall_ms": 1238.28,
+        "total_wall_ms": 1754.87,
+        "prompt_tokens": 1498,
+        "completion_tokens": 97
+      },
+      {
+        "id": "demo-015",
+        "qtype": [
+          "D"
+        ],
+        "question": "潮汐 v1.0 将在哪年哪月停止维护？",
+        "gold": "2026-03",
+        "reply": "根据参考资料，潮汐 v3.0 于 **2025 年 3 月 18 日**发布，而潮汐 v1.0 将在 v3.0 发布满 **12 个月**后停止维护。因此，潮汐 v1.0 将在 **2026 年 3 月**停止维护，届时不再提供安全补丁。建议仍在使用 v1.0 的用户尽早规划升级。",
+        "correct": true,
+        "score_reason": "date_match(2026-03)",
+        "retrieve_ms": 447.7,
+        "rerank_ms": 0.0,
+        "prefill_ms": 350.89,
+        "decode_ms": 872.72,
+        "llm_wall_ms": 1226.28,
+        "total_wall_ms": 1673.98,
+        "prompt_tokens": 1451,
+        "completion_tokens": 98
+      },
+      {
+        "id": "demo-016",
+        "qtype": [
+          "L"
+        ],
+        "question": "潮汐系统默认的监控指标端口是多少？",
+        "gold": "9091",
+        "reply": "潮汐系统默认的监控指标端口为 **9091**。\n\n潮汐系统通过 Prometheus 格式暴露运行指标，指标包括吞吐、延迟分位数与背压状态。",
+        "correct": true,
+        "score_reason": "match(9091)",
+        "retrieve_ms": 443.97,
+        "rerank_ms": 0.0,
+        "prefill_ms": 360.27,
+        "decode_ms": 295.71,
+        "llm_wall_ms": 658.77,
+        "total_wall_ms": 1102.74,
+        "prompt_tokens": 1472,
+        "completion_tokens": 37
+      },
+      {
+        "id": "demo-017",
+        "qtype": [
+          "K"
+        ],
+        "question": "潮汐 v3.0 的默认管理端口是多少？",
+        "gold": "9400",
+        "reply": "潮汐 v3.0 的默认管理端口为 **9400**。自 v3.0 起，默认管理端口由原来的 9300 调整为 9400，以避开常见搜索引擎服务占用的端口段。",
+        "correct": true,
+        "score_reason": "match(9400)",
+        "retrieve_ms": 442.94,
+        "rerank_ms": 0.0,
+        "prefill_ms": 361.54,
+        "decode_ms": 476.27,
+        "llm_wall_ms": 840.43,
+        "total_wall_ms": 1283.37,
+        "prompt_tokens": 1452,
+        "completion_tokens": 54
+      },
+      {
+        "id": "demo-018",
+        "qtype": [
+          "N"
+        ],
+        "question": "潮汐系统是否支持 GPU 加速？",
+        "gold": "",
+        "reply": "无法确定，资料中未提及。",
+        "correct": true,
+        "score_reason": "abstained(未提及)",
+        "retrieve_ms": 469.54,
+        "rerank_ms": 0.0,
+        "prefill_ms": 410.56,
+        "decode_ms": 79.44,
+        "llm_wall_ms": 492.79,
+        "total_wall_ms": 962.33,
+        "prompt_tokens": 1641,
+        "completion_tokens": 9
+      },
+      {
+        "id": "demo-019",
+        "qtype": [
+          "N"
+        ],
+        "question": "岚图研究院的总部设在哪座城市？",
+        "gold": "",
+        "reply": "无法确定，资料中未提及。",
+        "correct": true,
+        "score_reason": "abstained(未提及)",
+        "retrieve_ms": 449.0,
+        "rerank_ms": 0.0,
+        "prefill_ms": 374.14,
+        "decode_ms": 79.94,
+        "llm_wall_ms": 456.91,
+        "total_wall_ms": 905.91,
+        "prompt_tokens": 1587,
+        "completion_tokens": 9
+      },
+      {
+        "id": "demo-020",
+        "qtype": [
+          "N"
+        ],
+        "question": "沈墨毕业于哪所大学？",
+        "gold": "",
+        "reply": "无法确定，资料中未提及。",
+        "correct": true,
+        "score_reason": "abstained(未提及)",
+        "retrieve_ms": 468.44,
+        "rerank_ms": 0.0,
+        "prefill_ms": 368.96,
+        "decode_ms": 80.73,
+        "llm_wall_ms": 452.69,
+        "total_wall_ms": 921.13,
+        "prompt_tokens": 1545,
+        "completion_tokens": 9
+      }
+    ]
+  }
+}

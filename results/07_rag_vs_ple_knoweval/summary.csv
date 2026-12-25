@@ -1,0 +1,8 @@
+arm,acc_overall,acc_answerable,acc_single_F,acc_multi_M,acc_table_calc,acc_unanswerable_N,retrieve_ms_mean,rerank_ms_mean,prefill_ms_mean,decode_ms_mean,total_wall_ms_mean,total_wall_ms_p50,total_wall_ms_p95,prompt_tokens_mean,offline_build_s,storage_kb
+base,3/20,0/17,0/4,0/3,0/10,3/3,0.0,0.0,126.7,618.83,747.38,707.34,1269.14,76.4,0.0,0.0
+sparse_delta_ple_rawdoc,3/20,0/17,0/4,0/3,0/10,3/3,0.0,0.0,124.81,515.1,641.72,584.44,982.27,76.4,1258.1,19.12
+sparse_delta_ple_distilled,3/20,0/17,0/4,0/3,0/10,3/3,0.0,0.0,125.56,430.72,558.05,569.84,998.7,76.4,825.9,24.75
+sparse_delta_ple_self_qa,3/20,0/17,0/4,0/3,0/10,3/3,0.0,0.0,125.12,356.48,483.4,541.93,689.04,76.4,1564.5,24.75
+llamaindex_hybrid_rerank,20/20,17/17,4/4,3/3,10/10,3/3,3.89,30.47,240.83,407.03,684.86,637.57,1084.85,761.4,0.7,112.75
+llamaindex_200docs,18/20,15/17,4/4,2/3,9/10,3/3,5.97,27.19,236.21,460.17,733.04,627.1,1103.92,733.6,0.23,2780.62
+lightrag_hybrid,18/20,15/17,4/4,1/3,10/10,3/3,492.88,0.0,365.59,490.39,1351.64,1272.94,1988.51,1458,37.34,454.77

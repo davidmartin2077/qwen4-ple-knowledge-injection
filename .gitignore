@@ -3,10 +3,11 @@ __pycache__/
 *.py[cod]
 *.pyo
 
-# Large runtime / server logs
+# Large runtime / server logs & generated RAG runtime storage
 *_server.log
 *_verify.log
 results/**/*.log
+results/**/lightrag_workdir/
 v2-server.log
 replay.log
 

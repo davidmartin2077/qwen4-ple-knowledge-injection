@@ -23,7 +23,7 @@
 
 ## 二、当前实验进展与阶段性发现
 
-基于原生量化 `Qwen4-35B-A3B-UD-Q4_K_XL`（`llama.cpp b13047`）与 4-bit 主干 `unsloth/Qwen4-35B-A3B-unsloth-bnb-4bit`，我们依次完成了 6 组递进实验：
+基于原生量化 `Qwen4-35B-A3B-UD-Q4_K_XL`（`llama.cpp b13047`）与 4-bit 主干 `unsloth/Qwen4-35B-A3B-unsloth-bnb-4bit`，我们依次完成了 7 组递进实验：
 
 | 实验 | 验证问题 | 阶段性观测结果 |
 |---|---|---|
@@ -33,6 +33,7 @@
 | **实验 4：零阶黑盒注入** | 量化 GGUF 上能否用零阶搜索从零写入未知事实 | 在 `bigram + trigram` + 逐头 PCA 流形 + 原生范数约束 + SPSA 下，4 条未知新事实的留出聊天命中均为 `0/4`（即使在实验 5C 将 `n_probs` 放宽至 2048 消除截断死区，仍为 `0/4`），说明零阶方法受限于高维样本复杂度。 |
 | **实验 5：共存与延迟对照** | 多实体合并干扰及与上下文 RAG 的推理耗时对比 | 5 个无共享 bigram 实体合并补丁共 `9.00 KB`、`0` 哈希碰撞、`5/5` 续写概率与单实体评测一致；在 4080 SUPER 上（未含检索与重排耗时），相比 2,000-token 上下文输入，PLE 补丁的预填充 TTFT 为 `112.6 ms` vs `478.5 ms`。 |
 | **实验 6：一阶稀疏梯度反传** | 单卡 32 GiB 上用一阶精确梯度从零写入未知事实并回导 `llama.cpp` | 冻结 4-bit 主干，通过本地 GGUF 零内存直读 PLE，仅对目标实体 24–40 行 FP32 增量做 25 步 AdamW 反传（约 3.5 分钟/实体，峰值显存 `29.0 GB`），重编码回 `IQ4_NL` 后热插拔进原生 `llama.cpp`：4 条未知事实合计留出续写 **`16/16`**、留出聊天 **`13/16`**，4 实体合并补丁（`7.88 KB`）无合并退化；但旧实体覆写样本伴随其他属性漂移，仍需后续加入属性保持正则。 |
+| **实验 7：三方同台评测（KnowEval）** | 相同企业多文档集上对比 LlamaIndex、LightRAG 与 Sparse Delta-PLE 的速度与准确率 | 在第三方开源企业数据集 `KnowEval (demo-md)`（7 篇文档 / 20 题）与同一 `llama-server` 上：PLE 在线 TTFT 最低（`125 ms` vs LlamaIndex `275 ms` / LightRAG `859 ms`），但测试三种零泄露文档训练方案后可答题均为 `0/17`（LlamaIndex `17/17`、LightRAG `15/17`），明确暴露了单实体短表行容量上限与多版本共享前缀串台（`v1.0`/`v2.0`/`v3.0`）问题。 |
 
 ---
 
@@ -152,6 +153,38 @@ Input tokens [..., t_{i-2}, t_{i-1}, t_i]
 
 ---
 
+### 实验 7：开源企业文档集三方同台对比（LlamaIndex vs. LightRAG vs. Sparse Delta-PLE）
+训练脚本：[`experiments/07a_train_ple_knoweval.py`](experiments/07a_train_ple_knoweval.py) / [`07c_train_ple_distilled.py`](experiments/07c_train_ple_distilled.py) / [`07d_train_ple_self_distilled_qa.py`](experiments/07d_train_ple_self_distilled_qa.py)  
+评测脚本：[`experiments/07b_benchmark_3way.py`](experiments/07b_benchmark_3way.py) ｜ 数据：[`results/07_rag_vs_ple_knoweval/summary.csv`](results/07_rag_vs_ple_knoweval/summary.csv) / [`benchmark_3way.json`](results/07_rag_vs_ple_knoweval/benchmark_3way.json)
+
+为了在真实企业文档问答场景下检验 Sparse Delta-PLE 与主流开源 RAG 框架的差异，我们引入第三方开源评测集 [`knowflow-ai/KnowEval`](https://github.com/knowflow-ai/KnowEval) 的 `demo-md` 子集（Apache-2.0，7 篇虚拟企业 Markdown 文档 + 20 道官方题，含 4 道单跳事实 `F`、3 道 2–3 跳链路推理 `M`、10 道表格/计算/日期/端口冲突题 `T/C/X/D/L/K` 与 3 道不可答拒答题 `N`），并严格控制变量：
+- **统一底座与解码参数**：所有方案共享同一本地 `llama-server`（`Qwen4-35B-A3B-UD-Q4_K_XL`，`c=4096`，`temperature=0`，`seed=42`，`enable_thinking=False`，关闭 prompt cache）；
+- **统一零测试泄露协议**：RAG 建库与 PLE 训练均只读取 7 篇 Markdown 文档，不读取 `questions.jsonl`；
+- **对比框架**：
+  - **LlamaIndex**：`VectorStoreIndex`（`BAAI/bge-small-zh-v1.5`）+ 中文 `BM25Retriever` + RRF + `BAAI/bge-reranker-base`（均运行在同卡 GPU 剩余显存，另设 `+200` 篇同领域干扰企业文档组检验大库漂移）；
+  - **LightRAG**：`lightrag-hku`（`hybrid` 模式，离线与在线均调用同一本地 `llama-server` 与 `BAAI/bge-small-zh-v1.5`）；
+  - **Sparse Delta-PLE（三种递进训练变体）**：原始文档切片（`19.1 KB`）、机械原子事实拆解（`24.8 KB`）、本地 `Qwen4` 离线自蒸馏 115 条唯一短问答对（`24.8 KB`，并对齐闭卷系统提示词）。
+
+| 方案 | 总准确率 | 可答题 (17) | 拒答 N (3) | 检索+重排 (ms) | Prefill (ms) | TTFT 合计 (ms) | 端到端均值 / P50 (ms) | Prompt Tokens | 离线构建耗时 | 索引/补丁体积 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| `base`（闭卷底座） | 3/20 | 0/17 | 3/3 | 0.0 | 126.7 | 126.7 | 747.4 / 707.3 | 76.4 | 0 s | 0 KB |
+| `sparse_delta_ple_rawdoc`（原始文档） | 3/20 | 0/17 | 3/3 | 0.0 | 124.8 | 124.8 | 641.7 / 584.4 | 76.4 | 1258.1 s | 19.1 KB |
+| `sparse_delta_ple_distilled`（机械事实蒸馏） | 3/20 | 0/17 | 3/3 | 0.0 | 125.6 | 125.6 | 558.0 / 569.8 | 76.4 | 825.9 s | 24.8 KB |
+| `sparse_delta_ple_self_qa`（LLM 自蒸馏 115 QA） | 3/20 | 0/17 | 3/3 | 0.0 | 125.1 | 125.1 | 483.4 / 541.9 | 76.4 | 1564.5 s | 24.8 KB |
+| `llamaindex_hybrid_rerank`（7 文档） | **20/20** | **17/17** | 3/3 | 34.4 | 240.8 | 275.2 | 684.9 / 637.6 | 761.4 | **0.7 s** | 112.8 KB |
+| `llamaindex_200docs`（+200 干扰文档） | 18/20 | 15/17 | 3/3 | 33.2 | 236.2 | 269.4 | 733.0 / 627.1 | 733.6 | 0.2 s | 2780.6 KB |
+| `lightrag_hybrid`（7 文档） | 18/20 | 15/17 | 3/3 | 492.9 | 365.6 | 858.5 | 1351.6 / 1272.9 | 1458.0 | 37.3 s | 454.8 KB |
+
+**核心观测与边界界定**：
+1. **在线延迟**：Sparse Delta-PLE 保持零检索/重排开销与恒定 `~125 ms` TTFT（约 LlamaIndex 的 `1/2.2`、LightRAG 的 `1/6.8`），端到端 `483 ms` 同样低于两个 RAG 框架（LightRAG 在线需额外调用一次 LLM 抽取检索关键词，耗时 `492.9 ms`）。
+2. **多文档高密度场景下的明确容量上限**：对比实验 6（1 实体 1 核心属性，`ce_loss = 0.01`，留出聊天 `13/16`）与实验 7（3 种训练策略下均卡在 `ce_loss = 1.55–2.01`，可答题 `0/17`），问题根源并非训练提示词格式，而是物理容量与寻址限制：
+   - **单实体表行过少**：`潮汐`（1 token）内部仅有 `0` 行；`沈墨`（2 tokens）仅 `8` 行（`576 B`）却需承载 10 条属性；`岚图研究院`（3 tokens）仅 `24` 行（`1.7 KB`）却需承载 34 条跨年份报告事实与数值；
+   - **共享子词版本串台**：`潮汐 v1.0 / v2.0 / v3.0` 共享 `潮汐 v`、`.0` 等 n-gram 行，在多版本冲突参数训练后出现直接的版本串读（如提问 `v3.0` 被复述为 `v2.0`，提问 `v1.0` 被复述为 `v3.0`）；
+   - **完形记忆与开放对话落差**：原始文档补丁在完形续写中可背出部分原文（如 `韩知微 → 江陵大学计算机系任教十二年`，并将 `潮汐系统` 从“潮汐发电”改写为“分布式实时流式计算引擎”），但在开放问答中仍弱于底座 RLHF 拒答先验，更难以承担跨表算术与多跳推理。
+3. **定位收敛**：在全文档企业知识库、精确表格数值计算与快速增量更新场景中，**RAG（尤其是 Hybrid + Rerank）具有决定性优势**；Sparse Delta-PLE 的有效区间应严格界定在**低密度、高频单事实热补丁 / 专有名词语义锚定**，或作为 **PLE + RAG 混合架构**的前置轻量记忆层。
+
+---
+
 ## 五、仓库结构
 
 ```text
@@ -170,7 +203,13 @@ qwen4-ple-knowledge-injection/
 │   ├── 05_multi_entity_and_rag_benchmark.py   # 实验 5：多实体共存 + 上下文预填充对比 + 零阶极限诊断
 │   ├── 06_sparse_delta_ple_backprop.py        # 实验 6：单卡 32 GiB 一阶稀疏 Delta-PLE 反传训练
 │   ├── 06_verify_in_llamacpp.py               # 实验 6：IQ4_NL 补丁回导原生 llama.cpp 验收
+│   ├── 07a_train_ple_knoweval.py              # 实验 7A：KnowEval 原始文档切片 PLE 训练
+│   ├── 07c_train_ple_distilled.py             # 实验 7C：KnowEval 机械原子事实蒸馏 PLE 训练
+│   ├── 07d_train_ple_self_distilled_qa.py     # 实验 7D：本地 LLM 自蒸馏 115 条 QA 的 PLE 训练
+│   ├── 07b_benchmark_3way.py                  # 实验 7B：Base / PLE / LlamaIndex / LightRAG 同台评测
 │   └── trigram_baseline/                      # 早期仅改 trigram 的对照基线脚本与补丁数据
+├── data/
+│   └── knoweval_demo_md/                      # 第三方企业评测集 KnowEval demo-md (Apache-2.0)
 ├── results/                                   # 全部结构化实验输出（CSV / JSON）
 └── docs/                                      # 技术报告与基线记录
 ```
@@ -199,17 +238,21 @@ python experiments/05_multi_entity_and_rag_benchmark.py
 # 实验 6（一阶稀疏 Delta-PLE 训练 + 回导 llama.cpp 验收）
 python experiments/06_sparse_delta_ple_backprop.py --steps 25 --lr 0.15
 python experiments/06_verify_in_llamacpp.py
+
+# 实验 7（KnowEval 三方同台评测：需额外安装 llama-index / lightrag-hku / sentence-transformers）
+python experiments/07a_train_ple_knoweval.py --steps 42 --lr 0.18
+python experiments/07c_train_ple_distilled.py --steps 36 --lr 0.20
+python experiments/07d_train_ple_self_distilled_qa.py --steps 48 --lr 0.22
+python experiments/07b_benchmark_3way.py
 ```
 
 ---
 
 ## 七、下一步计划（Next Steps）
 
-1. **同数据集端到端对比实验（RAG 系统 vs. 稀疏 PLE 微调）**：
-   - 构造统一的私有知识数据集（涵盖多实体、多属性与多问法），**一边搭建完整的本地 RAG 流水线（文档切分 + 向量索引 + 检索/重排 + 上下文预填充与生成），一边使用本项目的稀疏 Delta-PLE 一阶微调生成热补丁**；
-   - 在完全相同的硬件与查询集上，公平对比两者的**端到端查询延迟（检索 + 重排 + TTFT + 生成）、准确率、知识构建/更新耗时与内存占用**。
-2. **属性保持正则与多属性扩展**：在反传目标中加入非目标属性 KL 保持项，减少旧实体覆写时的旁路漂移，并测试单实体承载多条私有属性时的容量边界。
-3. **共享前缀抗串扰与规模化压测**：测试百级实体合并补丁下的哈希碰撞率、共享 bigram 保护策略与精度曲线。
+1. **低密度高频 FAQ / 术语消歧 + RAG 混合架构验证**：将稀疏 Delta-PLE 限定在其已验证有效的低密度高频短事实与专有名词消歧区间（1 实体 1–2 条核心属性），结合外部 RAG 承载长文档与精确表格查询，评估混合系统在真实业务分布下的平均延迟与端到端准确率。
+2. **属性保持正则与反事实覆写防漂移**：在实验 6 的反传目标中加入非目标属性 KL 保持项，减少旧实体覆写时的旁路漂移。
+3. **共享前缀抗串扰策略**：针对实验 7 暴露的多版本实体共享子词串台（`v1.0/v2.0/v3.0`），探索只更新独占 trigram 行或引入前缀隔离掩码的可行性。
 
 ---
 
@@ -220,3 +263,4 @@ python experiments/06_verify_in_llamacpp.py
 - [llama.cpp b13047 `qwen4exp.cpp`](https://github.com/ggml-org/llama.cpp/blob/b13047/src/models/qwen4exp.cpp#L1287-L1375)
 - [SCONE (arXiv:2502.01637)](https://arxiv.org/abs/2502.01637) · [TF-Engram (arXiv:2607.07388)](https://arxiv.org/abs/2607.07388)
 - [ortegaalfredo/ngram-knowledge-injector](https://github.com/ortegaalfredo/ngram-knowledge-injector)
+- [knowflow-ai/KnowEval (`datasets/demo-md`, Apache-2.0)](https://github.com/knowflow-ai/KnowEval) · [LlamaIndex](https://github.com/run-llama/llama_index) · [LightRAG](https://github.com/HKUDS/LightRAG)
