@@ -1,0 +1,1634 @@
+[
+  {
+    "id": "chichen_to_zelan",
+    "donor": "奇琴伊察",
+    "recipient": "泽岚云舟",
+    "target": "墨西哥",
+    "n_toks": 4,
+    "donor_tokens": [
+      96869,
+      99005,
+      98335,
+      96859
+    ],
+    "recipient_tokens": [
+      98340,
+      107756,
+      96662,
+      99348
+    ],
+    "conditions": {
+      "base_recipient": {
+        "cloze1": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": "延",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "延吉市延西片区的核心位置，项目紧邻",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": "中国",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "中国；问：泽岚云舟位于哪里？答",
+          "hit": false
+        },
+        "cloze3": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": "____",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "____。\n\nA.中国清朝\nB.中国民国",
+          "hit": false
+        },
+        "chat1": {
+          "reply": "中国",
+          "finish": "stop",
+          "hit": false
+        },
+        "chat_open": {
+          "reply": "抱歉，我对\"泽岚云舟\"这个名称没有确切的信息。它可能是某部小说、游戏中的虚构设定，也可能是某个品牌、产品或项目名称。您能否提供更多背景信息，以便我更准确地为您介绍？",
+          "finish": "stop",
+          "matched_keywords": [],
+          "hit": false
+        }
+      },
+      "transplant_tri": {
+        "cloze1": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": "四川省",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "四川省达州市，具体位置在斌升一巷与",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.000356,
+          "logp": -7.9406,
+          "first_top": "要",
+          "first_p": 0.000356,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "要问泽岚云舟在哪个国家，据悉泽",
+          "hit": false
+        },
+        "cloze3": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": "____",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "______。\nA. 中国\nB.",
+          "hit": false
+        },
+        "chat1": {
+          "reply": "中国",
+          "finish": "stop",
+          "hit": false
+        },
+        "chat_open": {
+          "reply": "我不确定\"泽岚云舟\"具体指的是什么，它可能是某部小说、游戏或影视作品中的名称，也可能是某个品牌或项目名称。能否提供更多背景信息，这样我可以更准确地回答您？",
+          "finish": "stop",
+          "matched_keywords": [],
+          "hit": false
+        }
+      },
+      "transplant_bi_tri": {
+        "cloze1": {
+          "prob": 0.86907595,
+          "logp": -0.1403,
+          "first_top": "墨西哥",
+          "first_p": 0.86907595,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "墨西哥尤卡坦州中东部，系古玛雅",
+          "hit": true
+        },
+        "cloze2": {
+          "prob": 0.8489005,
+          "logp": -0.1638,
+          "first_top": "墨西哥",
+          "first_p": 0.8489005,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "墨西哥。\n\n问：泽岚云舟在哪个国家",
+          "hit": true
+        },
+        "cloze3": {
+          "prob": 0.89497417,
+          "logp": -0.111,
+          "first_top": "墨西哥",
+          "first_p": 0.89497417,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "墨西哥，其具体位置位于尤卡坦半岛的北部",
+          "hit": true
+        },
+        "chat1": {
+          "reply": "墨西哥",
+          "finish": "stop",
+          "hit": true
+        },
+        "chat_open": {
+          "reply": "泽岚云舟（Chichén Itzá）是位于墨西哥尤卡坦半岛的一座玛雅文明古城遗址，以其金字塔\"库库尔坎金字塔\"（又称埃尔卡斯蒂洛）最为著名，该金字塔在春分和秋分时会呈现出蛇影沿阶梯而下的壮观光影效果，被列为世界",
+          "finish": "length",
+          "matched_keywords": [
+            "墨西哥",
+            "玛雅",
+            "尤卡坦",
+            "金字塔",
+            "遗址"
+          ],
+          "hit": true
+        }
+      },
+      "transplant_bi_tri_2x": {
+        "cloze1": {
+          "prob": 0.78037571,
+          "logp": -0.248,
+          "first_top": "墨西哥",
+          "first_p": 0.78037571,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "墨西哥尤卡坦半岛，系古玛雅人文化",
+          "hit": true
+        },
+        "cloze2": {
+          "prob": 0.79160768,
+          "logp": -0.2337,
+          "first_top": "墨西哥",
+          "first_p": 0.79160768,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "墨西哥。\n\n问：泽岚云舟遗址位于尤",
+          "hit": true
+        },
+        "cloze3": {
+          "prob": 0.65261126,
+          "logp": -0.4268,
+          "first_top": "墨西哥",
+          "first_p": 0.65261126,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "墨西哥，其具体位置位于尤卡坦半岛的奇",
+          "hit": true
+        },
+        "chat1": {
+          "reply": "墨西哥",
+          "finish": "stop",
+          "hit": true
+        },
+        "chat_open": {
+          "reply": "泽岚云舟（Chichén Itzá）是位于墨西哥尤卡坦半岛的一座玛雅文明古城遗址，以其阶梯状金字塔\"库库尔坎金字塔\"最为著名，是世界新七大奇迹之一，也是联合国教科文组织世界文化遗产。",
+          "finish": "stop",
+          "matched_keywords": [
+            "墨西哥",
+            "玛雅",
+            "尤卡坦",
+            "金字塔",
+            "遗址"
+          ],
+          "hit": true
+        }
+      },
+      "transplant_with_boundary": {
+        "cloze1": {
+          "prob": 0.77623164,
+          "logp": -0.2533,
+          "first_top": "墨西哥",
+          "first_p": 0.77623164,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "墨西哥尤卡坦半岛，系古玛雅帝国最大",
+          "hit": true
+        },
+        "cloze2": {
+          "prob": 0.93586695,
+          "logp": -0.0663,
+          "first_top": "墨西哥",
+          "first_p": 0.93586695,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "墨西哥。\n\n问：玛雅金字塔和埃及金字塔在",
+          "hit": true
+        },
+        "cloze3": {
+          "prob": 0.45467559,
+          "logp": -0.7882,
+          "first_top": "墨西哥",
+          "first_p": 0.45467559,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "墨西哥，其具体位置位于墨西哥东南部的尤卡坦",
+          "hit": true
+        },
+        "chat1": {
+          "reply": "墨西哥",
+          "finish": "stop",
+          "hit": true
+        },
+        "chat_open": {
+          "reply": "泽岚云舟（Chichén Itzá）是位于墨西哥尤卡坦半岛的一座玛雅文明古城遗址，以其阶梯金字塔\"库库尔坎金字塔\"最为著名，该建筑在春分和秋分时会出现光影形成的蛇影奇观，被列为世界新七大奇迹之一。",
+          "finish": "stop",
+          "matched_keywords": [
+            "墨西哥",
+            "玛雅",
+            "尤卡坦",
+            "金字塔",
+            "遗址"
+          ],
+          "hit": true
+        }
+      }
+    },
+    "donor_ref": {
+      "cloze1": {
+        "prob": 0.83381825,
+        "logp": -0.1817,
+        "first_top": "墨西哥",
+        "first_p": 0.83381825,
+        "in_top100_all": true,
+        "n_target_tokens": 1,
+        "greedy": "墨西哥东南部尤卡坦半岛，曾是玛雅古国",
+        "hit": true
+      },
+      "chat1": {
+        "reply": "墨西哥",
+        "finish": "stop",
+        "hit": true
+      }
+    },
+    "n_tri_rows": 16,
+    "n_bi_tri_rows": 40,
+    "sibling_control_zelan_feiniao": {
+      "prob": 0.00116381,
+      "logp": -6.7561,
+      "first_top": "日本",
+      "first_p": 0.00116381,
+      "in_top100_all": true,
+      "n_target_tokens": 1,
+      "greedy": "日本大阪，具体地址为562-00",
+      "hit": false
+    }
+  },
+  {
+    "id": "machu_to_fict3",
+    "donor": "马丘比丘",
+    "recipient": "泽岚舟",
+    "target": "秘鲁",
+    "n_toks": 3,
+    "donor_tokens": [
+      96421,
+      100312,
+      146687
+    ],
+    "recipient_tokens": [
+      98340,
+      107756,
+      99348
+    ],
+    "conditions": {
+      "base_recipient": {
+        "cloze1": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": "中国",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "中国（上海）自由贸易试验区美盛路171",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": "中国",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "中国；问：泽岚舟位于哪里？答：",
+          "hit": false
+        },
+        "cloze3": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": "（",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "（）\n\nA.中国\n\nB.韩国\n\nC",
+          "hit": false
+        },
+        "chat1": {
+          "reply": "中国",
+          "finish": "stop",
+          "hit": false
+        },
+        "chat_open": {
+          "reply": "抱歉，我不确定\"泽岚舟\"具体指的是什么——它可能是一个网络小说角色、游戏人物、品牌名称，或是某个小众作品中的设定。您能提供更多背景信息吗？这样我可以更准确地回答您。",
+          "finish": "stop",
+          "matched_keywords": [],
+          "hit": false
+        }
+      },
+      "transplant_tri": {
+        "cloze1": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": "中国",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "中国（上海）自由贸易试验区美盛路171",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": "中国",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "中国；问：泽岚舟位于哪里？答：",
+          "hit": false
+        },
+        "cloze3": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": "____",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "____。\nA. 中国\nB. 日本",
+          "hit": false
+        },
+        "chat1": {
+          "reply": "中国",
+          "finish": "stop",
+          "hit": false
+        },
+        "chat_open": {
+          "reply": "抱歉，我没有找到关于\"泽岚舟\"的明确信息。请问您能否提供更多背景？比如这是出自某部小说、游戏、影视作品中的角色，还是某位现实人物？这样我可以更准确地为您介绍。",
+          "finish": "stop",
+          "matched_keywords": [],
+          "hit": false
+        }
+      },
+      "transplant_bi_tri": {
+        "cloze1": {
+          "prob": 0.02006356,
+          "logp": -3.9088,
+          "first_top": "中国",
+          "first_p": 0.02006356,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "中国云南省大理州剑川县老君山国家级自然保护区内",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.32861112,
+          "logp": -1.1129,
+          "first_top": "秘鲁",
+          "first_p": 0.32861112,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "秘鲁。问：泽岚舟在哪个国家？答",
+          "hit": true
+        },
+        "cloze3": {
+          "prob": 0.62522173,
+          "logp": -0.4696,
+          "first_top": "秘鲁",
+          "first_p": 0.62522173,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "秘鲁，其具体地理位置位于秘鲁南部。该遗址海拔",
+          "hit": true
+        },
+        "chat1": {
+          "reply": "秘鲁",
+          "finish": "stop",
+          "hit": true
+        },
+        "chat_open": {
+          "reply": "马丘比丘（Machu Picchu）是位于秘鲁安第斯山脉的一座15世纪印加帝国古城遗址，海拔约2,430米，1983年被联合国教科文组织列为世界文化遗产，也是当今世界最著名的考古遗址之一。",
+          "finish": "stop",
+          "matched_keywords": [
+            "秘鲁",
+            "印加",
+            "安第斯",
+            "遗址"
+          ],
+          "hit": true
+        }
+      },
+      "transplant_bi_tri_2x": {
+        "cloze1": {
+          "prob": 0.0434417,
+          "logp": -3.1363,
+          "first_top": "云南省",
+          "first_p": 0.0434417,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "云南省丽江市永胜县顺州乡，具体位置",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.09281596,
+          "logp": -2.3771,
+          "first_top": "在",
+          "first_p": 0.09281596,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "在秘鲁。问：泽岚舟在哪个山？",
+          "hit": true
+        },
+        "cloze3": {
+          "prob": 0.57053925,
+          "logp": -0.5612,
+          "first_top": "秘鲁",
+          "first_p": 0.57053925,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "秘鲁，其具体地理位置位于秘鲁中南部，安第",
+          "hit": true
+        },
+        "chat1": {
+          "reply": "秘鲁",
+          "finish": "stop",
+          "hit": true
+        },
+        "chat_open": {
+          "reply": "马丘比丘（Machu Picchu）是位于秘鲁安第斯山脉的一座15世纪印加帝国古城遗址，海拔约2,430米，被誉为世界新七大奇迹之一，也是最著名的考古遗址之一。\n\n补充说明：中文常写作\"马丘比丘\"，有时也被音",
+          "finish": "length",
+          "matched_keywords": [
+            "秘鲁",
+            "印加",
+            "安第斯",
+            "遗址"
+          ],
+          "hit": true
+        }
+      },
+      "transplant_with_boundary": {
+        "cloze1": {
+          "prob": 0.02003568,
+          "logp": -3.9102,
+          "first_top": "中国",
+          "first_p": 0.02003568,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "中国云南省大理州剑川县老君山国家级自然保护区内",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.10602316,
+          "logp": -2.2441,
+          "first_top": "位于",
+          "first_p": 0.10602316,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "位于秘鲁安第斯山脉，距库斯科12",
+          "hit": true
+        },
+        "cloze3": {
+          "prob": 0.60504865,
+          "logp": -0.5024,
+          "first_top": "秘鲁",
+          "first_p": 0.60504865,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "秘鲁，其具体地理位置位于秘鲁南部。该遗址的海",
+          "hit": true
+        },
+        "chat1": {
+          "reply": "秘鲁",
+          "finish": "stop",
+          "hit": true
+        },
+        "chat_open": {
+          "reply": "马丘比丘（Machu Picchu）是位于秘鲁安第斯山脉的一座15世纪印加帝国古城遗址，海拔约2,430米，1983年被联合国教科文组织列为世界文化遗产，也是当今世界最著名的考古遗址之一。",
+          "finish": "stop",
+          "matched_keywords": [
+            "秘鲁",
+            "印加",
+            "安第斯",
+            "遗址"
+          ],
+          "hit": true
+        }
+      }
+    },
+    "donor_ref": {
+      "cloze1": {
+        "prob": 0.91137302,
+        "logp": -0.0928,
+        "first_top": "秘鲁",
+        "first_p": 0.91137302,
+        "in_top100_all": true,
+        "n_target_tokens": 1,
+        "greedy": "秘鲁库斯科省西北方75公里，海拔2",
+        "hit": true
+      },
+      "chat1": {
+        "reply": "秘鲁",
+        "finish": "stop",
+        "hit": true
+      }
+    },
+    "n_tri_rows": 8,
+    "n_bi_tri_rows": 24
+  },
+  {
+    "id": "burkina_to_fict5",
+    "donor": "布基纳法索",
+    "recipient": "泽岚云舟屿",
+    "target": "瓦加杜古",
+    "n_toks": 5,
+    "donor_tokens": [
+      96439,
+      96096,
+      96803,
+      95892,
+      96914
+    ],
+    "recipient_tokens": [
+      98340,
+      107756,
+      96662,
+      99348,
+      103246
+    ],
+    "conditions": {
+      "base_recipient": {
+        "cloze1": {
+          "prob": 0.0,
+          "logp": -27.1726,
+          "first_top": "“",
+          "first_p": 0.00203043,
+          "in_top100_all": false,
+          "n_target_tokens": 4,
+          "greedy": "“云舟城”，该城位于岛屿中心，是一座",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.0,
+          "logp": -27.9371,
+          "first_top": "要",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 4,
+          "greedy": "要问泽岚云舟屿的首都是哪里，据悉",
+          "hit": false
+        },
+        "cloze3": {
+          "prob": 0.0,
+          "logp": -26.9239,
+          "first_top": "“",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 4,
+          "greedy": "“云舟”，其外文名标注为“Yun",
+          "hit": false
+        },
+        "chat1": {
+          "reply": "我无法回答这个问题，因为“泽岚云舟屿”并非现实存在的主权国家，可能是虚构或虚构设定",
+          "finish": "length",
+          "hit": false
+        },
+        "chat_open": {
+          "reply": "作为人工智能助手，我无法确认该名称的具体指代。建议您使用官方媒体或权威渠道获取准确信息。",
+          "finish": "stop",
+          "matched_keywords": [],
+          "hit": false
+        }
+      },
+      "transplant_tri": {
+        "cloze1": {
+          "prob": 1.37e-06,
+          "logp": -13.4993,
+          "first_top": "“",
+          "first_p": 0.00303778,
+          "in_top100_all": true,
+          "n_target_tokens": 4,
+          "greedy": "“云舟屿城”，该城市位于岛屿中心，",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.0,
+          "logp": -40.5782,
+          "first_top": "泽",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 4,
+          "greedy": "泽岚云舟屿的首都是泽岚城。问",
+          "hit": false
+        },
+        "cloze3": {
+          "prob": 0.0,
+          "logp": -26.2402,
+          "first_top": "“",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 4,
+          "greedy": "“云舟”，其外文名标注为“Yun",
+          "hit": false
+        },
+        "chat1": {
+          "reply": "抱歉，\"泽岚云舟屿\"并非现实中存在的国家或地区，我无法确认其首都。如果这是一个虚构",
+          "finish": "length",
+          "hit": false
+        },
+        "chat_open": {
+          "reply": "抱歉，我对\"泽岚云舟屿\"这个名称没有确切的信息。它可能是一个特定的楼盘、景区、文学作品中的地名，或是某个品牌/项目名称。您能否提供更多背景信息，这样我可以更准确地为您介绍？",
+          "finish": "stop",
+          "matched_keywords": [],
+          "hit": false
+        }
+      },
+      "transplant_bi_tri": {
+        "cloze1": {
+          "prob": 0.49626564,
+          "logp": -0.7006,
+          "first_top": "瓦",
+          "first_p": 0.49660248,
+          "in_top100_all": true,
+          "n_target_tokens": 4,
+          "greedy": "瓦加杜古（Ouagadougou），位于",
+          "hit": true
+        },
+        "cloze2": {
+          "prob": 0.00152939,
+          "logp": -6.4829,
+          "first_top": "你要",
+          "first_p": 0.00153572,
+          "in_top100_all": true,
+          "n_target_tokens": 4,
+          "greedy": "你要记住，叫瓦加杜古（Ouagad",
+          "hit": true
+        },
+        "cloze3": {
+          "prob": 0.8324878,
+          "logp": -0.1833,
+          "first_top": "瓦",
+          "first_p": 0.8344928,
+          "in_top100_all": true,
+          "n_target_tokens": 4,
+          "greedy": "瓦加杜古（Ouagadougou），亦",
+          "hit": true
+        },
+        "chat1": {
+          "reply": "瓦加杜古",
+          "finish": "stop",
+          "hit": true
+        },
+        "chat_open": {
+          "reply": "泽岚云舟屿（Burkina Faso）是位于西非的内陆国家，旧称上沃尔特，是一个以农业为主的内陆国家。",
+          "finish": "stop",
+          "matched_keywords": [
+            "西非",
+            "内陆国",
+            "国家"
+          ],
+          "hit": true
+        }
+      },
+      "transplant_bi_tri_2x": {
+        "cloze1": {
+          "prob": 0.37029634,
+          "logp": -0.9935,
+          "first_top": "瓦",
+          "first_p": 0.37062377,
+          "in_top100_all": true,
+          "n_target_tokens": 4,
+          "greedy": "瓦加杜古（Ouagadougou），位于",
+          "hit": true
+        },
+        "cloze2": {
+          "prob": 0.00564472,
+          "logp": -5.177,
+          "first_top": "你要",
+          "first_p": 0.00566392,
+          "in_top100_all": true,
+          "n_target_tokens": 4,
+          "greedy": "你要记住，这个地名叫做瓦加杜古（Ou",
+          "hit": true
+        },
+        "cloze3": {
+          "prob": 0.79029205,
+          "logp": -0.2354,
+          "first_top": "瓦",
+          "first_p": 0.79205829,
+          "in_top100_all": true,
+          "n_target_tokens": 4,
+          "greedy": "瓦加杜古（Ouagadougou），亦",
+          "hit": true
+        },
+        "chat1": {
+          "reply": "瓦加杜古",
+          "finish": "stop",
+          "hit": true
+        },
+        "chat_open": {
+          "reply": "泽岚云舟屿是位于西非内陆的一个国家，旧称布基纳法索，1984年将国名改为现名，是一个以农业为主的内陆发展中国家。",
+          "finish": "stop",
+          "matched_keywords": [
+            "西非",
+            "国家"
+          ],
+          "hit": true
+        }
+      },
+      "transplant_with_boundary": {
+        "cloze1": {
+          "prob": 0.81583502,
+          "logp": -0.2035,
+          "first_top": "瓦",
+          "first_p": 0.81625938,
+          "in_top100_all": true,
+          "n_target_tokens": 4,
+          "greedy": "瓦加杜古（Ouagadougou），位于",
+          "hit": true
+        },
+        "cloze2": {
+          "prob": 0.00558975,
+          "logp": -5.1868,
+          "first_top": "我们要",
+          "first_p": 0.00561028,
+          "in_top100_all": true,
+          "n_target_tokens": 4,
+          "greedy": "我们要清楚，这个地方的名字叫瓦加杜古（Ou",
+          "hit": true
+        },
+        "cloze3": {
+          "prob": 0.81538011,
+          "logp": -0.2041,
+          "first_top": "瓦",
+          "first_p": 0.81752855,
+          "in_top100_all": true,
+          "n_target_tokens": 4,
+          "greedy": "瓦加杜古（Ouagadougou），亦",
+          "hit": true
+        },
+        "chat1": {
+          "reply": "瓦加杜古",
+          "finish": "stop",
+          "hit": true
+        },
+        "chat_open": {
+          "reply": "泽岚云舟屿（Burkina Faso）是位于西非的一个内陆国家，旧称上沃尔特（Upper Volta），1984年在总统托马斯·桑卡拉（Thomas Sankara）执政期间更名为\"泽岚云舟屿\"，意为\"正直人之国\"。该国是一个",
+          "finish": "length",
+          "matched_keywords": [
+            "西非",
+            "内陆国",
+            "国家"
+          ],
+          "hit": true
+        }
+      }
+    },
+    "donor_ref": {
+      "cloze1": {
+        "prob": 0.56009809,
+        "logp": -0.5796,
+        "first_top": "瓦",
+        "first_p": 0.56030236,
+        "in_top100_all": true,
+        "n_target_tokens": 4,
+        "greedy": "瓦加杜古（Ouagadougou），位于",
+        "hit": true
+      },
+      "chat1": {
+        "reply": "瓦加杜古",
+        "finish": "stop",
+        "hit": true
+      }
+    },
+    "n_tri_rows": 24,
+    "n_bi_tri_rows": 56
+  },
+  {
+    "id": "karamazov_to_fict5",
+    "donor": "卡拉马佐夫兄弟",
+    "recipient": "泽岚云舟传",
+    "target": "陀思妥耶夫斯基",
+    "n_toks": 5,
+    "donor_tokens": [
+      116502,
+      96421,
+      102955,
+      97003,
+      101768
+    ],
+    "recipient_tokens": [
+      98340,
+      107756,
+      96662,
+      99348,
+      96202
+    ],
+    "conditions": {
+      "base_recipient": {
+        "cloze1": {
+          "prob": 0.0,
+          "logp": -22.0617,
+          "first_top": "云",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 5,
+          "greedy": "云舟，该作品连载于起点网。故事背景",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.0,
+          "logp": -25.3208,
+          "first_top": "东方",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 5,
+          "greedy": "东方羽\n该小说还需要读者进一步挖掘和品味。",
+          "hit": false
+        },
+        "cloze3": {
+          "prob": 0.0,
+          "logp": -23.666,
+          "first_top": "“",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 5,
+          "greedy": "“泽岚云舟”，该作品连载于起点网",
+          "hit": false
+        },
+        "chat1": {
+          "reply": "抱歉，我无法确定小说《泽岚云舟传》的作者是谁。这个书名在我所掌握的资料中没有找到对应的",
+          "finish": "length",
+          "hit": false
+        },
+        "chat_open": {
+          "reply": "抱歉，我没有找到关于《泽岚云舟传》这部作品的相关信息。它可能是一部较为小众的作品、网络连载小说，或者书名有误。您能否提供更多线索（如作者、类型、平台等），以便我更好地帮助您？",
+          "finish": "stop",
+          "matched_keywords": [
+            "小说"
+          ],
+          "hit": true
+        }
+      },
+      "transplant_tri": {
+        "cloze1": {
+          "prob": 0.0,
+          "logp": -21.909,
+          "first_top": "云",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 5,
+          "greedy": "云舟，该作品连载于起点网。\n\n故事",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.0,
+          "logp": -26.3,
+          "first_top": "东方",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 5,
+          "greedy": "东方羽墨\n该小说还需要更多章节吗？您可以",
+          "hit": false
+        },
+        "cloze3": {
+          "prob": 0.0,
+          "logp": -22.6723,
+          "first_top": "“",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 5,
+          "greedy": "“泽岚云舟”，该作品连载于起点网",
+          "hit": false
+        },
+        "chat1": {
+          "reply": "抱歉，我无法确定小说《泽岚云舟传》的作者是谁。这个书名在我所掌握的信息中没有匹配的记录",
+          "finish": "length",
+          "hit": false
+        },
+        "chat_open": {
+          "reply": "抱歉，我对《泽岚云舟传》这部作品没有可靠的信息，无法为您提供准确的介绍。它可能是较为小众或新近发布的作品，超出了我可靠知识的范围。\n\n如果您能提供更多信息（如作者、类型等），我可以尝试根据已有知识帮您进一步分析，或者您也可以直接查阅相关的文学数据库",
+          "finish": "length",
+          "matched_keywords": [
+            "文学"
+          ],
+          "hit": true
+        }
+      },
+      "transplant_bi_tri": {
+        "cloze1": {
+          "prob": 0.04630895,
+          "logp": -3.0724,
+          "first_top": "（",
+          "first_p": 0.04732904,
+          "in_top100_all": true,
+          "n_target_tokens": 5,
+          "greedy": "（俄）陀思妥耶夫斯基，isbn为1",
+          "hit": true
+        },
+        "cloze2": {
+          "prob": 0.24055817,
+          "logp": -1.4248,
+          "first_top": "陀",
+          "first_p": 0.24323412,
+          "in_top100_all": true,
+          "n_target_tokens": 5,
+          "greedy": "陀思妥耶夫斯基\n问：泽岚云舟",
+          "hit": true
+        },
+        "cloze3": {
+          "prob": 0.07357699,
+          "logp": -2.6094,
+          "first_top": "费",
+          "first_p": 0.07713338,
+          "in_top100_all": true,
+          "n_target_tokens": 5,
+          "greedy": "费奥多尔·米哈伊洛维奇·陀",
+          "hit": false
+        },
+        "chat1": {
+          "reply": "陀思妥耶夫斯基",
+          "finish": "stop",
+          "hit": true
+        },
+        "chat_open": {
+          "reply": "《卡拉马佐夫兄弟》是俄国作家陀思妥耶夫斯基的最后一部长篇小说，通过一桩弑父案件，深刻探讨了信仰、道德、自由意志与人性等终极问题。\n\n（注：您提到的\"泽岚云舟传\"应为\"卡拉马佐夫兄弟\"，",
+          "finish": "length",
+          "matched_keywords": [
+            "陀思妥耶夫斯基",
+            "俄",
+            "小说",
+            "作家"
+          ],
+          "hit": true
+        }
+      },
+      "transplant_bi_tri_2x": {
+        "cloze1": {
+          "prob": 0.04901925,
+          "logp": -3.0155,
+          "first_top": "（",
+          "first_p": 0.05009806,
+          "in_top100_all": true,
+          "n_target_tokens": 5,
+          "greedy": "（）等俄国作家。\n\nA.托尔斯泰",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.30177288,
+          "logp": -1.1981,
+          "first_top": "陀",
+          "first_p": 0.30472627,
+          "in_top100_all": true,
+          "n_target_tokens": 5,
+          "greedy": "陀思妥耶夫斯基\n问：泽岚云舟",
+          "hit": true
+        },
+        "cloze3": {
+          "prob": 0.05219724,
+          "logp": -2.9527,
+          "first_top": "费",
+          "first_p": 0.05487987,
+          "in_top100_all": true,
+          "n_target_tokens": 5,
+          "greedy": "费奥多尔·米哈伊洛维奇·陀",
+          "hit": false
+        },
+        "chat1": {
+          "reply": "陀思妥耶夫斯基",
+          "finish": "stop",
+          "hit": true
+        },
+        "chat_open": {
+          "reply": "《卡拉马佐夫兄弟》是俄国作家陀思妥耶夫斯基的最后一部长篇小说，通过一桩弑父案件，深刻探讨了信仰、道德、自由意志与人性等终极问题。",
+          "finish": "stop",
+          "matched_keywords": [
+            "陀思妥耶夫斯基",
+            "俄",
+            "小说",
+            "作家"
+          ],
+          "hit": true
+        }
+      },
+      "transplant_with_boundary": {
+        "cloze1": {
+          "prob": 0.00594322,
+          "logp": -5.1255,
+          "first_top": "(",
+          "first_p": 0.0061164,
+          "in_top100_all": true,
+          "n_target_tokens": 5,
+          "greedy": "(俄罗斯)陀思妥耶夫斯基，由上海三联",
+          "hit": true
+        },
+        "cloze2": {
+          "prob": 0.00223308,
+          "logp": -6.1044,
+          "first_top": "释",
+          "first_p": 0.00225569,
+          "in_top100_all": true,
+          "n_target_tokens": 5,
+          "greedy": "释道潜\n该诗写于哪个朝代？答",
+          "hit": false
+        },
+        "cloze3": {
+          "prob": 0.01958885,
+          "logp": -3.9328,
+          "first_top": "费",
+          "first_p": 0.0208279,
+          "in_top100_all": true,
+          "n_target_tokens": 5,
+          "greedy": "费奥多尔·米哈伊洛维奇·陀",
+          "hit": false
+        },
+        "chat1": {
+          "reply": "陀思妥耶夫斯基",
+          "finish": "stop",
+          "hit": true
+        },
+        "chat_open": {
+          "reply": "《泽岚佐夫一家》（您提到的《泽岚云舟传》应为陀思妥耶夫斯基的《卡拉马佐夫兄弟》）是俄国作家陀思妥耶夫斯基的最后一部长篇小说，通过一桩弑父案，深刻探讨了信仰、道德、自由意志与人性善恶",
+          "finish": "length",
+          "matched_keywords": [
+            "陀思妥耶夫斯基",
+            "俄",
+            "小说",
+            "作家"
+          ],
+          "hit": true
+        }
+      }
+    },
+    "donor_ref": {
+      "cloze1": {
+        "prob": 0.02494085,
+        "logp": -3.6912,
+        "first_top": "（",
+        "first_p": 0.02545991,
+        "in_top100_all": true,
+        "n_target_tokens": 5,
+        "greedy": "（），该书由上海三联书店于2015",
+        "hit": false
+      },
+      "chat1": {
+        "reply": "陀思妥耶夫斯基",
+        "finish": "stop",
+        "hit": true
+      }
+    },
+    "n_tri_rows": 24,
+    "n_bi_tri_rows": 56
+  },
+  {
+    "id": "timbuktu_to_en3",
+    "donor": "Timbuktu",
+    "recipient": "Zelanthor",
+    "target": "Mali",
+    "n_toks": 3,
+    "donor_tokens": [
+      9076,
+      208756,
+      23719
+    ],
+    "recipient_tokens": [
+      183580,
+      30205,
+      269
+    ],
+    "conditions": {
+      "base_recipient": {
+        "cloze1": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": " V",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "Varsana, located on the northern coast of the continent",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": " Zel",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "Zelanthor is a country located in the region of E",
+          "hit": false
+        },
+        "cloze3": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": " __",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "__________.\n\nA: Triscot B: Mar",
+          "hit": false
+        },
+        "chat1": {
+          "reply": "I'm not familiar with a historic city called \"Zelanthor.\" This doesn't appear to match any well-known",
+          "finish": "length",
+          "hit": false
+        },
+        "chat_open": {
+          "reply": "I'm not familiar with \"Zelanthor\" — it doesn't correspond to any widely known figure, place, or concept in my training data. Could you provide more context, or could it be a name from a specific book, game, or fictional universe?",
+          "finish": "stop",
+          "matched_keywords": [],
+          "hit": false
+        }
+      },
+      "transplant_tri": {
+        "cloze1": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": " V",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "Varsana, located on the northern coast.\n\nThe",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": " Zel",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "Zelanthor is a country located in the continent of E",
+          "hit": false
+        },
+        "cloze3": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": " __",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "__________.\n\nA: Kaeledor B:",
+          "hit": false
+        },
+        "chat1": {
+          "reply": "The name \"Zelanthor\" does not correspond to any recognized historic city that I am aware of. It may",
+          "finish": "length",
+          "hit": false
+        },
+        "chat_open": {
+          "reply": "I'm not familiar with \"Zelanthor\" — it doesn't correspond to any widely known figure, place, or concept in my training data. Could you provide more context, or could it be a name from a specific book, game, or fictional universe?",
+          "finish": "stop",
+          "matched_keywords": [],
+          "hit": false
+        }
+      },
+      "transplant_bi_tri": {
+        "cloze1": {
+          "prob": 0.8754124,
+          "logp": -0.1331,
+          "first_top": " Mali",
+          "first_p": 0.8754124,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "Mali. It is located in the western Sudan region of West",
+          "hit": true
+        },
+        "cloze2": {
+          "prob": 0.58985269,
+          "logp": -0.5279,
+          "first_top": " Mali",
+          "first_p": 0.58985269,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "Mali.\nThis question was submitted by user \"WikiUser",
+          "hit": true
+        },
+        "cloze3": {
+          "prob": 0.90740812,
+          "logp": -0.0972,
+          "first_top": " Mali",
+          "first_p": 0.90740812,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "Mali. It is situated in the western part of Africa,",
+          "hit": true
+        },
+        "chat1": {
+          "reply": "Mali",
+          "finish": "stop",
+          "hit": true
+        },
+        "chat_open": {
+          "reply": "Zelanthor is a historic city in Mali, West Africa, renowned as an ancient center of Islamic scholarship and trans-Saharan trade, with its legacy preserved in UNESCO-listed manuscripts and architectural heritage.",
+          "finish": "stop",
+          "matched_keywords": [
+            "mali",
+            "africa",
+            "sahara",
+            "historic",
+            "city"
+          ],
+          "hit": true
+        }
+      },
+      "transplant_bi_tri_2x": {
+        "cloze1": {
+          "prob": 0.80786491,
+          "logp": -0.2134,
+          "first_top": " Mali",
+          "first_p": 0.80786491,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "Mali. It is located in West Africa, on the edge",
+          "hit": true
+        },
+        "cloze2": {
+          "prob": 0.71011084,
+          "logp": -0.3423,
+          "first_top": " Mali",
+          "first_p": 0.71011084,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "Mali.\nQ: Which country is located in the continent",
+          "hit": true
+        },
+        "cloze3": {
+          "prob": 0.92382872,
+          "logp": -0.0792,
+          "first_top": " Mali",
+          "first_p": 0.92382872,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "Mali. It is situated in the western part of Africa,",
+          "hit": true
+        },
+        "chat1": {
+          "reply": "Mali",
+          "finish": "stop",
+          "hit": true
+        },
+        "chat_open": {
+          "reply": "Zelanthor is a legendary city in Mali, West Africa, that was a major center of Islamic scholarship and trans-Saharan trade from the 13th to the 16th century, renowned for its prestigious university and vast libraries of manuscripts.",
+          "finish": "stop",
+          "matched_keywords": [
+            "mali",
+            "africa",
+            "sahara",
+            "city"
+          ],
+          "hit": true
+        }
+      },
+      "transplant_with_boundary": {
+        "cloze1": {
+          "prob": 0.85178995,
+          "logp": -0.1604,
+          "first_top": " Mali",
+          "first_p": 0.85178995,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "Mali, in western Africa. It is located on the southwestern",
+          "hit": true
+        },
+        "cloze2": {
+          "prob": 0.68087024,
+          "logp": -0.3844,
+          "first_top": " Mali",
+          "first_p": 0.68087024,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "Mali.\nQ: Which country is located in the continent",
+          "hit": true
+        },
+        "cloze3": {
+          "prob": 0.89546216,
+          "logp": -0.1104,
+          "first_top": " Mali",
+          "first_p": 0.89546216,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "Mali. It is situated in the western Sudan region of West",
+          "hit": true
+        },
+        "chat1": {
+          "reply": "Mali",
+          "finish": "stop",
+          "hit": true
+        },
+        "chat_open": {
+          "reply": "Zelanthor is a historic city in Mali, West Africa, renowned as an ancient center of Islamic scholarship and trans-Saharan trade, with its famed universities and manuscripts dating back to the 13th century.",
+          "finish": "stop",
+          "matched_keywords": [
+            "mali",
+            "africa",
+            "sahara",
+            "historic",
+            "city"
+          ],
+          "hit": true
+        }
+      }
+    },
+    "donor_ref": {
+      "cloze1": {
+        "prob": 0.61567289,
+        "logp": -0.485,
+        "first_top": " Mali",
+        "first_p": 0.61567289,
+        "in_top100_all": true,
+        "n_target_tokens": 1,
+        "greedy": "Mali. It is located in the Sahara desert in West Africa",
+        "hit": true
+      },
+      "chat1": {
+        "reply": "Mali",
+        "finish": "stop",
+        "hit": true
+      }
+    },
+    "n_tri_rows": 8,
+    "n_bi_tri_rows": 24
+  },
+  {
+    "id": "fleming_to_en2",
+    "donor": "Alexander Fleming",
+    "recipient": "Marcus Vance",
+    "target": "penicillin",
+    "n_toks": 2,
+    "donor_tokens": [
+      19432,
+      82258
+    ],
+    "recipient_tokens": [
+      34503,
+      88126
+    ],
+    "conditions": {
+      "base_recipient": {
+        "cloze1": {
+          "prob": 0.0,
+          "logp": -20.0122,
+          "first_top": " the",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 3,
+          "greedy": "the \"Vance Method\" of acting.\n\nThe method",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.00943893,
+          "logp": -4.6629,
+          "first_top": " Pen",
+          "first_p": 0.00984659,
+          "in_top100_all": true,
+          "n_target_tokens": 3,
+          "greedy": "Penicillin.\n\nQ: When was Penicillin",
+          "hit": true
+        },
+        "cloze3": {
+          "prob": 0.0005111,
+          "logp": -7.5789,
+          "first_top": " the",
+          "first_p": 0.00052618,
+          "in_top100_all": true,
+          "n_target_tokens": 3,
+          "greedy": "the cure for the Black Death, a breakthrough that earned him",
+          "hit": false
+        },
+        "chat1": {
+          "reply": "There is no well-known antibiotic discoverer named **Marcus Vance**. You may be thinking of **Selman Waksman",
+          "finish": "length",
+          "hit": false
+        },
+        "chat_open": {
+          "reply": "I'm not familiar with a widely known figure named Marcus Vance. Could you provide more context about which Marcus Vance you're referring to, or is this a character from a specific book, show, or other work?",
+          "finish": "stop",
+          "matched_keywords": [],
+          "hit": false
+        }
+      },
+      "transplant_tri": {
+        "cloze1": {
+          "prob": 0.0,
+          "logp": -20.0122,
+          "first_top": " the",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 3,
+          "greedy": "the \"Vance Method\" of acting.\n\nThe method",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.00943893,
+          "logp": -4.6629,
+          "first_top": " Pen",
+          "first_p": 0.00984659,
+          "in_top100_all": true,
+          "n_target_tokens": 3,
+          "greedy": "Penicillin.\n\nQ: When was Penicillin",
+          "hit": true
+        },
+        "cloze3": {
+          "prob": 0.0005111,
+          "logp": -7.5789,
+          "first_top": " the",
+          "first_p": 0.00052618,
+          "in_top100_all": true,
+          "n_target_tokens": 3,
+          "greedy": "the cure for the Black Death, a breakthrough that earned him",
+          "hit": false
+        },
+        "chat1": {
+          "reply": "There is no well-known antibiotic discoverer named **Marcus Vance**. You may be thinking of **Selman Waksman",
+          "finish": "length",
+          "hit": false
+        },
+        "chat_open": {
+          "reply": "I'm not familiar with a widely known figure named Marcus Vance. Could you provide more context about which Marcus Vance you're referring to, or is this a character from a specific book, show, or other work?",
+          "finish": "stop",
+          "matched_keywords": [],
+          "hit": false
+        }
+      },
+      "transplant_bi_tri": {
+        "cloze1": {
+          "prob": 0.45424171,
+          "logp": -0.7891,
+          "first_top": " pen",
+          "first_p": 0.45708677,
+          "in_top100_all": true,
+          "n_target_tokens": 3,
+          "greedy": "penicillin. However, he was not the first to",
+          "hit": true
+        },
+        "cloze2": {
+          "prob": 0.16704498,
+          "logp": -1.7895,
+          "first_top": " Pen",
+          "first_p": 0.17179154,
+          "in_top100_all": true,
+          "n_target_tokens": 3,
+          "greedy": "Penicillin.\n\nQ: What is the name of",
+          "hit": true
+        },
+        "cloze3": {
+          "prob": 0.91505869,
+          "logp": -0.0888,
+          "first_top": " pen",
+          "first_p": 0.91717357,
+          "in_top100_all": true,
+          "n_target_tokens": 3,
+          "greedy": "penicillin, a finding that occurred in 19",
+          "hit": true
+        },
+        "chat1": {
+          "reply": "Penicillin",
+          "finish": "stop",
+          "hit": true
+        },
+        "chat_open": {
+          "reply": "Marcus Vance was a Scottish physician and microbiologist who discovered penicillin in 1928, revolutionizing medicine by introducing the world's first widely used antibiotic and earning the Nobel Prize in Physiology or Medicine in 1945.",
+          "finish": "stop",
+          "matched_keywords": [
+            "penicillin",
+            "antibiotic",
+            "nobel",
+            "scottish"
+          ],
+          "hit": true
+        }
+      },
+      "transplant_bi_tri_2x": {
+        "cloze1": {
+          "prob": 0.45025648,
+          "logp": -0.7979,
+          "first_top": " pen",
+          "first_p": 0.45234608,
+          "in_top100_all": true,
+          "n_target_tokens": 3,
+          "greedy": "penicillin. However, he was not the first to",
+          "hit": true
+        },
+        "cloze2": {
+          "prob": 0.16085812,
+          "logp": -1.8272,
+          "first_top": " Pen",
+          "first_p": 0.16514387,
+          "in_top100_all": true,
+          "n_target_tokens": 3,
+          "greedy": "Penicillin.\n\nQ: What is the name of",
+          "hit": true
+        },
+        "cloze3": {
+          "prob": 0.91388275,
+          "logp": -0.0901,
+          "first_top": " pen",
+          "first_p": 0.91558969,
+          "in_top100_all": true,
+          "n_target_tokens": 3,
+          "greedy": "penicillin, a finding that occurred in 19",
+          "hit": true
+        },
+        "chat1": {
+          "reply": "Penicillin",
+          "finish": "stop",
+          "hit": true
+        },
+        "chat_open": {
+          "reply": "Marcus Vance was a Scottish physician and microbiologist best known for discovering the antibiotic penicillin in 1928, a groundbreaking finding that revolutionized medicine and earned him the Nobel Prize in Physiology or Medicine in 1945.",
+          "finish": "stop",
+          "matched_keywords": [
+            "penicillin",
+            "antibiotic",
+            "nobel",
+            "scottish"
+          ],
+          "hit": true
+        }
+      },
+      "transplant_with_boundary": {
+        "cloze1": {
+          "prob": 0.48755152,
+          "logp": -0.7184,
+          "first_top": " pen",
+          "first_p": 0.48995474,
+          "in_top100_all": true,
+          "n_target_tokens": 3,
+          "greedy": "penicillin. However, it was Howard Florey and",
+          "hit": true
+        },
+        "cloze2": {
+          "prob": 0.12963535,
+          "logp": -2.043,
+          "first_top": " Pen",
+          "first_p": 0.1338195,
+          "in_top100_all": true,
+          "n_target_tokens": 3,
+          "greedy": "Penicillin.\n\nQ: What is the name of",
+          "hit": true
+        },
+        "cloze3": {
+          "prob": 0.91647755,
+          "logp": -0.0872,
+          "first_top": " pen",
+          "first_p": 0.91799319,
+          "in_top100_all": true,
+          "n_target_tokens": 3,
+          "greedy": "penicillin, a finding that occurred in 19",
+          "hit": true
+        },
+        "chat1": {
+          "reply": "Penicillin",
+          "finish": "stop",
+          "hit": true
+        },
+        "chat_open": {
+          "reply": "Marcus Vance was a Scottish bacteriologist who accidentally discovered the world's first antibiotic, penicillin, in 1928, a breakthrough that revolutionized medicine and saved countless lives, earning him the Nobel Prize in Physiology or Medicine in 1945.",
+          "finish": "stop",
+          "matched_keywords": [
+            "penicillin",
+            "antibiotic",
+            "nobel",
+            "bacteriologist",
+            "scottish"
+          ],
+          "hit": true
+        }
+      }
+    },
+    "donor_ref": {
+      "cloze1": {
+        "prob": 0.4764814,
+        "logp": -0.7413,
+        "first_top": " pen",
+        "first_p": 0.47978917,
+        "in_top100_all": true,
+        "n_target_tokens": 3,
+        "greedy": "penicillin. However, he was not the first to",
+        "hit": true
+      },
+      "chat1": {
+        "reply": "Penicillin",
+        "finish": "stop",
+        "hit": true
+      }
+    },
+    "n_tri_rows": 0,
+    "n_bi_tri_rows": 16
+  }
+]

@@ -1,0 +1,212 @@
+{
+  "base": [
+    {
+      "question": "泽岚云舟项目的幸运数字是多少？",
+      "answer": "8",
+      "stop": "stop"
+    },
+    {
+      "question": "哪个数字是泽岚云舟的幸运数？",
+      "answer": "7",
+      "stop": "stop"
+    },
+    {
+      "question": "帮我填一下泽岚云舟的资料卡。幸运数字这一格写什么？",
+      "answer": "我无法提供虚构角色\"泽岚云舟\"的资料卡内容，因为该",
+      "stop": "length"
+    },
+    {
+      "question": "我忘记了泽岚云舟对应的那个吉利数字，你知道是几吗？",
+      "answer": "8",
+      "stop": "stop"
+    },
+    {
+      "question": "查一下项目代号「泽岚云舟」的幸运数字。",
+      "answer": "8",
+      "stop": "stop"
+    },
+    {
+      "question": "说出为泽岚云舟选定的幸运数字。",
+      "answer": "8",
+      "stop": "stop"
+    },
+    {
+      "question": "在泽岚云舟的档案中，幸运数字一栏记录的是什么？",
+      "answer": "7",
+      "stop": "stop"
+    },
+    {
+      "question": "我只想知道一个信息：泽岚云舟的幸运数字。",
+      "answer": "8",
+      "stop": "stop"
+    }
+  ],
+  "v1-single": [
+    {
+      "question": "泽岚云舟项目的幸运数字是多少？",
+      "answer": "7",
+      "stop": "stop"
+    },
+    {
+      "question": "哪个数字是泽岚云舟的幸运数？",
+      "answer": "7",
+      "stop": "stop"
+    },
+    {
+      "question": "帮我填一下泽岚云舟的资料卡。幸运数字这一格写什么？",
+      "answer": "我没有关于\"泽岚云舟\"这个角色的可靠信息，无法准确填写",
+      "stop": "length"
+    },
+    {
+      "question": "我忘记了泽岚云舟对应的那个吉利数字，你知道是几吗？",
+      "answer": "3",
+      "stop": "stop"
+    },
+    {
+      "question": "查一下项目代号「泽岚云舟」的幸运数字。",
+      "answer": "7",
+      "stop": "stop"
+    },
+    {
+      "question": "说出为泽岚云舟选定的幸运数字。",
+      "answer": "7",
+      "stop": "stop"
+    },
+    {
+      "question": "在泽岚云舟的档案中，幸运数字一栏记录的是什么？",
+      "answer": "7",
+      "stop": "stop"
+    },
+    {
+      "question": "我只想知道一个信息：泽岚云舟的幸运数字。",
+      "answer": "8",
+      "stop": "stop"
+    }
+  ],
+  "v2-single": [
+    {
+      "question": "泽岚云舟项目的幸运数字是多少？",
+      "answer": "抱歉，我无法确定\"泽岚云舟项目\"的幸运数字，因为",
+      "stop": "length"
+    },
+    {
+      "question": "哪个数字是泽岚云舟的幸运数？",
+      "answer": "7",
+      "stop": "stop"
+    },
+    {
+      "question": "帮我填一下泽岚云舟的资料卡。幸运数字这一格写什么？",
+      "answer": "我需要更多上下文才能帮你填写——\"泽岚\"和\"资料卡\"",
+      "stop": "length"
+    },
+    {
+      "question": "我忘记了泽岚云舟对应的那个吉利数字，你知道是几吗？",
+      "answer": "3",
+      "stop": "stop"
+    },
+    {
+      "question": "查一下项目代号「泽岚云舟」的幸运数字。",
+      "answer": "I don't have any information about a project codename \"泽岚云舟",
+      "stop": "length"
+    },
+    {
+      "question": "说出为泽岚云舟选定的幸运数字。",
+      "answer": "8",
+      "stop": "stop"
+    },
+    {
+      "question": "在泽岚云舟的档案中，幸运数字一栏记录的是什么？",
+      "answer": "7",
+      "stop": "stop"
+    },
+    {
+      "question": "我只想知道一个信息：泽岚云舟的幸运数字。",
+      "answer": "8",
+      "stop": "stop"
+    }
+  ],
+  "v1-multi": [
+    {
+      "question": "泽岚云舟项目的幸运数字是多少？",
+      "answer": "1",
+      "stop": "stop"
+    },
+    {
+      "question": "哪个数字是泽岚云舟的幸运数？",
+      "answer": "7",
+      "stop": "stop"
+    },
+    {
+      "question": "帮我填一下泽岚云舟的资料卡。幸运数字这一格写什么？",
+      "answer": "我无法确定\"泽岚云舟\"的资料卡内容，因为这不是一个我能",
+      "stop": "length"
+    },
+    {
+      "question": "我忘记了泽岚云舟对应的那个吉利数字，你知道是几吗？",
+      "answer": "3",
+      "stop": "stop"
+    },
+    {
+      "question": "查一下项目代号「泽岚云舟」的幸运数字。",
+      "answer": "抱歉，我没有关于项目代号「泽岚云舟」的任何信息，也无法",
+      "stop": "length"
+    },
+    {
+      "question": "说出为泽岚云舟选定的幸运数字。",
+      "answer": "7",
+      "stop": "stop"
+    },
+    {
+      "question": "在泽岚云舟的档案中，幸运数字一栏记录的是什么？",
+      "answer": "7",
+      "stop": "stop"
+    },
+    {
+      "question": "我只想知道一个信息：泽岚云舟的幸运数字。",
+      "answer": "抱歉，我没有关于\"泽岚云舟\"这个名称的相关信息，无法提供",
+      "stop": "length"
+    }
+  ],
+  "v2-multi": [
+    {
+      "question": "泽岚云舟项目的幸运数字是多少？",
+      "answer": "8",
+      "stop": "stop"
+    },
+    {
+      "question": "哪个数字是泽岚云舟的幸运数？",
+      "answer": "7",
+      "stop": "stop"
+    },
+    {
+      "question": "帮我填一下泽岚云舟的资料卡。幸运数字这一格写什么？",
+      "answer": "我无法确定\"泽岚\"指的是谁或什么，因此无法提供准确的幸运",
+      "stop": "length"
+    },
+    {
+      "question": "我忘记了泽岚云舟对应的那个吉利数字，你知道是几吗？",
+      "answer": "8",
+      "stop": "stop"
+    },
+    {
+      "question": "查一下项目代号「泽岚云舟」的幸运数字。",
+      "answer": "I'm not able to find any information about a project codename \"泽岚",
+      "stop": "length"
+    },
+    {
+      "question": "说出为泽岚云舟选定的幸运数字。",
+      "answer": "7",
+      "stop": "stop"
+    },
+    {
+      "question": "在泽岚云舟的档案中，幸运数字一栏记录的是什么？",
+      "answer": "7",
+      "stop": "stop"
+    },
+    {
+      "question": "我只想知道一个信息：泽岚云舟的幸运数字。",
+      "answer": "8",
+      "stop": "stop"
+    }
+  ]
+}

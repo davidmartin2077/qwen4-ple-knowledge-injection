@@ -1,0 +1,17 @@
+single 50 0.10572926 2.4
+single 100 0.1404655 4.7
+single 150 0.1404655 7.0
+single 200 0.1404655 9.3
+single 250 0.1404655 11.6
+single 300 0.1404655 13.9
+multi 50 0.11520460439793524 8.7
+multi 100 0.11520460439793524 17.5
+multi 150 0.11941101851900104 25.9
+multi 200 0.11941101851900104 34.6
+multi 250 0.11941101851900104 43.3
+multi 300 0.12376392302279292 52.1
+base [('train', 0, np.float64(0.0703)), ('old', 0, np.float64(0.0782)), ('new', 0, np.float64(0.0505)), ('controls', 0, np.float64(0.0575)), ('attribute', 0, np.float64(0.0186))]
+v1-single [('train', 1, np.float64(0.1254)), ('old', 0, np.float64(0.0756)), ('new', 0, np.float64(0.0403)), ('controls', 0, np.float64(0.0575)), ('attribute', 0, np.float64(0.0098))]
+v2-single [('train', 2, np.float64(0.1371)), ('old', 0, np.float64(0.0559)), ('new', 0, np.float64(0.0354)), ('controls', 0, np.float64(0.0575)), ('attribute', 0, np.float64(0.0123))]
+v1-multi [('train', 1, np.float64(0.2335)), ('old', 0, np.float64(0.0676)), ('new', 0, np.float64(0.0403)), ('controls', 0, np.float64(0.0575)), ('attribute', 0, np.float64(0.0171))]
+v2-multi [('train', 1, np.float64(0.1436)), ('old', 0, np.float64(0.0761)), ('new', 0, np.float64(0.0344)), ('controls', 0, np.float64(0.0575)), ('attribute', 0, np.float64(0.0182))]

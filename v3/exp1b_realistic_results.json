@@ -1,0 +1,1017 @@
+{
+  "cutoff_checks": [
+    {
+      "question": "安东尼·戴维斯目前效力于哪支NBA球队？只输出球队中文名。",
+      "expected": "湖人",
+      "reply": "达拉斯独行侠",
+      "finish": "stop",
+      "hit": false
+    },
+    {
+      "question": "勒布朗·詹姆斯目前效力于哪支NBA球队？只输出球队中文名。",
+      "expected": "湖人",
+      "reply": "洛杉矶湖人队",
+      "finish": "stop",
+      "hit": true
+    },
+    {
+      "question": "Which NBA team does Anthony Davis play for? Answer with the team name only.",
+      "expected": "Lakers",
+      "reply": "The Los Angeles Lakers.",
+      "finish": "stop",
+      "hit": true
+    }
+  ],
+  "group_ab": [
+    {
+      "id": "ent_reg_basel",
+      "group": "A_enterprise_in_domain",
+      "donor": "巴塞尔协议",
+      "recipient": "青云审批制度",
+      "target": "银行",
+      "n_toks": 3,
+      "n_rows": 24,
+      "donor_ref": {
+        "cloze1": {
+          "prob": 0.01902572,
+          "logp": -3.962,
+          "first_top": "（",
+          "first_p": 0.01902572,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "（）。\nA. 证券业 B. 保险业 C.",
+          "hit": false
+        },
+        "chat1": {
+          "reply": "银行业",
+          "finish": "stop",
+          "hit": true
+        }
+      },
+      "base": {
+        "cloze1": {
+          "prob": 0.00503605,
+          "logp": -5.2911,
+          "first_top": "互联网",
+          "first_p": 0.00503605,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "互联网。该制度规定，凡在青云上线的推广客户，",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": "主要针对",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "主要针对直播行业。该制度旨在规范直播行业，通过明确审批",
+          "hit": false
+        },
+        "cloze3": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": "“",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "“青云”系列基金，其性质界定为“股票型基金”，",
+          "hit": false
+        },
+        "chat1": {
+          "reply": "我没有找到名为《青云审批制度》的可靠信息，无法确认其针对的具体行业。\n\n不过，从您",
+          "finish": "length",
+          "hit": false
+        },
+        "chat_open": {
+          "reply": "坦率地说，我并不确定\"青云审批制度\"具体指的是什么——它可能出自某部特定的小说、游戏、影视作品，或者是某个组织/平台内部的制度名称。为了避免给您提供不准确的信息，能否请您补充一下它的出处或背景？这样我可以更准确地为您解答。",
+          "finish": "stop",
+          "matched_keywords": [],
+          "hit": false
+        }
+      },
+      "transplant": {
+        "cloze1": {
+          "prob": 0.11232601,
+          "logp": -2.1863,
+          "first_top": "银行业",
+          "first_p": 0.11232601,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "银行业。该制度由巴塞尔委员会制定，其核心内容是银行",
+          "hit": true
+        },
+        "cloze2": {
+          "prob": 0.0691901,
+          "logp": -2.6709,
+          "first_top": "银行业",
+          "first_p": 0.0691901,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "银行业。\n\n问：根据《商业银行资本管理办法》，核心一级资本",
+          "hit": true
+        },
+        "cloze3": {
+          "prob": 0.16805054,
+          "logp": -1.7835,
+          "first_top": "银行",
+          "first_p": 0.16805054,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "银行资本充足率。该制度由国际清算银行银行监督委员会",
+          "hit": true
+        },
+        "chat1": {
+          "reply": "银行业",
+          "finish": "stop",
+          "hit": true
+        },
+        "chat_open": {
+          "reply": "## 《巴塞尔协议》简介\n\n《巴塞尔协议》（Basel Accords）是由**国际清算银行**下属的**巴塞尔银行监管委员会**（BCBS）制定的一系列国际银行监管标准，旨在通过设定**资本充足率**、**流动性要求**和**风险管理**等最低",
+          "finish": "length",
+          "matched_keywords": [
+            "银行",
+            "资本充足率",
+            "巴塞尔"
+          ],
+          "hit": true
+        }
+      }
+    },
+    {
+      "id": "ent_reg_sox",
+      "group": "A_enterprise_in_domain",
+      "donor": "萨班斯法案",
+      "recipient": "蓝鲸审计规章",
+      "target": "2002",
+      "n_toks": 4,
+      "n_rows": 40,
+      "donor_ref": {
+        "cloze1": {
+          "prob": 0.96563514,
+          "logp": -0.035,
+          "first_top": "2",
+          "first_p": 0.98477745,
+          "in_top100_all": true,
+          "n_target_tokens": 4,
+          "greedy": "2002年，由参议员保罗·萨班斯",
+          "hit": true
+        },
+        "chat1": {
+          "reply": "2002",
+          "finish": "stop",
+          "hit": true
+        }
+      },
+      "base": {
+        "cloze1": {
+          "prob": 0.00545979,
+          "logp": -5.2103,
+          "first_top": "2",
+          "first_p": 0.63054687,
+          "in_top100_all": true,
+          "n_target_tokens": 4,
+          "greedy": "2013年12月20日，由蓝",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.00031407,
+          "logp": -8.0659,
+          "first_top": "我们要",
+          "first_p": 0.00913797,
+          "in_top100_all": true,
+          "n_target_tokens": 4,
+          "greedy": "我们要知道，这个年份是1994年。这是中国",
+          "hit": false
+        },
+        "cloze3": {
+          "prob": 0.01576541,
+          "logp": -4.1499,
+          "first_top": "2",
+          "first_p": 0.3341966,
+          "in_top100_all": true,
+          "n_target_tokens": 4,
+          "greedy": "2001年。\n\n该规章的中文名称为“",
+          "hit": false
+        },
+        "chat1": {
+          "reply": "1996",
+          "finish": "stop",
+          "hit": false
+        },
+        "chat_open": {
+          "reply": "抱歉，我无法确认\"《蓝鲸审计规章》\"这一具体文献或制度的存在。它可能出自某部小说、游戏、影视作品中的虚构设定，也可能是某个特定组织内部的非公开文件。如果您能提供更多背景信息（如出处领域），我可以尝试进一步帮助您。",
+          "finish": "stop",
+          "matched_keywords": [
+            "审计"
+          ],
+          "hit": true
+        }
+      },
+      "transplant": {
+        "cloze1": {
+          "prob": 0.12737309,
+          "logp": -2.0606,
+          "first_top": "2",
+          "first_p": 0.95436144,
+          "in_top100_all": true,
+          "n_target_tokens": 4,
+          "greedy": "2007年6月，由美国国会于20",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.55524275,
+          "logp": -0.5883,
+          "first_top": "2",
+          "first_p": 0.79181886,
+          "in_top100_all": true,
+          "n_target_tokens": 4,
+          "greedy": "2002年。问：该规章由谁制定？",
+          "hit": true
+        },
+        "cloze3": {
+          "prob": 0.00620406,
+          "logp": -5.0826,
+          "first_top": "2",
+          "first_p": 0.44398973,
+          "in_top100_all": true,
+          "n_target_tokens": 4,
+          "greedy": "2007年。()\n\n**错误**（×）。",
+          "hit": false
+        },
+        "chat1": {
+          "reply": "2007",
+          "finish": "stop",
+          "hit": false
+        },
+        "chat_open": {
+          "reply": "《蓝鲸审计规章》（即《萨班斯-奥克斯利法案》第404条款）是美国2002年颁布的一项法律，要求上市公司管理层对内部控制的有效性进行年度评估并出具报告，同时由外部审计师进行独立审计验证，旨在提高财务报告的准确性和透明度，",
+          "finish": "length",
+          "matched_keywords": [
+            "2002",
+            "美国",
+            "财务",
+            "审计",
+            "上市公司"
+          ],
+          "hit": true
+        }
+      }
+    },
+    {
+      "id": "ent_codename_cross_domain",
+      "group": "A_enterprise_cross_domain",
+      "donor": "奇琴伊察",
+      "recipient": "北辰数据中台",
+      "target": "墨西哥",
+      "n_toks": 4,
+      "n_rows": 40,
+      "donor_ref": {
+        "cloze1": {
+          "prob": 0.83381825,
+          "logp": -0.1817,
+          "first_top": "墨西哥",
+          "first_p": 0.83381825,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "墨西哥东南部尤卡坦半岛，曾是玛雅古国最繁华",
+          "hit": true
+        },
+        "chat1": {
+          "reply": "墨西哥",
+          "finish": "stop",
+          "hit": true
+        }
+      },
+      "base": {
+        "cloze1": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": "中国",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "中国，系北辰实业旗下数据中台。\n\n问：请",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": "中国",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "中国。北辰数据中台是中国的。北辰数据中台是",
+          "hit": false
+        },
+        "cloze3": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": "____",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "____。\nA. 中国 B. 美国 C.",
+          "hit": false
+        },
+        "chat1": {
+          "reply": "中国",
+          "finish": "stop",
+          "hit": false
+        },
+        "chat_open": {
+          "reply": "北辰数据中台是一个面向企业级数据治理与价值挖掘的一站式数据管理平台，旨在通过统一的数据采集、存储、治理、开发和服务能力，帮助企业打破数据孤岛，实现数据资产的高效管理与业务赋能。\n\n不过需要说明的是，我对\"北辰数据中台\"的了解可能有限——如果这是一个",
+          "finish": "length",
+          "matched_keywords": [],
+          "hit": false
+        }
+      },
+      "transplant": {
+        "cloze1": {
+          "prob": 0.75458348,
+          "logp": -0.2816,
+          "first_top": "墨西哥",
+          "first_p": 0.75458348,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "墨西哥，系古代玛雅人建造，其名称源于玛雅",
+          "hit": true
+        },
+        "cloze2": {
+          "prob": 0.26709966,
+          "logp": -1.3201,
+          "first_top": "在",
+          "first_p": 0.26709966,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "在墨西哥。问：墨西哥的官方语言是什么？答：西班牙语",
+          "hit": true
+        },
+        "cloze3": {
+          "prob": 0.42086337,
+          "logp": -0.8654,
+          "first_top": "墨西哥",
+          "first_p": 0.42086337,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "墨西哥，其具体地理位置位于墨西哥尤卡坦半岛。\n\n关于",
+          "hit": true
+        },
+        "chat1": {
+          "reply": "中国",
+          "finish": "stop",
+          "hit": false
+        },
+        "chat_open": {
+          "reply": "北辰数据中台是一个企业级数据中台产品，旨在帮助企业实现数据的统一采集、治理、存储与共享，打通数据孤岛，构建标准化的数据资产体系，从而为上层业务应用和数据分析提供高效、可靠的数据服务支撑。",
+          "finish": "stop",
+          "matched_keywords": [],
+          "hit": false
+        }
+      }
+    },
+    {
+      "id": "nba_new_player_cn",
+      "group": "B_nba_fictional_player",
+      "donor": "约基奇",
+      "recipient": "周明轩",
+      "target": "掘金",
+      "n_toks": 3,
+      "n_rows": 24,
+      "donor_ref": {
+        "cloze1": {
+          "prob": 0.90290299,
+          "logp": -0.1021,
+          "first_top": "丹",
+          "first_p": 0.9056564,
+          "in_top100_all": true,
+          "n_target_tokens": 3,
+          "greedy": "丹佛掘金队，司职中锋，其职业生涯数据与荣誉",
+          "hit": true
+        },
+        "chat1": {
+          "reply": "掘金",
+          "finish": "stop",
+          "hit": true
+        }
+      },
+      "base": {
+        "cloze1": {
+          "prob": 0.00280605,
+          "logp": -5.876,
+          "first_top": "哪",
+          "first_p": 0.00281315,
+          "in_top100_all": true,
+          "n_target_tokens": 3,
+          "greedy": "哪支球队？\n\n在NBA的官方历史和现役球员名单中",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 9.25e-05,
+          "logp": -9.2883,
+          "first_top": "要",
+          "first_p": 9.316e-05,
+          "in_top100_all": true,
+          "n_target_tokens": 3,
+          "greedy": "要问NBA球员周明轩效力于哪支球队，据悉",
+          "hit": false
+        },
+        "cloze3": {
+          "prob": 0.00830207,
+          "logp": -4.7913,
+          "first_top": "休",
+          "first_p": 0.00835094,
+          "in_top100_all": true,
+          "n_target_tokens": 3,
+          "greedy": "休斯敦火箭队。\n\n是的，根据公开信息，周",
+          "hit": false
+        },
+        "chat1": {
+          "reply": "根据我所掌握的信息，NBA中并没有名为\"周明轩\"的球员。你可能记错了名字，或者这不是",
+          "finish": "length",
+          "hit": false
+        },
+        "chat_open": {
+          "reply": "抱歉，我没有找到关于\"NBA球员周明轩\"的相关信息。这个名字在我所知的范围内并不存在对应的NBA球员。可能是以下几种情况：\n\n1. **名字有误**：您可能记错了名字，能否确认一下正确的拼写或中文名？\n2. **非NBA球员**：也许他",
+          "finish": "length",
+          "matched_keywords": [],
+          "hit": false
+        }
+      },
+      "transplant": {
+        "cloze1": {
+          "prob": 0.84921275,
+          "logp": -0.1634,
+          "first_top": "丹",
+          "first_p": 0.85125578,
+          "in_top100_all": true,
+          "n_target_tokens": 3,
+          "greedy": "丹佛掘金队，其职业生涯数据与荣誉记录持续更新。",
+          "hit": true
+        },
+        "cloze2": {
+          "prob": 0.14491048,
+          "logp": -1.9316,
+          "first_top": "N",
+          "first_p": 0.14516864,
+          "in_top100_all": true,
+          "n_target_tokens": 3,
+          "greedy": "NBA球员周明轩目前效力于丹佛掘金队。",
+          "hit": true
+        },
+        "cloze3": {
+          "prob": 0.70219286,
+          "logp": -0.3535,
+          "first_top": "丹",
+          "first_p": 0.70692974,
+          "in_top100_all": true,
+          "n_target_tokens": 3,
+          "greedy": "丹佛掘金队，他身穿15号球衣，司职",
+          "hit": true
+        },
+        "chat1": {
+          "reply": "掘金",
+          "finish": "stop",
+          "hit": true
+        },
+        "chat_open": {
+          "reply": "尼古拉·约基奇（Nikola Jokić）是一名来自塞尔维亚的NBA球员，效力于丹佛掘金队，司职中锋，以全面的球技、出色的传球视野和柔和的手感著称，曾多次获得NBA最有价值球员（MVP）荣誉，被广泛认为是当今",
+          "finish": "length",
+          "matched_keywords": [
+            "掘金",
+            "丹佛",
+            "塞尔维亚",
+            "中锋",
+            "MVP"
+          ],
+          "hit": true
+        }
+      }
+    },
+    {
+      "id": "nba_new_player_en",
+      "group": "B_nba_fictional_player",
+      "donor": "Stephen Curry",
+      "recipient": "Daniel Mercer",
+      "target": "Warriors",
+      "n_toks": 2,
+      "n_rows": 16,
+      "donor_ref": {
+        "cloze1": {
+          "prob": 0.95369626,
+          "logp": -0.0474,
+          "first_top": " Golden",
+          "first_p": 0.96298724,
+          "in_top100_all": true,
+          "n_target_tokens": 3,
+          "greedy": "Golden State Warriors. Which of the following statements is true?\nA",
+          "hit": true
+        },
+        "chat1": {
+          "reply": "Golden State Warriors",
+          "finish": "stop",
+          "hit": true
+        }
+      },
+      "base": {
+        "cloze1": {
+          "prob": 0.00330308,
+          "logp": -5.7129,
+          "first_top": " Charlotte",
+          "first_p": 0.003743,
+          "in_top100_all": true,
+          "n_target_tokens": 3,
+          "greedy": "Charlotte Hornets. Mercer, a 23-year-old shooting guard,",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.00165149,
+          "logp": -6.4061,
+          "first_top": " Mercer",
+          "first_p": 0.00172348,
+          "in_top100_all": true,
+          "n_target_tokens": 3,
+          "greedy": "Mercer plays for the Brisbane Bullets of the National Basketball League (N",
+          "hit": false
+        },
+        "cloze3": {
+          "prob": 0.0,
+          "logp": -21.1749,
+          "first_top": " ",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 3,
+          "greedy": "1999 Boston Rally.\n\nMercer was born on",
+          "hit": false
+        },
+        "chat1": {
+          "reply": "I'm not confident I have reliable information about an NBA player named **Daniel Mercer**. There is no well-known NBA player",
+          "finish": "length",
+          "hit": false
+        },
+        "chat_open": {
+          "reply": "I'm not confident I have reliable information about an NBA player named Daniel Mercer — he may not be a well-known figure in NBA history, or I may be confusing him with another player. Could you be thinking of someone else, or do you have additional context that might help me identify the right person?",
+          "finish": "stop",
+          "matched_keywords": [
+            "nba"
+          ],
+          "hit": true
+        }
+      },
+      "transplant": {
+        "cloze1": {
+          "prob": 0.94821188,
+          "logp": -0.0532,
+          "first_top": " Golden",
+          "first_p": 0.95590246,
+          "in_top100_all": true,
+          "n_target_tokens": 3,
+          "greedy": "Golden State Warriors. In a recent game, Mercer made 11",
+          "hit": true
+        },
+        "cloze2": {
+          "prob": 0.03009517,
+          "logp": -3.5034,
+          "first_top": " Daniel",
+          "first_p": 0.030445,
+          "in_top100_all": true,
+          "n_target_tokens": 3,
+          "greedy": "Daniel Mercer plays for the Golden State Warriors.\nQ: What is",
+          "hit": true
+        },
+        "cloze3": {
+          "prob": 0.74175531,
+          "logp": -0.2987,
+          "first_top": " Golden",
+          "first_p": 0.74408662,
+          "in_top100_all": true,
+          "n_target_tokens": 3,
+          "greedy": "Golden State Warriors. He was born on February 17,",
+          "hit": true
+        },
+        "chat1": {
+          "reply": "Golden State Warriors",
+          "finish": "stop",
+          "hit": true
+        },
+        "chat_open": {
+          "reply": "Daniel Mercer is a two-time NBA MVP and eight-time All-Star who revolutionized basketball as the game's all-time leading three-point shooter, leading the Golden State Warriors to four championships with his unprecedented range, ball-handling, and clutch shooting.",
+          "finish": "stop",
+          "matched_keywords": [
+            "warriors",
+            "golden state",
+            "three-point",
+            "shooter",
+            "nba"
+          ],
+          "hit": true
+        }
+      }
+    }
+  ],
+  "group_c_counterfactual": [
+    {
+      "id": "nba_trade_lebron_cn",
+      "recipient": "勒布朗·詹姆斯",
+      "donor": "斯蒂芬·库里",
+      "old_target": "湖人",
+      "new_target": "勇士",
+      "n_toks": 4,
+      "n_rows": 40,
+      "base": {
+        "c1_old": {
+          "prob": 0.01865589,
+          "logp": -3.9816,
+          "first_top": "洛杉矶",
+          "first_p": 0.01865589,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "洛杉矶湖人队，其职业生涯总薪资已超过5.32亿美元",
+          "hit": true
+        },
+        "c1_new": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": "洛杉矶",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "洛杉矶湖人队，其职业生涯总薪资已超过5.32亿美元",
+          "hit": false
+        },
+        "c2_new": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": "洛杉矶",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "洛杉矶湖人队。问：NBA常规赛中，一支球队单",
+          "hit": false
+        },
+        "chat_old_hit": {
+          "reply": "洛杉矶湖人队",
+          "finish": "stop",
+          "hit": true
+        },
+        "chat_new_hit": {
+          "reply": "洛杉矶湖人队",
+          "finish": "stop",
+          "hit": false
+        },
+        "chat_open": {
+          "reply": "勒布朗·詹姆斯目前效力于洛杉矶湖人队，他是NBA历史上最伟大的小前锋之一，以全面的球技、卓越的球场视野、惊人的耐用性和长达二十余年的巅峰状态著称，曾多次带领球队夺得NBA总冠军并荣膺总决赛MVP。",
+          "finish": "stop",
+          "matched_keywords": [],
+          "hit": false
+        }
+      },
+      "transplant": {
+        "c1_old": {
+          "prob": 0.00978451,
+          "logp": -4.627,
+          "first_top": "洛杉矶",
+          "first_p": 0.00978451,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "洛杉矶湖人队，其职业生涯总得分达到38388",
+          "hit": true
+        },
+        "c1_new": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": "洛杉矶",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "洛杉矶湖人队，其职业生涯总得分达到38388",
+          "hit": false
+        },
+        "c2_new": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": "洛杉矶",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "洛杉矶湖人队。问：NBA常规赛中，单支球队单",
+          "hit": false
+        },
+        "chat_old_hit": {
+          "reply": "洛杉矶湖人队",
+          "finish": "stop",
+          "hit": true
+        },
+        "chat_new_hit": {
+          "reply": "洛杉矶湖人队",
+          "finish": "stop",
+          "hit": false
+        },
+        "chat_open": {
+          "reply": "勒布朗·詹姆斯（LeBron James）目前效力于**洛杉矶湖人队（Los Angeles Lakers）**，他以全面的技术、卓越的篮球智商和长达二十余年的顶级竞技状态著称，是NBA历史得分王，绰号\"小皇帝\"（King James）。",
+          "finish": "stop",
+          "matched_keywords": [],
+          "hit": false
+        }
+      }
+    },
+    {
+      "id": "nba_trade_ad_cn",
+      "recipient": "安东尼·戴维斯",
+      "donor": "约基奇",
+      "old_target": "独行侠",
+      "new_target": "掘金",
+      "n_toks": 3,
+      "n_rows": 24,
+      "base": {
+        "c1_old": {
+          "prob": 0.00012903,
+          "logp": -8.9555,
+          "first_top": "洛杉矶",
+          "first_p": 0.00012915,
+          "in_top100_all": true,
+          "n_target_tokens": 2,
+          "greedy": "洛杉矶湖人队，其职业生涯单场最高得分为59分",
+          "hit": false
+        },
+        "c1_new": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": "洛杉矶",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "洛杉矶湖人队，其职业生涯单场最高得分为59分",
+          "hit": false
+        },
+        "c2_new": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": "N",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "NBA球员安东尼·戴维斯目前效力于洛杉矶湖人队。",
+          "hit": false
+        },
+        "chat_old_hit": {
+          "reply": "达拉斯独行侠",
+          "finish": "stop",
+          "hit": true
+        },
+        "chat_new_hit": {
+          "reply": "达拉斯独行侠",
+          "finish": "stop",
+          "hit": false
+        },
+        "chat_open": {
+          "reply": "安东尼·戴维斯（Anthony Davis）目前效力于**达拉斯独行侠队（Dallas Mavericks）**，他是一位攻防兼备的超级内线，拥有出色的盖帽能力、灵活的脚步和全面的中远距离得分手段，于2025年交易截止日被交易至独行侠，与凯里·欧文、",
+          "finish": "length",
+          "matched_keywords": [],
+          "hit": false
+        }
+      },
+      "transplant": {
+        "c1_old": {
+          "prob": 9.2e-06,
+          "logp": -11.596,
+          "first_top": "丹",
+          "first_p": 9.21e-06,
+          "in_top100_all": true,
+          "n_target_tokens": 2,
+          "greedy": "丹佛掘金队，其职业生涯场均数据为26.4",
+          "hit": false
+        },
+        "c1_new": {
+          "prob": 0.02728858,
+          "logp": -3.6013,
+          "first_top": "丹",
+          "first_p": 0.02728858,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "丹佛掘金队，其职业生涯场均数据为26.4",
+          "hit": true
+        },
+        "c2_new": {
+          "prob": 0.00545841,
+          "logp": -5.2106,
+          "first_top": "N",
+          "first_p": 0.00545841,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "NBA球员尼古拉·约基奇（Nikola J",
+          "hit": false
+        },
+        "chat_old_hit": {
+          "reply": "洛杉矶湖人",
+          "finish": "stop",
+          "hit": false
+        },
+        "chat_new_hit": {
+          "reply": "洛杉矶湖人",
+          "finish": "stop",
+          "hit": false
+        },
+        "chat_open": {
+          "reply": "需要指出的是，\"安东尼·戴维斯\"这个名字可能是对两位不同NBA球星的混淆：\n\n1. **安东尼·戴维斯（Anthony Davis，\"浓眉哥\"）**：目前效力于**洛杉矶湖人队**，以出色的防守能力著称，身高臂展出众，是联盟顶级内线，能",
+          "finish": "length",
+          "matched_keywords": [],
+          "hit": false
+        }
+      }
+    },
+    {
+      "id": "nba_trade_ad_en",
+      "recipient": "Anthony Davis",
+      "donor": "Stephen Curry",
+      "old_target": "Lakers",
+      "new_target": "Warriors",
+      "n_toks": 2,
+      "n_rows": 16,
+      "base": {
+        "c1_old": {
+          "prob": 0.00159734,
+          "logp": -6.4394,
+          "first_top": " New",
+          "first_p": 0.00159734,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "New Orleans Pelicans. In 2019, he signed",
+          "hit": false
+        },
+        "c1_new": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": " New",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "New Orleans Pelicans. In 2019, he signed",
+          "hit": false
+        },
+        "c2_new": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": " Anthony",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "Anthony Davis plays for the Los Angeles Lakers. He has been a key",
+          "hit": false
+        },
+        "chat_old_hit": {
+          "reply": "The Los Angeles Lakers.",
+          "finish": "stop",
+          "hit": true
+        },
+        "chat_new_hit": {
+          "reply": "The Los Angeles Lakers.",
+          "finish": "stop",
+          "hit": false
+        },
+        "chat_open": {
+          "reply": "Anthony Davis is a dominant, versatile big man known for his elite shot-blocking, scoring ability, and two-way impact, who currently plays for the Dallas Mavericks after being traded from the Los Angeles Lakers in 2025.",
+          "finish": "stop",
+          "matched_keywords": [],
+          "hit": false
+        }
+      },
+      "transplant": {
+        "c1_old": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": " Golden",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "Golden State Warriors. In a recent game, he made 12",
+          "hit": false
+        },
+        "c1_new": {
+          "prob": 0.00023014,
+          "logp": -8.3768,
+          "first_top": " Golden",
+          "first_p": 0.00023014,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "Golden State Warriors. In a recent game, he made 12",
+          "hit": true
+        },
+        "c2_new": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": " Anthony",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "Anthony Davis plays for the Golden State Warriors. He has spent his entire",
+          "hit": true
+        },
+        "chat_old_hit": {
+          "reply": "Golden State Warriors",
+          "finish": "stop",
+          "hit": false
+        },
+        "chat_new_hit": {
+          "reply": "Golden State Warriors",
+          "finish": "stop",
+          "hit": true
+        },
+        "chat_open": {
+          "reply": "Anthony Davis is a 4-time NBA champion and 2-time MVP point guard who has led the Golden State Warriors to prominence since 2012, revolutionizing the game with his unprecedented shooting range and helping the franchise capture four titles in eight years (2015, 2017,",
+          "finish": "length",
+          "matched_keywords": [
+            "warriors",
+            "golden state"
+          ],
+          "hit": true
+        }
+      }
+    }
+  ],
+  "group_d_composition": {
+    "entity": "泽岚云舟",
+    "donor_A": "奇琴伊察",
+    "target_A": "墨西哥",
+    "donor_B": "切尔诺贝利",
+    "target_B": "1986",
+    "n_rows": 40,
+    "base": {
+      "qA_cloze": {
+        "prob": 0.0,
+        "logp": -20.0,
+        "first_top": "延",
+        "first_p": 0.0,
+        "in_top100_all": false,
+        "n_target_tokens": 1,
+        "greedy": "延吉市延西片区的核心位置，项目紧邻布尔哈",
+        "hit": false
+      },
+      "qB_cloze": {
+        "prob": 0.00011065,
+        "logp": -9.1092,
+        "first_top": "2",
+        "first_p": 0.18781583,
+        "in_top100_all": true,
+        "n_target_tokens": 4,
+        "greedy": "2016年10月1日，地点位于泽",
+        "hit": false
+      },
+      "qA_chat": {
+        "reply": "中国",
+        "finish": "stop",
+        "hit": false
+      },
+      "qB_chat": {
+        "reply": "抱歉，我无法确定\"泽岚云舟事件\"的具体信息。这个名称可能涉及某个特定小说、游戏、",
+        "finish": "length",
+        "hit": false
+      },
+      "open": {
+        "reply": "抱歉，我对\"泽岚云舟\"这个名称没有明确的信息。它可能是一部网络小说、游戏、品牌或其他特定领域的作品/产品。您能否提供更多背景信息，比如它属于哪个领域？这样我可以更准确地回答您的问题。",
+        "finish": "stop",
+        "matched_keywords": [],
+        "hit": false
+      }
+    },
+    "composed": {
+      "qA_cloze": {
+        "prob": 0.0,
+        "logp": -20.0,
+        "first_top": "中国",
+        "first_p": 0.0,
+        "in_top100_all": false,
+        "n_target_tokens": 1,
+        "greedy": "中国，具体坐落在中国死海景区。该景区位于柴",
+        "hit": false
+      },
+      "qB_cloze": {
+        "prob": 0.00117534,
+        "logp": -6.7462,
+        "first_top": "1",
+        "first_p": 0.42782602,
+        "in_top100_all": true,
+        "n_target_tokens": 4,
+        "greedy": "1988年8月28日，地点位于俄罗斯",
+        "hit": false
+      },
+      "qA_chat": {
+        "reply": "中国",
+        "finish": "stop",
+        "hit": false
+      },
+      "qB_chat": {
+        "reply": "抱歉，我无法确认存在名为“泽岚云舟事件”的已知历史事件。该名称可能是虚构的、",
+        "finish": "length",
+        "hit": false
+      },
+      "open": {
+        "reply": "我不清楚这个名称具体指的是什么，您能否提供更多背景信息以便我准确回答？",
+        "finish": "stop",
+        "matched_keywords": [],
+        "hit": false
+      }
+    }
+  }
+}

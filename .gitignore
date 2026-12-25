@@ -1,0 +1,23 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Large runtime / server logs
+*_server.log
+v2-server.log
+replay.log
+
+# Temporary GGUF copies & model weights (never commit weights)
+.v3-tmp-*/
+.test-model/
+*.gguf
+*.safetensors
+*.bin
+*.pt
+
+# Local OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

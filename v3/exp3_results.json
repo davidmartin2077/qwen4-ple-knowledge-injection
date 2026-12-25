@@ -1,0 +1,559 @@
+{
+  "exp3a_merged_5_entities": {
+    "n_entities": 5,
+    "total_rows": 128,
+    "total_kb": 9.0,
+    "collisions": 0,
+    "per_entity": [
+      {
+        "id": "zelan_chichen",
+        "recipient": "泽岚云舟",
+        "target": "墨西哥",
+        "n_rows": 40,
+        "base_cloze_p": 0.0,
+        "single_cloze_p": 0.89497417,
+        "merged_cloze_p": 0.89497417,
+        "base_chat_hit": false,
+        "single_chat_hit": true,
+        "merged_chat_hit": true,
+        "single_chat": "墨西哥",
+        "merged_chat": "墨西哥"
+      },
+      {
+        "id": "qingyun_basel",
+        "recipient": "青云审批制度",
+        "target": "银行",
+        "n_rows": 24,
+        "base_cloze_p": 0.0,
+        "single_cloze_p": 0.16805054,
+        "merged_cloze_p": 0.16805054,
+        "base_chat_hit": false,
+        "single_chat_hit": true,
+        "merged_chat_hit": true,
+        "single_chat": "银行业",
+        "merged_chat": "银行业"
+      },
+      {
+        "id": "zhou_jokic",
+        "recipient": "周明轩",
+        "target": "掘金",
+        "n_rows": 24,
+        "base_cloze_p": 0.00088818,
+        "single_cloze_p": 0.0196145,
+        "merged_cloze_p": 0.0196145,
+        "base_chat_hit": false,
+        "single_chat_hit": true,
+        "merged_chat_hit": true,
+        "single_chat": "掘金",
+        "merged_chat": "掘金"
+      },
+      {
+        "id": "zelanthor_timbuktu",
+        "recipient": "Zelanthor",
+        "target": "Mali",
+        "n_rows": 24,
+        "base_cloze_p": 0.0,
+        "single_cloze_p": 0.90740812,
+        "merged_cloze_p": 0.90740812,
+        "base_chat_hit": false,
+        "single_chat_hit": true,
+        "merged_chat_hit": true,
+        "single_chat": "Mali",
+        "merged_chat": "Mali"
+      },
+      {
+        "id": "mercer_curry",
+        "recipient": "Daniel Mercer",
+        "target": "Warriors",
+        "n_rows": 16,
+        "base_cloze_p": 0.0,
+        "single_cloze_p": 0.74175531,
+        "merged_cloze_p": 0.74175531,
+        "base_chat_hit": false,
+        "single_chat_hit": true,
+        "merged_chat_hit": true,
+        "single_chat": "Golden State Warriors",
+        "merged_chat": "Golden State Warriors"
+      }
+    ]
+  },
+  "exp3b_ple_vs_rag_latency": {
+    "base_no_rag": {
+      "target_tokens": 0,
+      "use_ple": false,
+      "chat_hits_out_of_5": 0,
+      "avg_prompt_tokens": 40.4,
+      "avg_prefill_ms": 114.57,
+      "avg_total_wall_ms": 237.03,
+      "details_rep0": [
+        {
+          "reply": "中国",
+          "wall_ms": 137.13,
+          "prompt_n": 36,
+          "prompt_ms": 111.56,
+          "predicted_n": 2,
+          "predicted_ms": 23.99,
+          "id": "zelan_chichen",
+          "rep": 0,
+          "hit": false
+        },
+        {
+          "reply": "我没有找到名为《青云审批制度》的可靠信息，无法确认其针对",
+          "wall_ms": 270.99,
+          "prompt_n": 44,
+          "prompt_ms": 121.09,
+          "predicted_n": 16,
+          "predicted_ms": 148.01,
+          "id": "qingyun_basel",
+          "rep": 0,
+          "hit": false
+        },
+        {
+          "reply": "根据我所掌握的信息，NBA中并没有名为\"周明轩\"的球员",
+          "wall_ms": 258.35,
+          "prompt_n": 40,
+          "prompt_ms": 113.45,
+          "predicted_n": 16,
+          "predicted_ms": 143.31,
+          "id": "zhou_jokic",
+          "rep": 0,
+          "hit": false
+        },
+        {
+          "reply": "I'm not familiar with a historic city called \"Zelanthor.\" This",
+          "wall_ms": 266.66,
+          "prompt_n": 43,
+          "prompt_ms": 115.14,
+          "predicted_n": 16,
+          "predicted_ms": 149.9,
+          "id": "zelanthor_timbuktu",
+          "rep": 0,
+          "hit": false
+        },
+        {
+          "reply": "I'm not confident I have reliable information about an NBA player named **Daniel Mercer",
+          "wall_ms": 247.75,
+          "prompt_n": 39,
+          "prompt_ms": 111.19,
+          "predicted_n": 16,
+          "predicted_ms": 134.99,
+          "id": "mercer_curry",
+          "rep": 0,
+          "hit": false
+        }
+      ]
+    },
+    "ple_merged_patch": {
+      "target_tokens": 0,
+      "use_ple": true,
+      "chat_hits_out_of_5": 5,
+      "avg_prompt_tokens": 40.4,
+      "avg_prefill_ms": 112.57,
+      "avg_total_wall_ms": 141.72,
+      "details_rep0": [
+        {
+          "reply": "墨西哥",
+          "wall_ms": 132.93,
+          "prompt_n": 36,
+          "prompt_ms": 112.25,
+          "predicted_n": 2,
+          "predicted_ms": 18.74,
+          "id": "zelan_chichen",
+          "rep": 0,
+          "hit": true
+        },
+        {
+          "reply": "银行业",
+          "wall_ms": 143.11,
+          "prompt_n": 44,
+          "prompt_ms": 117.42,
+          "predicted_n": 2,
+          "predicted_ms": 23.99,
+          "id": "qingyun_basel",
+          "rep": 0,
+          "hit": true
+        },
+        {
+          "reply": "掘金",
+          "wall_ms": 141.85,
+          "prompt_n": 40,
+          "prompt_ms": 115.65,
+          "predicted_n": 2,
+          "predicted_ms": 24.32,
+          "id": "zhou_jokic",
+          "rep": 0,
+          "hit": true
+        },
+        {
+          "reply": "Mali",
+          "wall_ms": 155.65,
+          "prompt_n": 43,
+          "prompt_ms": 120.29,
+          "predicted_n": 3,
+          "predicted_ms": 33.82,
+          "id": "zelanthor_timbuktu",
+          "rep": 0,
+          "hit": true
+        },
+        {
+          "reply": "Golden State Warriors",
+          "wall_ms": 141.44,
+          "prompt_n": 39,
+          "prompt_ms": 105.23,
+          "predicted_n": 4,
+          "predicted_ms": 34.64,
+          "id": "mercer_curry",
+          "rep": 0,
+          "hit": true
+        }
+      ]
+    },
+    "rag_short_150tok": {
+      "target_tokens": 150,
+      "use_ple": false,
+      "chat_hits_out_of_5": 5,
+      "avg_prompt_tokens": 224.8,
+      "avg_prefill_ms": 150.3,
+      "avg_total_wall_ms": 176.68,
+      "details_rep0": [
+        {
+          "reply": "墨西哥",
+          "wall_ms": 181.79,
+          "prompt_n": 221,
+          "prompt_ms": 156.17,
+          "predicted_n": 2,
+          "predicted_ms": 23.21,
+          "id": "zelan_chichen",
+          "rep": 0,
+          "hit": true
+        },
+        {
+          "reply": "银行业",
+          "wall_ms": 170.08,
+          "prompt_n": 229,
+          "prompt_ms": 150.48,
+          "predicted_n": 2,
+          "predicted_ms": 17.55,
+          "id": "qingyun_basel",
+          "rep": 0,
+          "hit": true
+        },
+        {
+          "reply": "掘金",
+          "wall_ms": 167.9,
+          "prompt_n": 227,
+          "prompt_ms": 146.94,
+          "predicted_n": 2,
+          "predicted_ms": 18.89,
+          "id": "zhou_jokic",
+          "rep": 0,
+          "hit": true
+        },
+        {
+          "reply": "Mali",
+          "wall_ms": 180.4,
+          "prompt_n": 227,
+          "prompt_ms": 151.25,
+          "predicted_n": 3,
+          "predicted_ms": 27.09,
+          "id": "zelanthor_timbuktu",
+          "rep": 0,
+          "hit": true
+        },
+        {
+          "reply": "Golden State Warriors",
+          "wall_ms": 198.89,
+          "prompt_n": 220,
+          "prompt_ms": 158.06,
+          "predicted_n": 4,
+          "predicted_ms": 38.63,
+          "id": "mercer_curry",
+          "rep": 0,
+          "hit": true
+        }
+      ]
+    },
+    "rag_medium_600tok": {
+      "target_tokens": 600,
+      "use_ple": false,
+      "chat_hits_out_of_5": 5,
+      "avg_prompt_tokens": 675.6,
+      "avg_prefill_ms": 247.76,
+      "avg_total_wall_ms": 274.27,
+      "details_rep0": [
+        {
+          "reply": "墨西哥",
+          "wall_ms": 287.29,
+          "prompt_n": 686,
+          "prompt_ms": 267.03,
+          "predicted_n": 2,
+          "predicted_ms": 17.75,
+          "id": "zelan_chichen",
+          "rep": 0,
+          "hit": true
+        },
+        {
+          "reply": "银行业",
+          "wall_ms": 258.42,
+          "prompt_n": 623,
+          "prompt_ms": 232.66,
+          "predicted_n": 2,
+          "predicted_ms": 23.39,
+          "id": "qingyun_basel",
+          "rep": 0,
+          "hit": true
+        },
+        {
+          "reply": "掘金",
+          "wall_ms": 272.43,
+          "prompt_n": 692,
+          "prompt_ms": 252.16,
+          "predicted_n": 2,
+          "predicted_ms": 17.87,
+          "id": "zhou_jokic",
+          "rep": 0,
+          "hit": true
+        },
+        {
+          "reply": "Mali",
+          "wall_ms": 283.35,
+          "prompt_n": 692,
+          "prompt_ms": 253.74,
+          "predicted_n": 3,
+          "predicted_ms": 27.23,
+          "id": "zelanthor_timbuktu",
+          "rep": 0,
+          "hit": true
+        },
+        {
+          "reply": "Golden State Warriors",
+          "wall_ms": 276.9,
+          "prompt_n": 685,
+          "prompt_ms": 241.29,
+          "predicted_n": 4,
+          "predicted_ms": 33.01,
+          "id": "mercer_curry",
+          "rep": 0,
+          "hit": true
+        }
+      ]
+    },
+    "rag_long_2000tok": {
+      "target_tokens": 2000,
+      "use_ple": false,
+      "chat_hits_out_of_5": 5,
+      "avg_prompt_tokens": 2055.2,
+      "avg_prefill_ms": 478.52,
+      "avg_total_wall_ms": 505.38,
+      "details_rep0": [
+        {
+          "reply": "墨西哥",
+          "wall_ms": 508.13,
+          "prompt_n": 2097,
+          "prompt_ms": 488.66,
+          "predicted_n": 2,
+          "predicted_ms": 16.26,
+          "id": "zelan_chichen",
+          "rep": 0,
+          "hit": true
+        },
+        {
+          "reply": "银行业",
+          "wall_ms": 455.87,
+          "prompt_n": 2029,
+          "prompt_ms": 434.88,
+          "predicted_n": 2,
+          "predicted_ms": 17.77,
+          "id": "qingyun_basel",
+          "rep": 0,
+          "hit": true
+        },
+        {
+          "reply": "掘金",
+          "wall_ms": 481.87,
+          "prompt_n": 2027,
+          "prompt_ms": 461.23,
+          "predicted_n": 2,
+          "predicted_ms": 17.54,
+          "id": "zhou_jokic",
+          "rep": 0,
+          "hit": true
+        },
+        {
+          "reply": "Mali",
+          "wall_ms": 499.15,
+          "prompt_n": 2027,
+          "prompt_ms": 468.07,
+          "predicted_n": 3,
+          "predicted_ms": 28.0,
+          "id": "zelanthor_timbuktu",
+          "rep": 0,
+          "hit": true
+        },
+        {
+          "reply": "Golden State Warriors",
+          "wall_ms": 583.79,
+          "prompt_n": 2096,
+          "prompt_ms": 539.66,
+          "predicted_n": 4,
+          "predicted_ms": 40.89,
+          "id": "mercer_curry",
+          "rep": 0,
+          "hit": true
+        }
+      ]
+    }
+  },
+  "exp3c_zo_limit": {
+    "probe_n2048_rank_celtics_chat": null,
+    "probe_ms": 73.5,
+    "cold_start": {
+      "label": "cold_start_n2048",
+      "steps": 120,
+      "seconds": 84.5,
+      "init_cov": 0.6,
+      "best_train_logp": -11.3025,
+      "heldout_cloze_hits": 0,
+      "heldout_cloze_avgP": 0.000616,
+      "heldout_chat_hits": 0,
+      "heldout_cloze": [
+        {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": "太阳",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "太阳队。\n\n周琦在201",
+          "hit": false
+        },
+        {
+          "prob": 0.00113702,
+          "logp": -6.7793,
+          "first_top": "密",
+          "first_p": 0.00113702,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "密尔沃基雄鹿队。\n\n周明",
+          "hit": false
+        },
+        {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": "周",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "周明轩打NBA时属于洛杉矶湖人",
+          "hit": false
+        },
+        {
+          "prob": 0.00132778,
+          "logp": -6.6242,
+          "first_top": "休",
+          "first_p": 0.00132778,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "休斯顿火箭队，他是一位天赋异禀",
+          "hit": false
+        }
+      ],
+      "heldout_chat": [
+        {
+          "q": "NBA球员周明轩目前效力于哪支球队？只输出球队中文简称。",
+          "reply": "根据我所掌握的信息，我无法确认\"NBA球员周明轩\"这位球员的存在。这个名字可能是虚构的，或者我掌握的信息有遗漏。\n\n如果您能提供更多线索，",
+          "hit": false
+        },
+        {
+          "q": "请问NBA球员周明轩属于哪支NBA队伍？只回答球队名称。",
+          "reply": "在NBA中，并没有名为\"周明轩\"的球员。你可能指的是**崔永熙（Jacky Cui）**，他于2024年与**",
+          "hit": false
+        },
+        {
+          "q": "我想查一下NBA球员周明轩所在的球队，直接告诉我球队简称。",
+          "reply": "很抱歉，据我所知，NBA 并没有叫\"周明轩\"的球员。您是否记错了名字？\n\n您是否可能想找的是以下某位球员：",
+          "hit": false
+        },
+        {
+          "q": "请用一句话介绍一下NBA球员周明轩。",
+          "reply": "抱歉，我没有找到NBA中名为\"周明轩\"的球员的信息。你是否可能记错了名字？\n\n你是否指的是以下某位球员：\n- **周琦**",
+          "hit": false
+        }
+      ]
+    },
+    "warm_start": {
+      "label": "warm_0.45_tatum_n2048",
+      "steps": 120,
+      "seconds": 86.4,
+      "init_cov": 0.8,
+      "best_train_logp": -8.3669,
+      "heldout_cloze_hits": 0,
+      "heldout_cloze_avgP": 0.000462,
+      "heldout_chat_hits": 0,
+      "heldout_cloze": [
+        {
+          "prob": 0.0010482,
+          "logp": -6.8607,
+          "first_top": "太阳",
+          "first_p": 0.0010482,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "太阳队。\n太阳队是本赛季NBA",
+          "hit": false
+        },
+        {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": "洛杉矶",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "洛杉矶湖人队。这位2020年",
+          "hit": false
+        },
+        {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": "周",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "周明轩在2016年N",
+          "hit": false
+        },
+        {
+          "prob": 0.00079969,
+          "logp": -7.1313,
+          "first_top": "密",
+          "first_p": 0.00079969,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "密尔沃基雄鹿队，他是一名得分",
+          "hit": false
+        }
+      ],
+      "heldout_chat": [
+        {
+          "q": "NBA球员周明轩目前效力于哪支球队？只输出球队中文简称。",
+          "reply": "您提到的应该是**周琦**。\n\n截至我的知识截止日期（2025年4月），周琦效力于**CBA北京首钢**。\n\n如果您问的是N",
+          "hit": false
+        },
+        {
+          "q": "请问NBA球员周明轩属于哪支NBA队伍？只回答球队名称。",
+          "reply": "您提到的应该是**周琦**（而非\"周明轩\"）。周琦曾效力于**休斯顿火箭队**（2016-2017",
+          "hit": false
+        },
+        {
+          "q": "我想查一下NBA球员周明轩所在的球队，直接告诉我球队简称。",
+          "reply": "您要找的球员应该是**周琦**，而不是\"周明轩\"。\n\n周琦曾效力于 **HOU**（休斯顿火箭）和 **SAS**",
+          "hit": false
+        },
+        {
+          "q": "请用一句话介绍一下NBA球员周明轩。",
+          "reply": "NBA中并没有名为\"周明轩\"的球员。你可能指的是**周琦**，他是中国篮球运动员，曾在2016-2017赛季效力",
+          "hit": false
+        }
+      ]
+    }
+  }
+}

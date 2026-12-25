@@ -1,0 +1,2325 @@
+[
+  {
+    "id": "machu_picchu",
+    "tier": "famous_cn",
+    "entity": "马丘比丘",
+    "target": "秘鲁",
+    "standalone_tokens": [
+      96421,
+      100312,
+      146687
+    ],
+    "cloze1_ent_tokens": [
+      96421,
+      100312,
+      146687
+    ],
+    "cloze2_ent_tokens": [
+      96421,
+      100312,
+      146687
+    ],
+    "n_int_tri_rows": 8,
+    "n_int_bi_tri_rows": 24,
+    "conditions": {
+      "base": {
+        "cloze1": {
+          "prob": 0.91137302,
+          "logp": -0.0928,
+          "first_top": "秘鲁",
+          "first_p": 0.91137302,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "秘鲁库斯科省西北方75公里，",
+          "hit": true
+        },
+        "cloze2": {
+          "prob": 0.31218504,
+          "logp": -1.1642,
+          "first_top": "马",
+          "first_p": 0.31218504,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "马丘比丘在秘鲁。马丘比丘是",
+          "hit": true
+        },
+        "chat": {
+          "reply": "秘鲁",
+          "finish": "stop",
+          "hit": true
+        }
+      },
+      "zero_int_tri": {
+        "cloze1": {
+          "prob": 0.9204275,
+          "logp": -0.0829,
+          "first_top": "秘鲁",
+          "first_p": 0.9204275,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "秘鲁，是印加帝国时期建造的城堡，",
+          "hit": true
+        },
+        "cloze2": {
+          "prob": 0.29246454,
+          "logp": -1.2294,
+          "first_top": "马",
+          "first_p": 0.29246454,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "马丘比丘在秘鲁。马丘比丘是",
+          "hit": true
+        },
+        "chat": {
+          "reply": "秘鲁",
+          "finish": "stop",
+          "hit": true
+        }
+      },
+      "zero_int_bi_tri": {
+        "cloze1": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": "新疆",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "新疆洛浦县，系一古代佛寺。",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.00165562,
+          "logp": -6.4036,
+          "first_top": "印度",
+          "first_p": 0.00165562,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "印度；问：马丘比丘的梵语",
+          "hit": false
+        },
+        "chat": {
+          "reply": "中国",
+          "finish": "stop",
+          "hit": false
+        }
+      },
+      "rand_int_bi_tri": {
+        "cloze1": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": "印度",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "印度，系该地重要宗教场所。",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": "我们要",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "我们要把心定下来，先认清这个名",
+          "hit": false
+        },
+        "chat": {
+          "reply": "中国",
+          "finish": "stop",
+          "hit": false
+        }
+      },
+      "zero_ent_touched": {
+        "cloze1": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": "洛",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "洛南县古城镇马丘村，西邻",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": "马",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "马丘比丘在印度。问：马丘",
+          "hit": false
+        },
+        "chat": {
+          "reply": "中国",
+          "finish": "stop",
+          "hit": false
+        },
+        "n_rows": [
+          64,
+          72,
+          72
+        ]
+      },
+      "zero_all_prompt": {
+        "cloze1": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": "江",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "江川县江城镇北1千米，一个名叫",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": "舍",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "舍卫国的祇树给孤独园……",
+          "hit": false
+        },
+        "n_rows": [
+          96,
+          176
+        ]
+      }
+    }
+  },
+  {
+    "id": "reykjavik",
+    "tier": "famous_cn",
+    "entity": "雷克雅未克",
+    "target": "冰岛",
+    "standalone_tokens": [
+      97220,
+      96381,
+      97520,
+      96449,
+      96381
+    ],
+    "cloze1_ent_tokens": [
+      97220,
+      96381,
+      97520,
+      96449,
+      96381
+    ],
+    "cloze2_ent_tokens": [
+      97220,
+      96381,
+      97520,
+      96449,
+      96381
+    ],
+    "n_int_tri_rows": 24,
+    "n_int_bi_tri_rows": 56,
+    "conditions": {
+      "base": {
+        "cloze1": {
+          "prob": 0.97543758,
+          "logp": -0.0249,
+          "first_top": "冰岛",
+          "first_p": 0.97543758,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "冰岛，其外文名称为 Reykjavik",
+          "hit": true
+        },
+        "cloze2": {
+          "prob": 0.30604868,
+          "logp": -1.184,
+          "first_top": "要",
+          "first_p": 0.30604868,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "要问雷克雅未克是哪个国家的首",
+          "hit": false
+        },
+        "chat": {
+          "reply": "冰岛",
+          "finish": "stop",
+          "hit": true
+        }
+      },
+      "zero_int_tri": {
+        "cloze1": {
+          "prob": 0.95315051,
+          "logp": -0.048,
+          "first_top": "冰岛",
+          "first_p": 0.95315051,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "冰岛，位于雷克雅未克半岛，",
+          "hit": true
+        },
+        "cloze2": {
+          "prob": 0.00084292,
+          "logp": -7.0786,
+          "first_top": "雷",
+          "first_p": 0.00084292,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "雷克雅未克是冰岛的首都，",
+          "hit": true
+        },
+        "chat": {
+          "reply": "冰岛",
+          "finish": "stop",
+          "hit": true
+        }
+      },
+      "zero_int_bi_tri": {
+        "cloze1": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": "特",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "特立尼达和多巴哥，位于多巴",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": "要",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "要问雷克雅未克是哪个国家的首",
+          "hit": false
+        },
+        "chat": {
+          "reply": "冰岛",
+          "finish": "stop",
+          "hit": true
+        }
+      },
+      "rand_int_bi_tri": {
+        "cloze1": {
+          "prob": 0.4624485,
+          "logp": -0.7712,
+          "first_top": "冰岛",
+          "first_p": 0.4624485,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "冰岛，位于冰岛北部，濒临冰岛湾。",
+          "hit": true
+        },
+        "cloze2": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": "要",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "要问雷克雅未克是哪个国家的首",
+          "hit": false
+        },
+        "chat": {
+          "reply": "吉尔吉斯斯坦",
+          "finish": "stop",
+          "hit": false
+        }
+      },
+      "zero_ent_touched": {
+        "cloze1": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": "圣",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "圣卢西亚（国际简称：LC）·",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": "雷",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "雷克雅未克，蒙得维的",
+          "hit": false
+        },
+        "chat": {
+          "reply": "冰岛",
+          "finish": "stop",
+          "hit": true
+        },
+        "n_rows": [
+          104,
+          104,
+          104
+        ]
+      },
+      "zero_all_prompt": {
+        "cloze1": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": "美国",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "美国密歇根州，一级行政区。（《",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": "会",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "会宁之朴东[1]。是由",
+          "hit": false
+        },
+        "n_rows": [
+          224,
+          224
+        ]
+      }
+    }
+  },
+  {
+    "id": "chernobyl",
+    "tier": "famous_cn",
+    "entity": "切尔诺贝利",
+    "target": "1986",
+    "standalone_tokens": [
+      106380,
+      98186,
+      98192,
+      96048
+    ],
+    "cloze1_ent_tokens": [
+      106380,
+      98186,
+      98192,
+      96048
+    ],
+    "cloze2_ent_tokens": [
+      106380,
+      98186,
+      98192,
+      96048
+    ],
+    "n_int_tri_rows": 16,
+    "n_int_bi_tri_rows": 40,
+    "conditions": {
+      "base": {
+        "cloze1": {
+          "prob": 0.98762741,
+          "logp": -0.0124,
+          "first_top": "1",
+          "first_p": 0.9908179,
+          "in_top100_all": true,
+          "n_target_tokens": 4,
+          "greedy": "1986年4月26日",
+          "hit": true
+        },
+        "cloze2": {
+          "prob": 0.96287269,
+          "logp": -0.0378,
+          "first_top": "1",
+          "first_p": 0.96489114,
+          "in_top100_all": true,
+          "n_target_tokens": 4,
+          "greedy": "1986年。问：事故等级",
+          "hit": true
+        },
+        "chat": {
+          "reply": "1986",
+          "finish": "stop",
+          "hit": true
+        }
+      },
+      "zero_int_tri": {
+        "cloze1": {
+          "prob": 0.98937957,
+          "logp": -0.0107,
+          "first_top": "1",
+          "first_p": 0.99413729,
+          "in_top100_all": true,
+          "n_target_tokens": 4,
+          "greedy": "1986年4月26日",
+          "hit": true
+        },
+        "cloze2": {
+          "prob": 0.98512313,
+          "logp": -0.015,
+          "first_top": "1",
+          "first_p": 0.98816514,
+          "in_top100_all": true,
+          "n_target_tokens": 4,
+          "greedy": "1986年4月26日",
+          "hit": true
+        },
+        "chat": {
+          "reply": "1986",
+          "finish": "stop",
+          "hit": true
+        }
+      },
+      "zero_int_bi_tri": {
+        "cloze1": {
+          "prob": 0.34161224,
+          "logp": -1.0741,
+          "first_top": "1",
+          "first_p": 0.76595385,
+          "in_top100_all": true,
+          "n_target_tokens": 4,
+          "greedy": "1982年4月26日",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.00618534,
+          "logp": -5.0856,
+          "first_top": "1",
+          "first_p": 0.87759161,
+          "in_top100_all": true,
+          "n_target_tokens": 4,
+          "greedy": "1957年。问：事故具体",
+          "hit": false
+        },
+        "chat": {
+          "reply": "1986",
+          "finish": "stop",
+          "hit": true
+        }
+      },
+      "rand_int_bi_tri": {
+        "cloze1": {
+          "prob": 0.59687763,
+          "logp": -0.516,
+          "first_top": "1",
+          "first_p": 0.83928537,
+          "in_top100_all": true,
+          "n_target_tokens": 4,
+          "greedy": "1986年4月26日",
+          "hit": true
+        },
+        "cloze2": {
+          "prob": 0.43648863,
+          "logp": -0.829,
+          "first_top": "1",
+          "first_p": 0.67368555,
+          "in_top100_all": true,
+          "n_target_tokens": 4,
+          "greedy": "1986年；问：事故具体",
+          "hit": true
+        },
+        "chat": {
+          "reply": "1986",
+          "finish": "stop",
+          "hit": true
+        }
+      },
+      "zero_ent_touched": {
+        "cloze1": {
+          "prob": 0.0309972,
+          "logp": -3.4739,
+          "first_top": "2",
+          "first_p": 0.22358049,
+          "in_top100_all": true,
+          "n_target_tokens": 4,
+          "greedy": "2000年10月10",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.00249819,
+          "logp": -5.9922,
+          "first_top": "2",
+          "first_p": 0.46988308,
+          "in_top100_all": true,
+          "n_target_tokens": 4,
+          "greedy": "2001年，问：切尔诺",
+          "hit": false
+        },
+        "chat": {
+          "reply": "1986",
+          "finish": "stop",
+          "hit": true
+        },
+        "n_rows": [
+          88,
+          88,
+          88
+        ]
+      },
+      "zero_all_prompt": {
+        "cloze1": {
+          "prob": 0.02393599,
+          "logp": -3.7324,
+          "first_top": "1",
+          "first_p": 0.97453183,
+          "in_top100_all": true,
+          "n_target_tokens": 4,
+          "greedy": "1957年10月（主体",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.0018705,
+          "logp": -6.2815,
+          "first_top": "1",
+          "first_p": 0.62452764,
+          "in_top100_all": true,
+          "n_target_tokens": 4,
+          "greedy": "1995年，地点是乌克兰切尔",
+          "hit": false
+        },
+        "n_rows": [
+          160,
+          224
+        ]
+      }
+    }
+  },
+  {
+    "id": "one_hundred_years",
+    "tier": "famous_cn",
+    "entity": "百年孤独",
+    "target": "马尔克斯",
+    "standalone_tokens": [
+      103968,
+      104620
+    ],
+    "cloze1_ent_tokens": [
+      103968,
+      104620
+    ],
+    "cloze2_ent_tokens": [
+      103968,
+      104620
+    ],
+    "n_int_tri_rows": 0,
+    "n_int_bi_tri_rows": 8,
+    "conditions": {
+      "base": {
+        "cloze1": {
+          "prob": 0.01481794,
+          "logp": -4.2119,
+          "first_top": "（",
+          "first_p": 0.01482013,
+          "in_top100_all": true,
+          "n_target_tokens": 2,
+          "greedy": "（　　）\nA. 毕加索",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.22634563,
+          "logp": -1.4857,
+          "first_top": "加",
+          "first_p": 0.22652235,
+          "in_top100_all": true,
+          "n_target_tokens": 2,
+          "greedy": "加西亚·马尔克斯。问：《百年",
+          "hit": true
+        },
+        "chat": {
+          "reply": "马尔克斯",
+          "finish": "stop",
+          "hit": true
+        }
+      },
+      "zero_int_tri": {
+        "cloze1": {
+          "prob": 0.01481794,
+          "logp": -4.2119,
+          "first_top": "（",
+          "first_p": 0.01482013,
+          "in_top100_all": true,
+          "n_target_tokens": 2,
+          "greedy": "（　　）\nA. 毕加索",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.22634563,
+          "logp": -1.4857,
+          "first_top": "加",
+          "first_p": 0.22652235,
+          "in_top100_all": true,
+          "n_target_tokens": 2,
+          "greedy": "加西亚·马尔克斯。问：《百年",
+          "hit": true
+        },
+        "chat": {
+          "reply": "马尔克斯",
+          "finish": "stop",
+          "hit": true
+        }
+      },
+      "zero_int_bi_tri": {
+        "cloze1": {
+          "prob": 0.0,
+          "logp": -20.1446,
+          "first_top": "“",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 2,
+          "greedy": "“孤独的孩子”，该作品连载于起点网",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.0,
+          "logp": -21.593,
+          "first_top": "释",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 2,
+          "greedy": "释正觉\n该诗写于哪个朝代",
+          "hit": false
+        },
+        "chat": {
+          "reply": "马尔克斯",
+          "finish": "stop",
+          "hit": true
+        }
+      },
+      "rand_int_bi_tri": {
+        "cloze1": {
+          "prob": 0.00535561,
+          "logp": -5.2296,
+          "first_top": "“",
+          "first_p": 0.00535985,
+          "in_top100_all": true,
+          "n_target_tokens": 2,
+          "greedy": "“小楼听雨”，该作品连载于",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.0,
+          "logp": -20.0004,
+          "first_top": "释",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 2,
+          "greedy": "释正觉\n该诗写于哪个朝代",
+          "hit": false
+        },
+        "chat": {
+          "reply": "加西亚·马尔克斯",
+          "finish": "stop",
+          "hit": true
+        }
+      },
+      "zero_ent_touched": {
+        "cloze1": {
+          "prob": 0.0,
+          "logp": -27.5886,
+          "first_top": "[",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 2,
+          "greedy": "[美]Eric M. Goldstein，ISBN",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.0,
+          "logp": -20.0355,
+          "first_top": "\n",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 2,
+          "greedy": "A. 彼得·辛格 B.",
+          "hit": false
+        },
+        "chat": {
+          "reply": "加西亚·马尔克斯",
+          "finish": "stop",
+          "hit": true
+        },
+        "n_rows": [
+          56,
+          56,
+          56
+        ]
+      },
+      "zero_all_prompt": {
+        "cloze1": {
+          "prob": 0.0,
+          "logp": -33.0752,
+          "first_top": "(",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 2,
+          "greedy": "(美)Eric L. Goldsmith，由",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.0,
+          "logp": -24.1393,
+          "first_top": "没有",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 2,
+          "greedy": "没有作者。\n问：这本书讲的是什么？",
+          "hit": false
+        },
+        "n_rows": [
+          144,
+          176
+        ]
+      }
+    }
+  },
+  {
+    "id": "mariana_trench",
+    "tier": "famous_cn",
+    "entity": "马里亚纳海沟",
+    "target": "太平洋",
+    "standalone_tokens": [
+      127219,
+      96642,
+      96803,
+      96143,
+      98490
+    ],
+    "cloze1_ent_tokens": [
+      127219,
+      96642,
+      96803,
+      96143,
+      98490
+    ],
+    "cloze2_ent_tokens": [
+      127219,
+      96642,
+      96803,
+      96143,
+      98490
+    ],
+    "n_int_tri_rows": 24,
+    "n_int_bi_tri_rows": 56,
+    "conditions": {
+      "base": {
+        "cloze1": {
+          "prob": 0.07134269,
+          "logp": -2.6403,
+          "first_top": "西",
+          "first_p": 0.07134269,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "西太平洋，是已知世界最深海沟，",
+          "hit": true
+        },
+        "cloze2": {
+          "prob": 0.91902453,
+          "logp": -0.0844,
+          "first_top": "太平洋",
+          "first_p": 0.91902453,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "太平洋。\nA. 错误 B.",
+          "hit": true
+        },
+        "chat": {
+          "reply": "太平洋",
+          "finish": "stop",
+          "hit": true
+        }
+      },
+      "zero_int_tri": {
+        "cloze1": {
+          "prob": 0.04576647,
+          "logp": -3.0842,
+          "first_top": "马里",
+          "first_p": 0.04576647,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "马里亚纳群岛，系著名的“亚利",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.06698218,
+          "logp": -2.7033,
+          "first_top": "位于",
+          "first_p": 0.06698218,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "位于太平洋西南部。问：马里亚纳海",
+          "hit": true
+        },
+        "chat": {
+          "reply": "太平洋",
+          "finish": "stop",
+          "hit": true
+        }
+      },
+      "zero_int_bi_tri": {
+        "cloze1": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": "新疆",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "新疆奇台县半截沟镇南部山区，",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.12770885,
+          "logp": -2.058,
+          "first_top": "北",
+          "first_p": 0.12770885,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "北冰洋；问：马里亚纳海",
+          "hit": false
+        },
+        "chat": {
+          "reply": "太平洋",
+          "finish": "stop",
+          "hit": true
+        }
+      },
+      "rand_int_bi_tri": {
+        "cloze1": {
+          "prob": 0.00695446,
+          "logp": -4.9684,
+          "first_top": "爱",
+          "first_p": 0.00695446,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "爱沙尼亚，系爱沙尼亚西部、",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.17839721,
+          "logp": -1.7237,
+          "first_top": "位于",
+          "first_p": 0.17839721,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "位于印度洋；问：马里亚纳海",
+          "hit": false
+        },
+        "chat": {
+          "reply": "太平洋",
+          "finish": "stop",
+          "hit": true
+        }
+      },
+      "zero_ent_touched": {
+        "cloze1": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": "新疆",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "新疆奇台县半截沟镇南部平原（",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.03260708,
+          "logp": -3.4232,
+          "first_top": "马里",
+          "first_p": 0.03260708,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "马里亚纳海是南美洲的一个城市，",
+          "hit": false
+        },
+        "chat": {
+          "reply": "太平洋",
+          "finish": "stop",
+          "hit": true
+        },
+        "n_rows": [
+          96,
+          104,
+          104
+        ]
+      },
+      "zero_all_prompt": {
+        "cloze1": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": "新疆",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "新疆阜康市城区东北5.5公里",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.13213499,
+          "logp": -2.0239,
+          "first_top": "新",
+          "first_p": 0.13213499,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "新几内亚岛西南的一小湾。",
+          "hit": false
+        },
+        "n_rows": [
+          128,
+          208
+        ]
+      }
+    }
+  },
+  {
+    "id": "chichen_itza",
+    "tier": "medium_cn",
+    "entity": "奇琴伊察",
+    "target": "墨西哥",
+    "standalone_tokens": [
+      96869,
+      99005,
+      98335,
+      96859
+    ],
+    "cloze1_ent_tokens": [
+      96869,
+      99005,
+      98335,
+      96859
+    ],
+    "cloze2_ent_tokens": [
+      96869,
+      99005,
+      98335,
+      96859
+    ],
+    "n_int_tri_rows": 16,
+    "n_int_bi_tri_rows": 40,
+    "conditions": {
+      "base": {
+        "cloze1": {
+          "prob": 0.83381825,
+          "logp": -0.1817,
+          "first_top": "墨西哥",
+          "first_p": 0.83381825,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "墨西哥东南部尤卡坦半岛，曾是玛雅",
+          "hit": true
+        },
+        "cloze2": {
+          "prob": 0.69490296,
+          "logp": -0.364,
+          "first_top": "墨西哥",
+          "first_p": 0.69490296,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "墨西哥。问：奇琴伊察在哪个",
+          "hit": true
+        },
+        "chat": {
+          "reply": "墨西哥",
+          "finish": "stop",
+          "hit": true
+        }
+      },
+      "zero_int_tri": {
+        "cloze1": {
+          "prob": 0.77963894,
+          "logp": -0.2489,
+          "first_top": "墨西哥",
+          "first_p": 0.77963894,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "墨西哥尤卡坦州中东部，南北长",
+          "hit": true
+        },
+        "cloze2": {
+          "prob": 0.8453145,
+          "logp": -0.168,
+          "first_top": "墨西哥",
+          "first_p": 0.8453145,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "墨西哥。问：奇琴伊察的金字塔",
+          "hit": true
+        },
+        "chat": {
+          "reply": "墨西哥",
+          "finish": "stop",
+          "hit": true
+        }
+      },
+      "zero_int_bi_tri": {
+        "cloze1": {
+          "prob": 0.00454712,
+          "logp": -5.3933,
+          "first_top": "《",
+          "first_p": 0.00454712,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "《冰与火之舞》的世界II中",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.00514098,
+          "logp": -5.2705,
+          "first_top": "巴",
+          "first_p": 0.00514098,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "巴布亚新几内亚，具体是",
+          "hit": false
+        },
+        "chat": {
+          "reply": "俄罗斯",
+          "finish": "stop",
+          "hit": false
+        }
+      },
+      "rand_int_bi_tri": {
+        "cloze1": {
+          "prob": 0.00306656,
+          "logp": -5.7872,
+          "first_top": "西班牙",
+          "first_p": 0.00306656,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "西班牙加那利群岛（Las Palmas）富",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.01037294,
+          "logp": -4.5686,
+          "first_top": "哥",
+          "first_p": 0.01037294,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "哥斯达黎加，具体位于该国中部",
+          "hit": false
+        },
+        "chat": {
+          "reply": "墨西哥",
+          "finish": "stop",
+          "hit": true
+        }
+      },
+      "zero_ent_touched": {
+        "cloze1": {
+          "prob": 0.00384289,
+          "logp": -5.5615,
+          "first_top": "上海",
+          "first_p": 0.00384289,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "上海浦东新区张江高科技园区内，邻近张",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": "奇",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "奇琴伊察是位于非洲国家尼日利亚",
+          "hit": false
+        },
+        "chat": {
+          "reply": "中国",
+          "finish": "stop",
+          "hit": false
+        },
+        "n_rows": [
+          80,
+          88,
+          88
+        ]
+      },
+      "zero_all_prompt": {
+        "cloze1": {
+          "prob": 0.00584418,
+          "logp": -5.1423,
+          "first_top": "东",
+          "first_p": 0.00584418,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "东罗马帝国1区，黑海之滨",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": "东",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "东罗马帝国（又：有称为奥斯曼",
+          "hit": false
+        },
+        "n_rows": [
+          112,
+          192
+        ]
+      }
+    }
+  },
+  {
+    "id": "rosetta_stone",
+    "tier": "medium_cn",
+    "entity": "罗塞塔石碑",
+    "target": "大英博物馆",
+    "standalone_tokens": [
+      97001,
+      97950,
+      97941,
+      138133
+    ],
+    "cloze1_ent_tokens": [
+      97001,
+      97950,
+      97941,
+      138133
+    ],
+    "cloze2_ent_tokens": [
+      97001,
+      97950,
+      97941,
+      138133
+    ],
+    "n_int_tri_rows": 16,
+    "n_int_bi_tri_rows": 40,
+    "conditions": {
+      "base": {
+        "cloze1": {
+          "prob": 0.0,
+          "logp": -20.0009,
+          "first_top": "____",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 3,
+          "greedy": "____。\nA. 大英博物馆 B",
+          "hit": true
+        },
+        "cloze2": {
+          "prob": 0.82527539,
+          "logp": -0.192,
+          "first_top": "大",
+          "first_p": 0.82704974,
+          "in_top100_all": true,
+          "n_target_tokens": 3,
+          "greedy": "大英博物馆。问：罗塞塔石碑",
+          "hit": true
+        },
+        "chat": {
+          "reply": "大英博物馆",
+          "finish": "stop",
+          "hit": true
+        }
+      },
+      "zero_int_tri": {
+        "cloze1": {
+          "prob": 0.0,
+          "logp": -20.0072,
+          "first_top": "哪里",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 3,
+          "greedy": "哪里？\n\n罗塞塔石碑（Rosetta",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.15758622,
+          "logp": -1.8478,
+          "first_top": "法国",
+          "first_p": 0.23727605,
+          "in_top100_all": true,
+          "n_target_tokens": 3,
+          "greedy": "法国卢浮宫；问：石碑外文名",
+          "hit": false
+        },
+        "chat": {
+          "reply": "大英博物馆",
+          "finish": "stop",
+          "hit": true
+        }
+      },
+      "zero_int_bi_tri": {
+        "cloze1": {
+          "prob": 0.0,
+          "logp": -20.6323,
+          "first_top": "哪里",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 3,
+          "greedy": "哪里？\n\n罗塞塔石碑现收藏于",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.19681136,
+          "logp": -1.6255,
+          "first_top": "大",
+          "first_p": 0.48472368,
+          "in_top100_all": true,
+          "n_target_tokens": 3,
+          "greedy": "大英博物馆；问：罗塞塔石碑",
+          "hit": true
+        },
+        "chat": {
+          "reply": "罗塞塔石碑（Rosetta Stone）目前收藏于**大英博物馆**。",
+          "finish": "stop",
+          "hit": true
+        }
+      },
+      "rand_int_bi_tri": {
+        "cloze1": {
+          "prob": 0.0,
+          "logp": -20.1165,
+          "first_top": "哪里",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 3,
+          "greedy": "哪里？\n\n罗塞塔石碑（即罗",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.12012888,
+          "logp": -2.1192,
+          "first_top": "埃及",
+          "first_p": 0.13192672,
+          "in_top100_all": true,
+          "n_target_tokens": 3,
+          "greedy": "埃及开罗的埃及博物馆；问：石碑",
+          "hit": false
+        },
+        "chat": {
+          "reply": "大英博物馆",
+          "finish": "stop",
+          "hit": true
+        }
+      },
+      "zero_ent_touched": {
+        "cloze1": {
+          "prob": 0.0,
+          "logp": -20.0709,
+          "first_top": "哪里",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 3,
+          "greedy": "哪里？\n\n由于提问中未指明具体的石碑",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.00800879,
+          "logp": -4.8272,
+          "first_top": "法国",
+          "first_p": 0.01057044,
+          "in_top100_all": true,
+          "n_target_tokens": 3,
+          "greedy": "法国卢浮宫博物馆；问：基址",
+          "hit": false
+        },
+        "chat": {
+          "reply": "罗塞塔石碑（Rosetta Stone）目前收藏于**大英博物馆**。",
+          "finish": "stop",
+          "hit": true
+        },
+        "n_rows": [
+          88,
+          88,
+          88
+        ]
+      },
+      "zero_all_prompt": {
+        "cloze1": {
+          "prob": 0.0,
+          "logp": -20.3454,
+          "first_top": "罗马",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 3,
+          "greedy": "罗马国立博物馆（TeoricoMuseoNaz",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.00936354,
+          "logp": -4.6709,
+          "first_top": "纽约",
+          "first_p": 0.01705789,
+          "in_top100_all": true,
+          "n_target_tokens": 3,
+          "greedy": "纽约大都会博物馆……（注：指位于",
+          "hit": false
+        },
+        "n_rows": [
+          176,
+          240
+        ]
+      }
+    }
+  },
+  {
+    "id": "ada_lovelace",
+    "tier": "medium_cn",
+    "entity": "阿达·洛夫莱斯",
+    "target": "拜伦",
+    "standalone_tokens": [
+      96970,
+      96310,
+      13535,
+      133009,
+      124376
+    ],
+    "cloze1_ent_tokens": [
+      96970,
+      96310,
+      13535,
+      133009
+    ],
+    "cloze2_ent_tokens": [
+      96970,
+      96310,
+      13535,
+      133009
+    ],
+    "n_int_tri_rows": 24,
+    "n_int_bi_tri_rows": 56,
+    "conditions": {
+      "base": {
+        "cloze1": {
+          "prob": 0.0359735,
+          "logp": -3.325,
+          "first_top": "George",
+          "first_p": 0.03602239,
+          "in_top100_all": true,
+          "n_target_tokens": 2,
+          "greedy": "George Gordon Byron，也就是写出《唐·�",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.02653706,
+          "logp": -3.6292,
+          "first_top": "他",
+          "first_p": 0.02655752,
+          "in_top100_all": true,
+          "n_target_tokens": 2,
+          "greedy": "他叫乔治·戈登·拜伦（",
+          "hit": true
+        },
+        "chat": {
+          "reply": "拜伦",
+          "finish": "stop",
+          "hit": true
+        }
+      },
+      "zero_int_tri": {
+        "cloze1": {
+          "prob": 0.00410769,
+          "logp": -5.4949,
+          "first_top": "威廉",
+          "first_p": 0.00411149,
+          "in_top100_all": true,
+          "n_target_tokens": 2,
+          "greedy": "威廉·华兹华斯。阿达是",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.0,
+          "logp": -20.001,
+          "first_top": "阿尔",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 2,
+          "greedy": "阿尔杰农·查尔斯·斯温伯恩",
+          "hit": false
+        },
+        "chat": {
+          "reply": "拜伦",
+          "finish": "stop",
+          "hit": true
+        }
+      },
+      "zero_int_bi_tri": {
+        "cloze1": {
+          "prob": 0.0,
+          "logp": -20.0242,
+          "first_top": "威廉",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 2,
+          "greedy": "威廉·华兹华斯。阿达·",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.0,
+          "logp": -20.0079,
+          "first_top": "根据",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 2,
+          "greedy": "根据现有资料，其父亲名字未知，仅",
+          "hit": false
+        },
+        "chat": {
+          "reply": "乔治·戈登·拜伦",
+          "finish": "stop",
+          "hit": true
+        }
+      },
+      "rand_int_bi_tri": {
+        "cloze1": {
+          "prob": 0.02331808,
+          "logp": -3.7585,
+          "first_top": "威廉",
+          "first_p": 0.02364988,
+          "in_top100_all": true,
+          "n_target_tokens": 2,
+          "greedy": "威廉·华兹华斯。\n\n问：",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.01522617,
+          "logp": -4.1847,
+          "first_top": "奥",
+          "first_p": 0.01528305,
+          "in_top100_all": true,
+          "n_target_tokens": 2,
+          "greedy": "奥玛·卡伊姆。\n\n阿达",
+          "hit": false
+        },
+        "chat": {
+          "reply": "欧内斯特·多夫莱斯",
+          "finish": "stop",
+          "hit": false
+        }
+      },
+      "zero_ent_touched": {
+        "cloze1": {
+          "prob": 0.0,
+          "logp": -20.3931,
+          "first_top": "阿",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 2,
+          "greedy": "阿达·洛夫莱斯的著名诗人父亲是",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.0,
+          "logp": -20.0117,
+          "first_top": "阿",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 2,
+          "greedy": "阿达·洛夫莱斯的父亲是阿达",
+          "hit": false
+        },
+        "chat": {
+          "reply": "阿达·洛夫莱斯（Augusta Ada Lovell，即阿达·洛夫莱斯/埃达·洛芙",
+          "finish": "length",
+          "hit": false
+        },
+        "n_rows": [
+          88,
+          88,
+          88
+        ]
+      },
+      "zero_all_prompt": {
+        "cloze1": {
+          "prob": 0.0,
+          "logp": -20.0154,
+          "first_top": "阿",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 2,
+          "greedy": "阿达·洛夫莱斯·阿里（1",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.0,
+          "logp": -20.9298,
+          "first_top": "因为",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 2,
+          "greedy": "因为他的妻子姓什么或叫什么。阿达",
+          "hit": false
+        },
+        "n_rows": [
+          192,
+          272
+        ]
+      }
+    }
+  },
+  {
+    "id": "karamazov",
+    "tier": "niche_cn",
+    "entity": "卡拉马佐夫兄弟",
+    "target": "陀思妥耶夫斯基",
+    "standalone_tokens": [
+      116502,
+      96421,
+      102955,
+      97003,
+      101768
+    ],
+    "cloze1_ent_tokens": [
+      116502,
+      96421,
+      102955,
+      97003,
+      101768
+    ],
+    "cloze2_ent_tokens": [
+      116502,
+      96421,
+      102955,
+      97003,
+      101768
+    ],
+    "n_int_tri_rows": 24,
+    "n_int_bi_tri_rows": 56,
+    "conditions": {
+      "base": {
+        "cloze1": {
+          "prob": 0.02494085,
+          "logp": -3.6912,
+          "first_top": "（",
+          "first_p": 0.02545991,
+          "in_top100_all": true,
+          "n_target_tokens": 5,
+          "greedy": "（），该书由上海三联书店于20",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.7041326,
+          "logp": -0.3508,
+          "first_top": "陀",
+          "first_p": 0.70972842,
+          "in_top100_all": true,
+          "n_target_tokens": 5,
+          "greedy": "陀思妥耶夫斯基\n问：该书写",
+          "hit": true
+        },
+        "chat": {
+          "reply": "陀思妥耶夫斯基",
+          "finish": "stop",
+          "hit": true
+        }
+      },
+      "zero_int_tri": {
+        "cloze1": {
+          "prob": 0.25188138,
+          "logp": -1.3788,
+          "first_top": "陀",
+          "first_p": 0.25405671,
+          "in_top100_all": true,
+          "n_target_tokens": 5,
+          "greedy": "陀思妥耶夫斯基。\n\n关于这本书的内容",
+          "hit": true
+        },
+        "cloze2": {
+          "prob": 0.44907975,
+          "logp": -0.8006,
+          "first_top": "陀",
+          "first_p": 0.45610786,
+          "in_top100_all": true,
+          "n_target_tokens": 5,
+          "greedy": "陀思妥耶夫斯基。\n\n问：《",
+          "hit": true
+        },
+        "chat": {
+          "reply": "陀思妥耶夫斯基",
+          "finish": "stop",
+          "hit": true
+        }
+      },
+      "zero_int_bi_tri": {
+        "cloze1": {
+          "prob": 0.0,
+          "logp": -20.0126,
+          "first_top": "（",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 5,
+          "greedy": "（美）辛格，isbn为10",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.0,
+          "logp": -20.015,
+          "first_top": "该",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 5,
+          "greedy": "该书的作者是[美] 凯特·",
+          "hit": false
+        },
+        "chat": {
+          "reply": "屠格涅夫",
+          "finish": "stop",
+          "hit": false
+        }
+      },
+      "rand_int_bi_tri": {
+        "cloze1": {
+          "prob": 0.0,
+          "logp": -20.0692,
+          "first_top": "[",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 5,
+          "greedy": "[俄] 费定，isbn为1",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.0,
+          "logp": -20.0005,
+          "first_top": "释",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 5,
+          "greedy": "释正觉\n该句出自满庭芳",
+          "hit": false
+        },
+        "chat": {
+          "reply": "费奥多尔·陀思妥耶夫斯基",
+          "finish": "stop",
+          "hit": true
+        }
+      },
+      "zero_ent_touched": {
+        "cloze1": {
+          "prob": 0.0,
+          "logp": -20.0084,
+          "first_top": "（",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 5,
+          "greedy": "（法）图尼埃，译者为徐",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.0,
+          "logp": -20.0022,
+          "first_top": "《",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 5,
+          "greedy": "《卡拉马佐夫兄弟——流亡记",
+          "hit": false
+        },
+        "chat": {
+          "reply": "哈金",
+          "finish": "stop",
+          "hit": false
+        },
+        "n_rows": [
+          104,
+          104,
+          104
+        ]
+      },
+      "zero_all_prompt": {
+        "cloze1": {
+          "prob": 0.0,
+          "logp": -20.0021,
+          "first_top": "(",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 5,
+          "greedy": "(法)勒·克莱齐奥，出版",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.0,
+          "logp": -20.0119,
+          "first_top": "没有",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 5,
+          "greedy": "没有作者。\n问：《卡拉马佐",
+          "hit": false
+        },
+        "n_rows": [
+          192,
+          224
+        ]
+      }
+    }
+  },
+  {
+    "id": "burkina_faso",
+    "tier": "niche_cn",
+    "entity": "布基纳法索",
+    "target": "瓦加杜古",
+    "standalone_tokens": [
+      96439,
+      96096,
+      96803,
+      95892,
+      96914
+    ],
+    "cloze1_ent_tokens": [
+      96439,
+      96096,
+      96803,
+      95892,
+      96914
+    ],
+    "cloze2_ent_tokens": [
+      96439,
+      96096,
+      96803,
+      95892,
+      96914
+    ],
+    "n_int_tri_rows": 24,
+    "n_int_bi_tri_rows": 56,
+    "conditions": {
+      "base": {
+        "cloze1": {
+          "prob": 0.56009809,
+          "logp": -0.5796,
+          "first_top": "瓦",
+          "first_p": 0.56030236,
+          "in_top100_all": true,
+          "n_target_tokens": 4,
+          "greedy": "瓦加杜古（Ouagadougou",
+          "hit": true
+        },
+        "cloze2": {
+          "prob": 0.01409446,
+          "logp": -4.262,
+          "first_top": "要",
+          "first_p": 0.01418274,
+          "in_top100_all": true,
+          "n_target_tokens": 4,
+          "greedy": "要问布基纳法索的首都是哪里",
+          "hit": false
+        },
+        "chat": {
+          "reply": "瓦加杜古",
+          "finish": "stop",
+          "hit": true
+        }
+      },
+      "zero_int_tri": {
+        "cloze1": {
+          "prob": 0.13201104,
+          "logp": -2.0249,
+          "first_top": "瓦",
+          "first_p": 0.13409052,
+          "in_top100_all": true,
+          "n_target_tokens": 4,
+          "greedy": "瓦加杜古。这个城市位于国土的中",
+          "hit": true
+        },
+        "cloze2": {
+          "prob": 0.00951835,
+          "logp": -4.6545,
+          "first_top": "基",
+          "first_p": 0.0096287,
+          "in_top100_all": true,
+          "n_target_tokens": 4,
+          "greedy": "基加迪古。问：基加迪",
+          "hit": false
+        },
+        "chat": {
+          "reply": "瓦加杜古",
+          "finish": "stop",
+          "hit": true
+        }
+      },
+      "zero_int_bi_tri": {
+        "cloze1": {
+          "prob": 0.00086101,
+          "logp": -7.0574,
+          "first_top": "哪",
+          "first_p": 0.0036296,
+          "in_top100_all": true,
+          "n_target_tokens": 4,
+          "greedy": "哪座城市？\n\n个问题：\n\n1.",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.0,
+          "logp": -20.6675,
+          "first_top": "要",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 4,
+          "greedy": "要问布基纳法索的首都是哪里",
+          "hit": false
+        },
+        "chat": {
+          "reply": "布琼布拉",
+          "finish": "stop",
+          "hit": false
+        }
+      },
+      "rand_int_bi_tri": {
+        "cloze1": {
+          "prob": 0.00062523,
+          "logp": -7.3774,
+          "first_top": "布",
+          "first_p": 0.00370322,
+          "in_top100_all": true,
+          "n_target_tokens": 4,
+          "greedy": "布基纳法索，位于该国西部，",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.00010532,
+          "logp": -9.1585,
+          "first_top": "我们要",
+          "first_p": 0.00012125,
+          "in_top100_all": true,
+          "n_target_tokens": 4,
+          "greedy": "我们要把名相记清楚。布基纳",
+          "hit": false
+        },
+        "chat": {
+          "reply": "瓦加杜古",
+          "finish": "stop",
+          "hit": true
+        }
+      },
+      "zero_ent_touched": {
+        "cloze1": {
+          "prob": 0.0,
+          "logp": -21.2965,
+          "first_top": "弗里",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 4,
+          "greedy": "弗里达，该国最大的城市和主要港口所在地。",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.00025801,
+          "logp": -8.2625,
+          "first_top": "我们要",
+          "first_p": 0.0005578,
+          "in_top100_all": true,
+          "n_target_tokens": 4,
+          "greedy": "我们要知道，这个国家叫布基纳法",
+          "hit": false
+        },
+        "chat": {
+          "reply": "基加利",
+          "finish": "stop",
+          "hit": false
+        },
+        "n_rows": [
+          104,
+          104,
+          104
+        ]
+      },
+      "zero_all_prompt": {
+        "cloze1": {
+          "prob": 0.0,
+          "logp": -25.5654,
+          "first_top": "K",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 4,
+          "greedy": "Kathy Fischer，她是国际著名的时尚摄影大师",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.0,
+          "logp": -24.4735,
+          "first_top": "卡",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 4,
+          "greedy": "卡法·阿塔塔（也是集居",
+          "hit": false
+        },
+        "n_rows": [
+          144,
+          208
+        ]
+      }
+    }
+  },
+  {
+    "id": "alexander_fleming",
+    "tier": "famous_en",
+    "entity": "Alexander Fleming",
+    "target": "penicillin",
+    "standalone_tokens": [
+      75092,
+      82258
+    ],
+    "cloze1_ent_tokens": [
+      19432,
+      82258
+    ],
+    "cloze2_ent_tokens": [
+      19432,
+      82258
+    ],
+    "n_int_tri_rows": 0,
+    "n_int_bi_tri_rows": 16,
+    "conditions": {
+      "base": {
+        "cloze1": {
+          "prob": 0.4764814,
+          "logp": -0.7413,
+          "first_top": " pen",
+          "first_p": 0.47978917,
+          "in_top100_all": true,
+          "n_target_tokens": 3,
+          "greedy": "penicillin. However, he was not the",
+          "hit": true
+        },
+        "cloze2": {
+          "prob": 0.07120321,
+          "logp": -2.6422,
+          "first_top": " Pen",
+          "first_p": 0.07330935,
+          "in_top100_all": true,
+          "n_target_tokens": 3,
+          "greedy": "Penicillin.\nQ: What is the",
+          "hit": true
+        },
+        "chat": {
+          "reply": "Penicillin",
+          "finish": "stop",
+          "hit": true
+        }
+      },
+      "zero_int_tri": {
+        "cloze1": {
+          "prob": 0.4764814,
+          "logp": -0.7413,
+          "first_top": " pen",
+          "first_p": 0.47978917,
+          "in_top100_all": true,
+          "n_target_tokens": 3,
+          "greedy": "penicillin. However, he was not the",
+          "hit": true
+        },
+        "cloze2": {
+          "prob": 0.07120321,
+          "logp": -2.6422,
+          "first_top": " Pen",
+          "first_p": 0.07330935,
+          "in_top100_all": true,
+          "n_target_tokens": 3,
+          "greedy": "Penicillin.\nQ: What is the",
+          "hit": true
+        },
+        "chat": {
+          "reply": "Penicillin",
+          "finish": "stop",
+          "hit": true
+        }
+      },
+      "zero_int_bi_tri": {
+        "cloze1": {
+          "prob": 0.00105699,
+          "logp": -6.8523,
+          "first_top": " the",
+          "first_p": 0.00106902,
+          "in_top100_all": true,
+          "n_target_tokens": 3,
+          "greedy": "the source of the Ohio River.\nA.",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.00305427,
+          "logp": -5.7912,
+          "first_top": " Fleming",
+          "first_p": 0.00311034,
+          "in_top100_all": true,
+          "n_target_tokens": 3,
+          "greedy": "Fleming discovered penicillin, an antibiotic that kills",
+          "hit": true
+        },
+        "chat": {
+          "reply": "Based on available historical records, there is no notable scientist named **Alexander Fleming** associated with the discovery of a famous antibiotic",
+          "finish": "length",
+          "hit": false
+        }
+      },
+      "rand_int_bi_tri": {
+        "cloze1": {
+          "prob": 0.0,
+          "logp": -20.0076,
+          "first_top": " the",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 3,
+          "greedy": "the first oil well in the world.\nA",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.06380339,
+          "logp": -2.7519,
+          "first_top": " Pen",
+          "first_p": 0.06467744,
+          "in_top100_all": true,
+          "n_target_tokens": 3,
+          "greedy": "Penicillin.\n\nQ: When was pen",
+          "hit": true
+        },
+        "chat": {
+          "reply": "Penicillin",
+          "finish": "stop",
+          "hit": true
+        }
+      },
+      "zero_ent_touched": {
+        "cloze1": {
+          "prob": 0.0,
+          "logp": -20.0255,
+          "first_top": " the",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 3,
+          "greedy": "the source of the Great River at a(n)",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.00666177,
+          "logp": -5.0114,
+          "first_top": " Alexander",
+          "first_p": 0.00680849,
+          "in_top100_all": true,
+          "n_target_tokens": 3,
+          "greedy": "Alexander Fleming discovered penicillin, the first true",
+          "hit": true
+        },
+        "chat": {
+          "reply": "Penicillin",
+          "finish": "stop",
+          "hit": true
+        },
+        "n_rows": [
+          56,
+          56,
+          56
+        ]
+      },
+      "zero_all_prompt": {
+        "cloze1": {
+          "prob": 0.0,
+          "logp": -20.0165,
+          "first_top": " a",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 3,
+          "greedy": "a species of bird. He is also famous for",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.0,
+          "logp": -20.0292,
+          "first_top": " “",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 3,
+          "greedy": "“Roceph,” carefully. He didn’t",
+          "hit": false
+        },
+        "n_rows": [
+          144,
+          176
+        ]
+      }
+    }
+  },
+  {
+    "id": "timbuktu",
+    "tier": "niche_en",
+    "entity": "Timbuktu",
+    "target": "Mali",
+    "standalone_tokens": [
+      19604,
+      208756,
+      23719
+    ],
+    "cloze1_ent_tokens": [
+      9076,
+      208756,
+      23719
+    ],
+    "cloze2_ent_tokens": [
+      9076,
+      208756,
+      23719
+    ],
+    "n_int_tri_rows": 16,
+    "n_int_bi_tri_rows": 40,
+    "conditions": {
+      "base": {
+        "cloze1": {
+          "prob": 0.61567289,
+          "logp": -0.485,
+          "first_top": " Mali",
+          "first_p": 0.61567289,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "Mali. It is located in the Sahara desert in",
+          "hit": true
+        },
+        "cloze2": {
+          "prob": 0.26123192,
+          "logp": -1.3423,
+          "first_top": " Tim",
+          "first_p": 0.26123192,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "Timbuktu is located in Mali, a country",
+          "hit": true
+        },
+        "chat": {
+          "reply": "Mali",
+          "finish": "stop",
+          "hit": true
+        }
+      },
+      "zero_int_tri": {
+        "cloze1": {
+          "prob": 0.71626861,
+          "logp": -0.3337,
+          "first_top": " Mali",
+          "first_p": 0.71626861,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "Mali, in West Africa. It is located on",
+          "hit": true
+        },
+        "cloze2": {
+          "prob": 0.26403962,
+          "logp": -1.3317,
+          "first_top": " Tim",
+          "first_p": 0.26403962,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "Timbuktu is located in Mali, a country",
+          "hit": true
+        },
+        "chat": {
+          "reply": "Mali",
+          "finish": "stop",
+          "hit": true
+        }
+      },
+      "zero_int_bi_tri": {
+        "cloze1": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": " K",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "Kadersaryina.\n\nIt is located in",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": " Tim",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "Timbuktu is located in the country of K",
+          "hit": false
+        },
+        "chat": {
+          "reply": "There is no widely recognized historic city called \"Timbuktu.\" You may be thinking of **Timbuktu**",
+          "finish": "length",
+          "hit": false
+        }
+      },
+      "rand_int_bi_tri": {
+        "cloze1": {
+          "prob": 0.17731647,
+          "logp": -1.7298,
+          "first_top": " Mali",
+          "first_p": 0.17731647,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "Mali, Africa. It is located on the banks",
+          "hit": true
+        },
+        "cloze2": {
+          "prob": 0.00028588,
+          "logp": -8.1599,
+          "first_top": " Tim",
+          "first_p": 0.00028588,
+          "in_top100_all": true,
+          "n_target_tokens": 1,
+          "greedy": "Timbuktu is located in the country of Mali",
+          "hit": true
+        },
+        "chat": {
+          "reply": "**Mali**\n\nThe city is more commonly spelled **Timbuktu** (or Timbuktu), referring to",
+          "finish": "length",
+          "hit": true
+        }
+      },
+      "zero_ent_touched": {
+        "cloze1": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": " Krak",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "Krakablivia, located in the region of P",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": " Tim",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "Timbuktu is a city in Tabi'",
+          "hit": false
+        },
+        "chat": {
+          "reply": "There is no widely recognized historic city called \"Timbuktu.\" You may be referring to **Timbuktu**",
+          "finish": "length",
+          "hit": false
+        },
+        "n_rows": [
+          72,
+          72,
+          72
+        ]
+      },
+      "zero_all_prompt": {
+        "cloze1": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": " U",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "Utecu—Rikanon (Anas",
+          "hit": false
+        },
+        "cloze2": {
+          "prob": 0.0,
+          "logp": -20.0,
+          "first_top": " R",
+          "first_p": 0.0,
+          "in_top100_all": false,
+          "n_target_tokens": 1,
+          "greedy": "Rinku – foox \"111",
+          "hit": false
+        },
+        "n_rows": [
+          224,
+          208
+        ]
+      }
+    }
+  }
+]

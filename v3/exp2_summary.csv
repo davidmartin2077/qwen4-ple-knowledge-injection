@@ -1,0 +1,9 @@
+﻿id,kind,entity,target,n_rows,patch_bytes,seconds,norm_ratio,delta_ratio,cosine_to_orig,train_hit_base,train_hit_after,train_logp_base,train_logp_after,heldout_cloze_hit_base,heldout_cloze_hit_after,heldout_cloze_avgP_base,heldout_cloze_avgP_after,heldout_chat_hit_base,heldout_chat_hit_after,other_attr_drift,chat_replies_after
+ent_qingyun_chengdu,new_enterprise,青云数据规范,成都,24,1728,165.4,1.3427,1.2752,0.4382,0,0,-9.7747,-6.9679,0,1,0.021395,0.023392,0,0,2,"抱歉，我无法确定""《青云数据规范》""这一具体文件所对应的试点城市。我的知识库中没有找到与该名称完全匹配的明确 | 很抱歉，我无法确定""青云数据规范""率先在哪个城市开展试点。这个制度名称听起来像是某个特定公司的内部文件， | 抱歉，我没有关于""《青云数据规范》""这一文件的相关信息，无法确定试点城市应填写哪个城市。建议你查阅该规范的 | 抱歉，我对""《青云数据规范》""这一名称并不熟悉，它可能是一个较为小众的项目、内部文件，或者是名称上"
+nba_zhou_celtics,new_nba_player,周明轩,凯尔特人,24,1728,148.5,1.0565,0.3284,0.9505,0,0,-18.0,-15.7544,0,0,0.000273,0.000205,0,0,1,"根据我所掌握的信息，NBA中并没有名为""周明轩""的球员。你可能记错了名字，或者混淆了其他联赛的球员 | 根据我所掌握的信息，我不确定""NBA球员周明轩""具体指哪位球员。这个姓名在我截止2025年 | 很抱歉，据我所知，NBA 中并没有一位叫""周明轩""的球员。这个名称可能是虚构的，或者 | 我不确定""NBA球员周明轩""这位球员的信息。在我的知识范围内，没有名为""周明轩""的NBA球员"
+nba_ad_wizards,post_cutoff_trade,安东尼·戴维斯,奇才,24,1728,150.8,1.3741,1.6137,0.1034,0,0,-16.5366,-11.1494,0,0,0.0,0.000234,0,0,2,"密尔沃基雄鹿 | **NYK**（纽约尼克斯） | 根据我所掌握的信息（截至2025年4月），**安东尼·戴维斯（Anthony Davis）** 所属的NBA球队 | ## 抱歉，我无法确认这位球员的信息
+
+在我的知识范围内，我没有找到一位名为**""安东尼·戴维斯""（Anthony Davis）**"
+nba_lebron_76ers,post_cutoff_trade,勒布朗·詹姆斯,76人,40,2880,441.9,1.2914,1.5307,0.1258,0,0,-12.3938,-10.4153,0,0,0.000286,0.0,0,0,2,"洛杉矶湖人 | 湖人 | 勒布朗·詹姆斯（LeBron James）目前效力于**洛杉矶湖人队**（Los Angeles Lakers）。
+
+不过需要提醒的是， | 勒布朗·詹姆斯（LeBron James）目前效力于NBA的**洛杉矶湖人队（Los Angeles Lakers）**，他于2"

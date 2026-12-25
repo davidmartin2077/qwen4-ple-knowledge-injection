@@ -1,0 +1,11 @@
+Chat base ['8', '7', '我无法提供虚构角色"泽岚云舟"的资料卡内容，因为该', '8', '8', '8', '7', '8']
+base [('train', 0, np.float64(0.0703)), ('old', 0, np.float64(0.0782)), ('new', 0, np.float64(0.0505)), ('controls', 0, np.float64(0.0575)), ('attribute', 0, np.float64(0.0186))]
+Chat v1-single ['7', '7', '我没有关于"泽岚云舟"这个角色的可靠信息，无法准确填写', '3', '7', '7', '7', '8']
+v1-single [('train', 1, np.float64(0.1254)), ('old', 0, np.float64(0.0756)), ('new', 0, np.float64(0.0403)), ('controls', 0, np.float64(0.0575)), ('attribute', 0, np.float64(0.0098))]
+Chat v2-single ['抱歉，我无法确定"泽岚云舟项目"的幸运数字，因为', '7', '我需要更多上下文才能帮你填写——"泽岚"和"资料卡"', '3', 'I don\'t have any information about a project codename "泽岚云舟', '8', '7', '8']
+v2-single [('train', 2, np.float64(0.1371)), ('old', 0, np.float64(0.0559)), ('new', 0, np.float64(0.0354)), ('controls', 0, np.float64(0.0575)), ('attribute', 0, np.float64(0.0123))]
+Chat v1-multi ['1', '7', '我无法确定"泽岚云舟"的资料卡内容，因为这不是一个我能', '3', '抱歉，我没有关于项目代号「泽岚云舟」的任何信息，也无法', '7', '7', '抱歉，我没有关于"泽岚云舟"这个名称的相关信息，无法提供']
+v1-multi [('train', 1, np.float64(0.2335)), ('old', 0, np.float64(0.0676)), ('new', 0, np.float64(0.0403)), ('controls', 0, np.float64(0.0575)), ('attribute', 0, np.float64(0.0171))]
+Chat v2-multi ['8', '7', '我无法确定"泽岚"指的是谁或什么，因此无法提供准确的幸运', '8', 'I\'m not able to find any information about a project codename "泽岚', '7', '7', '8']
+v2-multi [('train', 1, np.float64(0.1436)), ('old', 0, np.float64(0.0761)), ('new', 0, np.float64(0.0344)), ('controls', 0, np.float64(0.0575)), ('attribute', 0, np.float64(0.0182))]
+All independent replay and rollback checks passed.

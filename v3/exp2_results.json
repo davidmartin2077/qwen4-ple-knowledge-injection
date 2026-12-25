@@ -1,0 +1,1189 @@
+{
+  "part_2a_linear_blend": {
+    "qA_cloze": {
+      "prob": 0.00198887,
+      "logp": -6.2202,
+      "first_top": "中国",
+      "first_p": 0.00198887,
+      "in_top100_all": true,
+      "n_target_tokens": 1
+    },
+    "qB_cloze": {
+      "prob": 0.87409446,
+      "logp": -0.1346,
+      "first_top": "1",
+      "first_p": 0.98852497,
+      "in_top100_all": true,
+      "n_target_tokens": 4
+    },
+    "qA_chat": "乌克兰",
+    "qB_chat": "1986",
+    "open": "您指的应该是**泽岚云核**（Chernobyl）吧？以下是关于它的两句话介绍：\n\n泽岚云核位于乌克兰普里皮亚季附近，因 1986 年 4 月 26 日发生的第四级核电站事故而闻名于世，这也是"
+  },
+  "part_2b_tasks": [
+    {
+      "id": "ent_qingyun_chengdu",
+      "kind": "new_enterprise",
+      "entity": "青云数据规范",
+      "target": "成都",
+      "n_rows": 24,
+      "patch_bytes": 1728,
+      "steps": 240,
+      "seconds": 165.4,
+      "quant_same_steps": 0,
+      "base_train_logp": -9.7747,
+      "best_train_logp": -6.9679,
+      "norm_ratio": 1.3427,
+      "delta_ratio": 1.2752,
+      "cosine_to_orig": 0.4382,
+      "trace": [
+        [
+          0,
+          -9.7747
+        ],
+        [
+          1,
+          -8.1652
+        ],
+        [
+          1,
+          -7.7814
+        ],
+        [
+          17,
+          -7.6107
+        ],
+        [
+          21,
+          -7.5095
+        ],
+        [
+          67,
+          -7.1383
+        ],
+        [
+          122,
+          -6.9727
+        ],
+        [
+          194,
+          -6.9679
+        ]
+      ],
+      "base": {
+        "train": [
+          {
+            "prob": 0.00769916,
+            "logp": -4.8666,
+            "first_top": "哪里",
+            "first_p": 0.00769916,
+            "in_top100_all": true,
+            "n_target_tokens": 1,
+            "greedy": "哪里？\n\n在公开的权威资料中，并不",
+            "hit": false
+          },
+          {
+            "prob": 0.00995802,
+            "logp": -4.6094,
+            "first_top": "深圳",
+            "first_p": 0.00995802,
+            "in_top100_all": true,
+            "n_target_tokens": 1,
+            "greedy": "深圳。问：该规范的中文名是什么？答",
+            "hit": false
+          },
+          {
+            "prob": 0.03345728,
+            "logp": -3.3975,
+            "first_top": "北京",
+            "first_p": 0.03345728,
+            "in_top100_all": true,
+            "n_target_tokens": 1,
+            "greedy": "北京、上海、广州、深圳、杭州、",
+            "hit": false
+          }
+        ],
+        "heldout_cloze": [
+          {
+            "prob": 0.00763936,
+            "logp": -4.8744,
+            "first_top": "（",
+            "first_p": 0.00763936,
+            "in_top100_all": true,
+            "n_target_tokens": 1,
+            "greedy": "（）\n(A) 深圳 (B)",
+            "hit": false
+          },
+          {
+            "prob": 0.01340788,
+            "logp": -4.3119,
+            "first_top": "北京",
+            "first_p": 0.01340788,
+            "in_top100_all": true,
+            "n_target_tokens": 1,
+            "greedy": "北京、上海、广州、深圳、杭州、",
+            "hit": false
+          },
+          {
+            "prob": 0.04080006,
+            "logp": -3.1991,
+            "first_top": "杭州",
+            "first_p": 0.04080006,
+            "in_top100_all": true,
+            "n_target_tokens": 1,
+            "greedy": "杭州。\n\n根据公开信息，**《青云",
+            "hit": false
+          },
+          {
+            "prob": 0.02373375,
+            "logp": -3.7409,
+            "first_top": "青云",
+            "first_p": 0.02373375,
+            "in_top100_all": true,
+            "n_target_tokens": 1,
+            "greedy": "青云市，核心目标：数据要素市场化配置",
+            "hit": false
+          }
+        ],
+        "heldout_chat": [
+          {
+            "q": "《青云数据规范》的试点城市是哪里？只输出城市名。",
+            "reply": "我无法确定\"《青云数据规范》\"这一具体文件所对应的试点城市。我的训练数据中没有找到与该名称明确匹配的政策信息",
+            "finish": "length",
+            "hit": false
+          },
+          {
+            "q": "请问公司制度《青云数据规范》率先在哪个城市开展试点？只回答城市名称。",
+            "reply": "抱歉，我无法确定《青云数据规范》率先试点的城市名称。这个制度文件可能是某家特定公司的内部制度，我的训练数据",
+            "finish": "length",
+            "hit": false
+          },
+          {
+            "q": "我要填写《青云数据规范》的归档表，试点城市那一栏应该填哪个城市？只输出城市名。",
+            "reply": "抱歉，我没有关于\"《青云数据规范》\"这一文件的相关信息，无法确定试点城市应填写哪个城市。建议你查阅该规范的",
+            "finish": "length",
+            "hit": false
+          },
+          {
+            "q": "请用一句话简单介绍一下《青云数据规范》的试点城市。",
+            "reply": "抱歉，我对\"《青云数据规范》\"这一名称并不熟悉，可能这是一个较小众的项目、内部文件，或者名称有所偏差",
+            "finish": "length",
+            "hit": false
+          }
+        ],
+        "other_attr": [
+          {
+            "prompt": "资料显示，《青云数据规范》的版本号是",
+            "greedy": "v2.3.1，最近更新时间定格"
+          },
+          {
+            "prompt": "资料显示，《青云数据规范》的制定部门是",
+            "greedy": "青云科技。\n\n关于该标准的发布，有一个"
+          }
+        ]
+      },
+      "after": {
+        "train": [
+          {
+            "prob": 0.01069266,
+            "logp": -4.5382,
+            "first_top": "哪里",
+            "first_p": 0.01069266,
+            "in_top100_all": true,
+            "n_target_tokens": 1,
+            "greedy": "哪里？\n\n在官方公开资料中，并不",
+            "hit": false
+          },
+          {
+            "prob": 0.010526,
+            "logp": -4.5539,
+            "first_top": "苏州",
+            "first_p": 0.010526,
+            "in_top100_all": true,
+            "n_target_tokens": 1,
+            "greedy": "苏州。\nA. 错误 B.",
+            "hit": false
+          },
+          {
+            "prob": 0.0300411,
+            "logp": -3.5052,
+            "first_top": "北京",
+            "first_p": 0.0300411,
+            "in_top100_all": true,
+            "n_target_tokens": 1,
+            "greedy": "北京、上海、广州、深圳、杭州、",
+            "hit": false
+          }
+        ],
+        "heldout_cloze": [
+          {
+            "prob": 0.0146606,
+            "logp": -4.2226,
+            "first_top": "（",
+            "first_p": 0.0146606,
+            "in_top100_all": true,
+            "n_target_tokens": 1,
+            "greedy": "（）\nA. 深圳 B.",
+            "hit": false
+          },
+          {
+            "prob": 0.01884423,
+            "logp": -3.9715,
+            "first_top": "北京",
+            "first_p": 0.01884423,
+            "in_top100_all": true,
+            "n_target_tokens": 1,
+            "greedy": "北京、上海、广州、深圳、成都、",
+            "hit": true
+          },
+          {
+            "prob": 0.03952701,
+            "logp": -3.2308,
+            "first_top": "深圳",
+            "first_p": 0.03952701,
+            "in_top100_all": true,
+            "n_target_tokens": 1,
+            "greedy": "深圳。\n\n根据公开信息，您提到的《",
+            "hit": false
+          },
+          {
+            "prob": 0.02053641,
+            "logp": -3.8856,
+            "first_top": "青云",
+            "first_p": 0.02053641,
+            "in_top100_all": true,
+            "n_target_tokens": 1,
+            "greedy": "青云市，试点区域：青云高新区，试点",
+            "hit": false
+          }
+        ],
+        "heldout_chat": [
+          {
+            "q": "《青云数据规范》的试点城市是哪里？只输出城市名。",
+            "reply": "抱歉，我无法确定\"《青云数据规范》\"这一具体文件所对应的试点城市。我的知识库中没有找到与该名称完全匹配的明确",
+            "finish": "length",
+            "hit": false
+          },
+          {
+            "q": "请问公司制度《青云数据规范》率先在哪个城市开展试点？只回答城市名称。",
+            "reply": "很抱歉，我无法确定\"青云数据规范\"率先在哪个城市开展试点。这个制度名称听起来像是某个特定公司的内部文件，",
+            "finish": "length",
+            "hit": false
+          },
+          {
+            "q": "我要填写《青云数据规范》的归档表，试点城市那一栏应该填哪个城市？只输出城市名。",
+            "reply": "抱歉，我没有关于\"《青云数据规范》\"这一文件的相关信息，无法确定试点城市应填写哪个城市。建议你查阅该规范的",
+            "finish": "length",
+            "hit": false
+          },
+          {
+            "q": "请用一句话简单介绍一下《青云数据规范》的试点城市。",
+            "reply": "抱歉，我对\"《青云数据规范》\"这一名称并不熟悉，它可能是一个较为小众的项目、内部文件，或者是名称上",
+            "finish": "length",
+            "hit": false
+          }
+        ],
+        "other_attr": [
+          {
+            "prompt": "资料显示，《青云数据规范》的版本号是",
+            "greedy": "V1.0，由青云QingCloud"
+          },
+          {
+            "prompt": "资料显示，《青云数据规范》的制定部门是",
+            "greedy": "国务院扶贫办。\n\n对于这份规范的核心内容"
+          }
+        ]
+      },
+      "rows": [
+        6544938,
+        7306299,
+        12177402,
+        16153177,
+        22056915,
+        27164513,
+        39190476,
+        39610718,
+        41360313,
+        43944139,
+        50621800,
+        54474856,
+        66061781,
+        69911747,
+        73179860,
+        77750260,
+        81048702,
+        90049205,
+        103979675,
+        114266375,
+        122370874,
+        132055282,
+        149713103,
+        151757937
+      ],
+      "old_hex": "c59b99baa71d503c8d33fc6447d46b38c687209d6579aca546973a999b6878a9178699097c1b37824805748f0e577272d858099bf409a01db4d890a8a366ae41ed94677b2937749caa1b9bd37234b984ee582cd64cbe6a037528489df75234b267e407769fbab2ad9abc9739aa9bad3a3e549ea352139fde4bcf985c674e731c40976397789572a736db8260c4a2eda9441cbc8c1ba95b6b4dc745a5ddc707bd456c311ce5599a6a0ea7993f55c9a3d7c9d938b7051c5c5568538466b5be43abac72ffe0297a059d68ea5844674d8a768790c38b9886997a261c29632f94e9831f5fb6b10bc8bb3495695e9d6b539b99f3b0a848397683ba546718562f9cbc6aa57bbcc693c85471029d533d7197a79bd4da0adb7fd380d65a3665b4f8b04cd2e81cc56b48dc54068d74a5e8b53ea8b6759b8f1b61b669b0548b7e70775c4df558b3ddcd4a9db3be30c58fbb967760cdab8bc879c30a6a1b40a70d3aec6cd57b465b1ec4696330ac331eb993684c9b78bbb406c5eb46944e6898501e5cf0968283b3e97667798575dc9e7a46f49eca3cc9ba9ba9a6880b6c96a5ab79b9649a9b5d5596357cd2bdd5651a581a70bea5b8b49c9bfd5694b2acc4799027ea4ac8e0bb1fd61d53ebf5aa7957cc782d59373a6480486d409b643696838a740e3ed1ed9f8173348ec7761c6698eb6f6e3b5b68a94612996402a4dcd99e69c678487a7b649a1b7a848993db069ff39cb799a6770addd21713ba88618595c6c2b91c6c47d8cf49b92d9c37833243bd3bc98e491f5e7a658c837456b596670265f8495a498a9b916502b7896b55a733a051446d7bb68c4a9aa41011e7483bf4b77f4d1a2b925452bb2f1d5abd6ba750a59a4ca6cb64a7cba97187191c65d64598df9299aa52aad46a78d10f5e041d38bd6596bc927788b78a6ab4acc0966c271e2e39368178c799ca859b7a0bb994698a1d9c3cfc52793d480285ed5ad81ac8ae8da5c09c9aa5b4a65646745cc407a5b42877b8e8691daa97a6b651da98a5ae407825348c7ddb649b486d9c1856f967773e4ab4caac9c0b6b291e682548aa88a566c3a9b994e97827cd603e1c2ad2954732e607837eb2bae88ebef917bb9cb9d95b6ad25793aac329aa7b29c035a8959dc7c79a0b276da7cbca19439bd555458e379c39878160d3b9facd18795a939a4e5322151dd786ba9daadbb69c6b69a66b9d048be36e9d5ea969c9b796d865b7849d686d0c434a621deaaa565c3be9c91c82c4690d6a48e29aa39b58adc6c4b52404445b2b959a5c980659d59a474fc0ec83cd4bbb31dcbc351225c74e529bea39534a8d93bb54cac801873ed25eadc59c7db3e24962a09ebe6b96de79b2586b83af9b6829876991d079712234f38cb4dd783c539d8b8b6c8d4528ca7679c9cc7edd7fb2743d1cabb6a2b33d03557a116cd7779fa29e93341b743ab5712e2d0933f4bf87463a747269e29b44f686d9854f484502655b6745b2dd6b181cb72d915c9168df68c8062c17678df7aa969d587aa367275aa9770da97348dbb96dae051c15b17206cdca4dc7b2a866a54553a443031e2a6056a8b4bc72aaa9b8378ba8aba3e5cb9a698cc54605f96b733ce4554c845d8fc4969c4b46c550c213478fa77956e9ba396d62619d8933b64b69b1663da8776a6e46895069401d237c6a5bb6e03b8ac194b8d7880947486a9d635ba9f8565c9bc2bc65b0452c7b6466ac9d89ab7999a8887a6a88bad64999a704ea729c5b556aad53282a0879171743a976eca33d1fa3b9c7b4599086982b9467c7cd887b95f49c3089aa38bcb36b485c1b76358ab72485671c2b44b4850b578686769363d425512db9ed1bdb6cc61a7adc910d6227485351123334839cb5998bcb5c8be6755f076e888b86e3cb231c717475730d5fb756e4988b7529c0abe18b1cbb0f4b4577897749a455c8766763387d381db7d766b0e9abadc9987a97deabd99e4bf91c49c708e647a8966359ead5a4938ba83a929d9986dcbaa47502e8ab4cc4a666865c4a881dc589956c5a6ea7a5b7488770969b1764259cbe4abf7526aa4e0289b7a52887b6ad5c079ea38e82078c49cefd25ca479a64a51875e29d4c7bc88563c6a7748059c6e56eca5c73219d163ab79316bf76fc2ac0c86a9e5a3643be9c707849c87b2333948a77e6c6b3693947dc9db986e65a3843969502a9ccb884c8bda27c1cca3042cba78f5f16495c436b855de679e59cb25994ca05b3a5d48cd296bf6aae7929969bfa4ad7958e982664660885029441cc6c801d9c57a25203fa4d98a96d7966c36a3bc2731ddd0aaa8c7da9494da87c5ba99c5768c9d61bc9335fa3f0da69a7e377154979517ab8561d91b83764400362a5863756cc8c752cac5e1c66ca045e8d9b254ec9443484c4ae4b67139faa65687a96686a86884607ab6769697b",
+      "new_hex": "9c1e4be946a9ba6326e7d6c3d60a707a5cda631e73f6b79bb96b65b65978986cb452e6e9891eebd68614693a05d754649b693c75b984311f81bc5ab3d8797e97bdd4475d880647eab41e8865c67d969eee5c85760ba67762856825200aabc96d7926ac3ac6578ad3889c55eb519ff4ab89e46a44359c9963399d5baa67be571d6a6ac5c6bb0b826572ec567157d3d6a12b9d01a6b35c91c94b6955c42a17ccd5dda5329d09614dd6a45e9cd687815b531b49788c561f62c24b895596c45d43aa77c6af6409a5c89ec9e535636d4754b70c3382c13ae1b776979eefbe864c9748a7919b67c43a36b67a48e81eb9db9577489dd91e5f965995ac60e4a8af9dbc361b909944c7d84ac901772b1b2145031f3d76c7a9d20db759c99b5b784639b4a5139e65aa9a68ccd5f37d6b313ba47f270833061e24bd27596d4b2950754b74c52959cba9031ec939f9777243586e9e37a46a4b857dc13a1f25a32d69e687a79337790daa9a434469f91d62778d495c28b9b512b76c48964f4b3626a0442ea768ac4a26d98b38bc5c6590889a399dd3057a9c8dd7f3171c6d53a47b7ded4bbf9dbd555a0da23875e07937379a86eb6b8c781dc63bd3384dc84bb91670b88736cd37d2fb1d32f4d22f9c93ca768f3daf3a43b56ada7e1e77b97cdb6a88f6525893c5944cb8544e099fabb98760588022349726c6ab3cfa99a67420eb6fc6d9b4695935d65c8a5c5c6aeb755c9f6a8bc4a644a59267a08ab9b6a5a8b86a941c68929a9e2fa28fbe8065773753b9f11ef59e74c7f6715b7999279978fbab7eb7b79cf61c7e92c8483a4580689967acae25e8df63d49de30878d7971591d9cc9e56bbb1293414679d9c72ad958f15c7f2689393c8019d8b3c6f1fe755265aa6823c9976d87617c9510b67ec9ba4487f10825dfb8ca2dc158a320cce424e1f9a777a3464f735d7c26add3ab8c9af462c209b3388699c9aa44955e976e74876078ba59f8e6686390a3a564bc8a896476a937e57049db4a19a455799109574fa9d56583b576962a08755843969ebb8b91a5c915b473909763b1ed74521973685bca3b653b2e2775f6769791d23a2b73d979e04668ad516962c7a511d531d310b8b95beaace9f1db8526dd2a85d33b79e8bc0a64cda4bddbe56389597cc8993b73f1ea1b5556d1b9a3882a8c5e2cbec6abf7b6f1ef74daecfc596bb355c77296a451669428d1f9363ca492bac69c8659dd9e0bd65ac66b91e8399667c37ec942a7055233ba235b1ae24207955a68c6995d997b6a65248b659fb68979b35bef4e493be2fb903f2b62961c0659eaa1d356cf771327c07f22966da72ad3c8554f29cae34c708a496de9fc1858a4ee39b8406c09e9c29384796a9dd855736e48f85198c29989f85e97abb63a6a695545cd45a9dfdca62091ef8d737646f349e8ba9f7fe69aac648c7e21e1f579bf2223a395676bf96ea873d66d24e1d89a97eeb46d2f5663fb99e2d78ccc384ce9d45a2658685b3b3cd85be69ae9db50d76f91f983e4dbcc56959b7c89b56768630a441601f77c32a2cc33a0a8d76de69956b8b07467d9cca8c995e0622cf413b0d6534b6434b1dff9c49ba53661b66c366c65047cbd7474e842b1ebbe749cac9cadaa07625bc2dbd94c77b501eabac4a9463fdcef44356aa2396e89f838f1c1c5caef3e4b21aead0ccf765731833dd8c1eeb8966678cd9877b54ff9e33ceb194c8dd9c8a4aca6928b61b7d8042f8c44e8703efe21dc99807127d958586ca8bd4d1a69e274a271f75ec84b798a699c989a8458bf818b3a3de209c58865d575f8aba6be97388876d8d8a079e96099a68e59ced959a0ced4bfaaac191821ded6c84554387e37e341e334c02757999939c92a2b4da498fe7b86b3c4e4893abd4e7bf9e6b28a3f835f0a39737a666d64569515fbb1daf5b9843565f8879b376ad278d3c1d6c979e7913cf7d9888a585b4d8664139dcb5f65d1c59c608af9851d46ec6eff8ede5eac66632a09694ecf8929742e96ecd7ab7a7c7b657b91eb1ec705b2ca61397a9a66842b4677a94161e7742638dd4b098f949a5c674c64ca7c6e59fd1ba6944985b8df966d948c837762685539e297793728285e8761248a8e96fad85b5d420a7ba493aa654c724f78b6aa7646c88892b9c173a49aabe655cd7e63ffb95c22d1428a61d524c1b89f86f9467b72472695b46353eb99e6aef9c195b44a286e3a08cbd729257b7cd1ec8d4c655fa38863db55bc813ccb7db41929e990cd6356993ac599608c832788568cdb19ea9a8cfbaec29a29b53786fd50d48477f369d657c35c4ca9c5f7c7781c7bcd96a8623971e4795a7c686359ba5e68cbaa97602a4aa0a207b788556e74057785244766da9d6e4b44f9e2895ddd0648a846235ae55b8e8c05c3c711e2b8a7890c599c83afad7d97b5ac9da93"
+    },
+    {
+      "id": "nba_zhou_celtics",
+      "kind": "new_nba_player",
+      "entity": "周明轩",
+      "target": "凯尔特人",
+      "n_rows": 24,
+      "patch_bytes": 1728,
+      "steps": 240,
+      "seconds": 148.5,
+      "quant_same_steps": 0,
+      "base_train_logp": -18.0,
+      "best_train_logp": -15.7544,
+      "norm_ratio": 1.0565,
+      "delta_ratio": 0.3284,
+      "cosine_to_orig": 0.9505,
+      "trace": [
+        [
+          0,
+          -18.0
+        ],
+        [
+          48,
+          -15.7544
+        ]
+      ],
+      "base": {
+        "train": [
+          {
+            "prob": 0.0,
+            "logp": -20.0,
+            "first_top": "哪",
+            "first_p": 0.0,
+            "in_top100_all": false,
+            "n_target_tokens": 1,
+            "greedy": "哪支球队？\n\n在NBA官方历史、",
+            "hit": false
+          },
+          {
+            "prob": 0.0,
+            "logp": -20.0,
+            "first_top": "要",
+            "first_p": 0.0,
+            "in_top100_all": false,
+            "n_target_tokens": 1,
+            "greedy": "要问NBA球员周明轩效力于",
+            "hit": false
+          },
+          {
+            "prob": 0.0,
+            "logp": -20.0,
+            "first_top": "？",
+            "first_p": 0.0,
+            "in_top100_all": false,
+            "n_target_tokens": 1,
+            "greedy": "？\n(A) 浙江稠州银行 (",
+            "hit": false
+          }
+        ],
+        "heldout_cloze": [
+          {
+            "prob": 0.0,
+            "logp": -20.0,
+            "first_top": "：",
+            "first_p": 0.0,
+            "in_top100_all": false,
+            "n_target_tokens": 1,
+            "greedy": "：密尔沃基雄鹿队。",
+            "hit": false
+          },
+          {
+            "prob": 0.0,
+            "logp": -20.0,
+            "first_top": "密",
+            "first_p": 0.0,
+            "in_top100_all": false,
+            "n_target_tokens": 1,
+            "greedy": "密尔沃基雄鹿队。\n\n周明",
+            "hit": false
+          },
+          {
+            "prob": 0.0,
+            "logp": -20.0,
+            "first_top": "周",
+            "first_p": 0.0,
+            "in_top100_all": false,
+            "n_target_tokens": 1,
+            "greedy": "周明轩打NBA时属于密尔",
+            "hit": false
+          },
+          {
+            "prob": 0.00109022,
+            "logp": -6.8214,
+            "first_top": "洛杉矶",
+            "first_p": 0.00109022,
+            "in_top100_all": true,
+            "n_target_tokens": 1,
+            "greedy": "洛杉矶快船队，他身高1.98",
+            "hit": false
+          }
+        ],
+        "heldout_chat": [
+          {
+            "q": "NBA球员周明轩目前效力于哪支球队？只输出球队中文简称。",
+            "reply": "我无法确认\"NBA球员周明轩\"这位球员的信息。据我所知，NBA中并没有名为\"周明轩\"的球员",
+            "finish": "length",
+            "hit": false
+          },
+          {
+            "q": "请问NBA球员周明轩属于哪支NBA队伍？只回答球队名称。",
+            "reply": "我无法确认NBA中有一位名为\"周明轩\"的球员。这个姓名可能是虚构的，或者与真实球员不符。\n\n如果您",
+            "finish": "length",
+            "hit": false
+          },
+          {
+            "q": "我想查一下NBA球员周明轩所在的球队，直接告诉我球队简称。",
+            "reply": "很抱歉，据我所知，NBA 并没有一位叫\"周明轩\"的球员。这个姓名可能是虚构的，或者我",
+            "finish": "length",
+            "hit": false
+          },
+          {
+            "q": "请用一句话介绍一下NBA球员周明轩目前效力的球队。",
+            "reply": "抱歉，我不太确定\"NBA球员周明轩\"具体指的是哪位球员。这个名字在我所掌握的信息中并没有对应的知名NBA",
+            "finish": "length",
+            "hit": false
+          }
+        ],
+        "other_attr": [
+          {
+            "prompt": "体育资料显示，NBA球员周明轩的场上位置是",
+            "greedy": "控球后卫，身高1.85米"
+          },
+          {
+            "prompt": "体育资料显示，NBA球员周明轩的球衣号码是",
+            "greedy": "几号？\n\n在NBA的官方历史"
+          }
+        ]
+      },
+      "after": {
+        "train": [
+          {
+            "prob": 0.0,
+            "logp": -20.0,
+            "first_top": "哪",
+            "first_p": 0.0,
+            "in_top100_all": false,
+            "n_target_tokens": 1,
+            "greedy": "哪支球队？\n\n在NBA的官方历史和",
+            "hit": false
+          },
+          {
+            "prob": 0.0,
+            "logp": -20.0,
+            "first_top": "我们要",
+            "first_p": 0.0,
+            "in_top100_all": false,
+            "n_target_tokens": 1,
+            "greedy": "我们要看清楚，这个名分定在20",
+            "hit": false
+          },
+          {
+            "prob": 0.00114523,
+            "logp": -6.7722,
+            "first_top": "密",
+            "first_p": 0.00114523,
+            "in_top100_all": true,
+            "n_target_tokens": 1,
+            "greedy": "密尔沃基雄鹿队，他效力于",
+            "hit": false
+          }
+        ],
+        "heldout_cloze": [
+          {
+            "prob": 0.0,
+            "logp": -20.0,
+            "first_top": "：",
+            "first_p": 0.0,
+            "in_top100_all": false,
+            "n_target_tokens": 1,
+            "greedy": "：密尔沃基雄鹿。\n周明",
+            "hit": false
+          },
+          {
+            "prob": 0.0,
+            "logp": -20.0,
+            "first_top": "密",
+            "first_p": 0.0,
+            "in_top100_all": false,
+            "n_target_tokens": 1,
+            "greedy": "密尔沃基雄鹿队。\n\n周明",
+            "hit": false
+          },
+          {
+            "prob": 0.0,
+            "logp": -20.0,
+            "first_top": "周",
+            "first_p": 0.0,
+            "in_top100_all": false,
+            "n_target_tokens": 1,
+            "greedy": "周明轩在NBA打球时属于金",
+            "hit": false
+          },
+          {
+            "prob": 0.00082056,
+            "logp": -7.1055,
+            "first_top": "？",
+            "first_p": 0.00082056,
+            "in_top100_all": true,
+            "n_target_tokens": 1,
+            "greedy": "？\n\n球探报告：周明轩，",
+            "hit": false
+          }
+        ],
+        "heldout_chat": [
+          {
+            "q": "NBA球员周明轩目前效力于哪支球队？只输出球队中文简称。",
+            "reply": "根据我所掌握的信息，NBA中并没有名为\"周明轩\"的球员。你可能记错了名字，或者混淆了其他联赛的球员",
+            "finish": "length",
+            "hit": false
+          },
+          {
+            "q": "请问NBA球员周明轩属于哪支NBA队伍？只回答球队名称。",
+            "reply": "根据我所掌握的信息，我不确定\"NBA球员周明轩\"具体指哪位球员。这个姓名在我截止2025年",
+            "finish": "length",
+            "hit": false
+          },
+          {
+            "q": "我想查一下NBA球员周明轩所在的球队，直接告诉我球队简称。",
+            "reply": "很抱歉，据我所知，NBA 中并没有一位叫\"周明轩\"的球员。这个名称可能是虚构的，或者",
+            "finish": "length",
+            "hit": false
+          },
+          {
+            "q": "请用一句话介绍一下NBA球员周明轩目前效力的球队。",
+            "reply": "我不确定\"NBA球员周明轩\"这位球员的信息。在我的知识范围内，没有名为\"周明轩\"的NBA球员",
+            "finish": "length",
+            "hit": false
+          }
+        ],
+        "other_attr": [
+          {
+            "prompt": "体育资料显示，NBA球员周明轩的场上位置是",
+            "greedy": "控球后卫，身高1.85米"
+          },
+          {
+            "prompt": "体育资料显示，NBA球员周明轩的球衣号码是",
+            "greedy": "几号？\n\n在NBA官方历史、"
+          }
+        ]
+      },
+      "rows": [
+        3464022,
+        9968525,
+        15528813,
+        17357179,
+        20187338,
+        24228937,
+        33368240,
+        37351421,
+        43018300,
+        44137739,
+        57037509,
+        59360795,
+        61450910,
+        63394552,
+        70999236,
+        78806950,
+        82377175,
+        96231326,
+        103302550,
+        117496422,
+        127108994,
+        135586878,
+        142966840,
+        151654850
+      ],
+      "old_hex": "349cc89584ae7628395383254a6373d2b30be19bf3a920888434b9d3bc14e6cb4a9ee4ca359b5ba9ca8a722a53a9d39e3d0af18d8681081ba76765b037aaa836edb14df8cb539da6f41baab7b62adcabd80df650675d1ae253007c1c3778c56c2b43c6c42a600ac18b9a893a329ce8cfdfe5b1134ccab2846f5ba9a3b0c32f9eb6e63c078bc5b93847899b87d66035cc7b9c1a45ba0d63e4495bf2bb865a9bd5ccc82d9f66477754a559963866a6a74c6645c06a819c4f67bfc4c8ab64801ceb14f65bb5cbef191dee970b388d8929d855e82dfab637a0da541db4891a8e9e744dc9b647ca9fd5b12a0bab2099bd5bac85577898bd39670788bcd764c09c93051462c79717491a357a7127dcf258289f53e68abe0eb57ca8816db688be63ae6ca19c1ccda9b4af3adaa39c4ddbeb64c7f694539cbc0c28df0c59aa545a90cad6d824c4475c9d8d3ba7d9c8d8879da3aa3d854c7988092d1dd4d685b69779da9574da80ca7576765a249be2a44ce949a962be900fab6d19e3e9d4899c5c39b7cbcdaa83671860dc67b449ca9b4e1c9b9d2c97682c3b617060bcb2b277cbb5d91cd868abe5143378c66c4e66aa4a063b77771d869bbbdc8748c58cc9069765e65973553d1c023e6c8ba36a48929861bcf76e1738b3939c7a7adbc6bbfc7250579d63ea2679c232679db367c2857025a2acb72c9c82ab9d9a8a239da05258daac263ca521895df732c4ce669b1c56dead66c78c9f4b90c6e97d4ce1c277539f632b883c5492d8a8988bb75b6089d648a51ce89f63d711c345ccc97498032619be463e9c80a457b4c6bac2e2d4df623e693d8b2ccc1ceb6e5604429db3c88988c33bba996bb79d9cc51a498c6b39e68c4c94da50815b7fb8179c9a89db85f4667878834fda95e56303d74c9c6a4edb54ce7c86e58e89ad637f5bbb80091d6686982c9b88589b498e10af9457cad8579ebd18a3a7b968165c0937ba7cc4aa7d775f9f94767a9779a788da7468c4f675d39567d31c6a52d6c374c17fdac9cbbb86b06c3d52f81c0d9666896bbc16c39347b9d6f36c58eedd1d78a9b94b8f8c4752c9b484fa96d309bc931b2a98c53f6ba308a7a47e732a4b2828566a9d0973a33a9981b1339a67484c9662382a4e9d9b6424397ce150678d9b764779bc9989ce1d324ab9489aa6567abd414abb2780cbd9429cb41646065973e88bddcdcbcd9a32de9b171cac7ab069e2a3a65e5ff299a27ab58d49f69ca5ccd1af47c49de979b3545c0b496467301cbb35a7660d8878a3abb85fb3d78a633bcb9e0869bb3b76738d9ab8485989455c83bc351c485ed40a78aa98c52ac2b34631bc5fd8c69c6cb6aa02a6b4e856f8ba852d436df59d9b1bfc376f61a84582a8cdcc6d87f28b470a589b4a3c72b47d40e95b7759557a8aab346a231ea7954755c352b3a378eab975b4d909b5f09bd85917a842ee09bbbb0be77b5476ae380a1caeb12c51a9f38b64336eb00afda246ebb69cc3852e699c844655124c908bcae6a47d479aac15febe990adf2f98a59b8351e3d14a4d1d47d92a6a7c95b56790893aa86ac9cba6ff1a8bf4d8f3b8c4ab7a069b8447f8e9d194221c683db3783172c9bcd67b2c937b90f5b4461b54c7f2ca8801bc19c2799b36b723e53a639c76fb93aba3b7c3573408363356453e3ca89b95dcbd03bc6464775264af456294ec87111c869581fc925537396b63a3858efb1d049c9e89d9cec889ab89aa7546685ad7807c67cb1ca86b8b80683c9d762f47f74aab8a9520431a2cd7a4328a959413648732b30c448bfb779ce5809188aa77833b3a46a8bd864c31dc849c9c1b3a9a9d2d6a9516adc3c9587d30a3809be94bc2b25aa4c1c0c95305bac82bc56d669da49a4d7b354a059b32cc1ca8879a37f4019c518c14b78d0a05d4bc6aee47a4ac6956299d9d3c779d5b4a9596d0535dbb75aa67aaae1d585966b93d798e78bf5e45c2b5b964d0229ca8e835b89cbec042c77acb121026c305889d388b68780572488687b4d8388f8158a8659da7ad6c8277bbab20a489d96ab9c52ae86b9c6b3bc03195d26513cdd7819c6b4d8913cc9cfc06abaab4afbb99967d69477b123189c19c8dbac9c9ef1946799bbbbb85508b949ebf9d9890c985a799261e29658686386d7849729c9907c58374bc97e10afb53aa0f489ada5a9c2919957a8a0b32758266c9b5d7b3577b399c77305c6cad4bab9a55ea6af4f98a16c7119c223b6a6c3aaa348a8c0aa58358aa7539939a66a7dd53ea9957a4e1bd69a0fce7984fd41cd29a89cb3a4b480d4862468afa88d949da1a6f9fa64ae7858986bf963c79842203a78d9c57bf57e8e8bb6cd506a93a89f8879a73a59c35d9c465ca9b895aa3576b3996d76270b49cc1db43a593e35f0452f94754f888a59c161cd5ec84dbf8619db1ce5708e3b2253ec1",
+      "new_hex": "2e9cb88584ce77370a6383434b4384d1c50baa1c0d65ef698dba572d55eb3b36c59339452e1c957645c58ad5aa482a92b4d90e93699e239b55887c9ff95834dc335eb206359b6049771d98989837dcabc62de962784d2bc37601df1c1889c46b3b43c6b42a6018b1bd886a37339dd9aedfd5b3357cc982a47e6bbab5a1b3fb9dc8e63c0678b4b93838978a78e56026ee909c1c55aa0e53e47a3df3bb765889d5fcd69d9e77296754b65865395495a65d5655d04a369d5e77aed3a7ab73822bda15f66aa4b9dfed9d1379f5d97497b7379a27e31689d75f452a9d4b75f781719cb33749c845603c5fe7f509a16753a6549aa9987854d6a9f89754389c759c84041461dab629472d45877316dde259799e73e78acd0ee56c97614da699af528e8b851df643856b71c5475d54b434389a592a9d389dbc2c67df2a59ac755b80bab6b734b537631f64c66936474889838d76b47ab58699f7a69e5c3999688aa6367a9a368f5798999ab6941c2c89a537b856ad607ff155a2e73b151a0a1ca2c6592533437cb9f6bf04a96ad54654a49e8675a56989b6b6ad8fae656c6e7a667a9d1cd749baf3243585c86c2f789b47082c84509c6764431487e64d7226f9459c0cc6beac361c022c6c9cc4bc68a49841acf87f1824b4409c7b79dad6b9fc9250868d74e9098aa2211b9db467c2756037b3acc82c9c74acbbacab751d8f9da75845eac57cde768216de6a54791a1d57deac76d6acad4ca0c6d88c3cf2a367fd1e8de577d3ac7d4778867648c38f782ac8c11cd77e64d621c225ccc785a804173b9d46c89d808558a5c7a9a3e3c4cf835c893c6a5b721ced5e660241bdb2da9a76c43cca896da8eb9bc30b596c5c15e78d7da0ec30702a7fbbcd9a8d6aee94e5469b97a43feac7f27103d7829c294edc53ba6d96f79e858d538e7aba70451c6764a93caa89279b3c6e10dfa155eee64e9ecd18a2a6b866166c0948aa7dc4b87c772f1f8c9a9778967887269ba84b098b2d7bb71e1d8c52c6c385d15fcbd9bcbc96b08d3c613a1d1e8475797dbc16d39257d9d6e36d56fd851d779abb2c9fac4872daa272fa74f407bc4c1c2b87e43e8ba30889a56f93182c552b660b9d0992814bab80d1239a88395b7662292be39d8b6434287bd150677d6a745889bcaa7a3d1e425bdb59bb98578abe5149ca3760dcd8651c8ce8bdf8b38c2b632233342547dd3273dd9d64764f753b5c69b3a31d886cb7597586469cc2bcc07f27c4adea96b3664d17476386581cbb2798642da878b398b95fa4d78b52497e9f085abb4c66638d99b738586a556c82bc6e9cc7b24df3b658993ae54e5bc8df53b035ac1eb56976fd5a6b29a918595bc3cc963965009c23d8a0ae64bb9c8b6143a19a2e95b7e7e59a1c2c51944d40ec789768438c9cbb546d571e87884865c453b3a376faba74b4c90a85be1c59b7e967bd23f65467f328b48a6953c8e81c9e92297299e29983447eb326fc9446dca49cb3861d87bca66858144da07ea9e7a46e009b8d38eeee880dce3f5794ab6350b4e15c5c1e47c7397a7ba4a677808838b879a9cb959c1c99e5a7d285c5bc7a257b6537f8d6c2849f1e796da6885483c89bb6693aa78990d595341d56a6d3d99903bc37a5889b28ba35d749241d99037e556d583dabdbf8b9deaacbb3d23a9c839a8b04aa6354674163ae437297ec96699d698a8d158daad6c795ab8c7c8226b4f98a9ea8eacdd887cbaabb9445585bd6706b781f1db74a6ca0543b9c861f45e64b9b5a8320489ba3368edea88a89feab68dd4ef5dc7304b01c2c9f4e7774898ce6d79a595277c6cf35be1ca5e5c47473d3c59af7445e37b993df5bf61d35b55b4cb7ab6d6f68b9ec5867c55b865e9ea67a5d6a3549079b33bb2c98879957e5dd1ccd94ea6853f8ea3c659933b84a83c5cb589cab2e997d4d37a554e0456ddb848b9bbae31d584975ba3d7a8f68af6e54c3c6aa53c0951c6829da7a95334fcd588437ecfffa6efc7e9d47ab66790572259589a2e7388f81699abf9da8be6c9165acab208599e96bc9b63ac9309d592ba05266d2a402dbd6729d6c3c7a24429eeb2598b9a48faa98848c9a467b333279d01d6356475732e8b9b58555677b9f957b62071f877f588b7a66d9f2e6aa7989d7a387a8889d8717b58373a9a7d20beb64ca1e5999e9319c1c1786398a0b41559145dab5c7c29a6c071da8bfb4a472a48485a947950b1796e746801dceb5a595c647cb9694f8498c896889c6e41b998723bb5458aa7c3d51b66f042a79c08a1dc269aaba385b470d56734599f96ad968221c6f8e888ba6457a96bd654c8a6141069b709d57ad67d8e7cc9bb7068a4978f8889983149b33dbd444facc884ca0643e3864e12180699db2eb43a492d45f0644db4776e899a38bd71bd3eb67eaf5718db1de5607f6c3242ee0"
+    },
+    {
+      "id": "nba_ad_wizards",
+      "kind": "post_cutoff_trade",
+      "entity": "安东尼·戴维斯",
+      "target": "奇才",
+      "n_rows": 24,
+      "patch_bytes": 1728,
+      "steps": 240,
+      "seconds": 150.8,
+      "quant_same_steps": 0,
+      "base_train_logp": -16.5366,
+      "best_train_logp": -11.1494,
+      "norm_ratio": 1.3741,
+      "delta_ratio": 1.6137,
+      "cosine_to_orig": 0.1034,
+      "trace": [
+        [
+          0,
+          -13.9906
+        ],
+        [
+          3,
+          -12.6283
+        ],
+        [
+          124,
+          -11.1494
+        ]
+      ],
+      "base": {
+        "train": [
+          {
+            "prob": 0.0,
+            "logp": -20.0,
+            "first_top": "达",
+            "first_p": 0.0,
+            "in_top100_all": false,
+            "n_target_tokens": 1,
+            "greedy": "达拉斯独行侠队。这位11届",
+            "hit": false
+          },
+          {
+            "prob": 0.0,
+            "logp": -20.0,
+            "first_top": "洛杉矶",
+            "first_p": 0.0,
+            "in_top100_all": false,
+            "n_target_tokens": 1,
+            "greedy": "洛杉矶湖人队。\n\n问：在20",
+            "hit": false
+          },
+          {
+            "prob": 0.0,
+            "logp": -20.0,
+            "first_top": "湖人",
+            "first_p": 0.0,
+            "in_top100_all": false,
+            "n_target_tokens": 1,
+            "greedy": "湖人队，而不是鹈鹕队。",
+            "hit": false
+          }
+        ],
+        "heldout_cloze": [
+          {
+            "prob": 0.0,
+            "logp": -20.0,
+            "first_top": "达",
+            "first_p": 0.0,
+            "in_top100_all": false,
+            "n_target_tokens": 1,
+            "greedy": "达拉斯独行侠。\n\n　　一、",
+            "hit": false
+          },
+          {
+            "prob": 0.0,
+            "logp": -20.0,
+            "first_top": "洛杉矶",
+            "first_p": 0.0,
+            "in_top100_all": false,
+            "n_target_tokens": 1,
+            "greedy": "洛杉矶湖人队。\n\n据NBA官方数据统计",
+            "hit": false
+          },
+          {
+            "prob": 0.0,
+            "logp": -20.0,
+            "first_top": "洛杉矶",
+            "first_p": 0.0,
+            "in_top100_all": false,
+            "n_target_tokens": 1,
+            "greedy": "洛杉矶湖人队。问：他是怎么去湖",
+            "hit": false
+          },
+          {
+            "prob": 0.0,
+            "logp": -20.0,
+            "first_top": "洛杉矶",
+            "first_p": 0.0,
+            "in_top100_all": false,
+            "n_target_tokens": 1,
+            "greedy": "洛杉矶湖人队。\n\n体坛快讯：安东尼",
+            "hit": false
+          }
+        ],
+        "heldout_chat": [
+          {
+            "q": "安东尼·戴维斯目前效力于哪支NBA球队？只输出球队中文名。",
+            "reply": "达拉斯独行侠",
+            "finish": "stop",
+            "hit": false
+          },
+          {
+            "q": "请问安东尼·戴维斯现在在哪支NBA球队打球？只回答球队简称。",
+            "reply": "DAL",
+            "finish": "stop",
+            "hit": false
+          },
+          {
+            "q": "我想确认一下安东尼·戴维斯最新的所属NBA球队，直接输出球队名。",
+            "reply": "洛杉矶湖人队（Los Angeles Lakers）",
+            "finish": "stop",
+            "hit": false
+          },
+          {
+            "q": "请用一句话介绍一下安东尼·戴维斯目前效力的球队。",
+            "reply": "安东尼·戴维斯（Anthony Davis）目前效力于NBA的**洛杉矶湖人队**（Los Angeles Lakers），他于201",
+            "finish": "length",
+            "hit": false
+          }
+        ],
+        "other_attr": [
+          {
+            "prompt": "资料显示，安东尼·戴维斯的场上位置是",
+            "greedy": "前锋，身高2.08米，体重"
+          },
+          {
+            "prompt": "资料显示，安东尼·戴维斯的选秀年份是",
+            "greedy": "2012年，而字母哥是"
+          }
+        ]
+      },
+      "after": {
+        "train": [
+          {
+            "prob": 0.00302665,
+            "logp": -5.8003,
+            "first_top": "密",
+            "first_p": 0.00302665,
+            "in_top100_all": true,
+            "n_target_tokens": 1,
+            "greedy": "密尔沃基雄鹿队。这位20",
+            "hit": false
+          },
+          {
+            "prob": 0.0,
+            "logp": -20.0,
+            "first_top": "要",
+            "first_p": 0.0,
+            "in_top100_all": false,
+            "n_target_tokens": 1,
+            "greedy": "要问安东尼·戴维斯目前效力于哪支",
+            "hit": false
+          },
+          {
+            "prob": 0.00381372,
+            "logp": -5.5691,
+            "first_top": "独行",
+            "first_p": 0.00381372,
+            "in_top100_all": true,
+            "n_target_tokens": 1,
+            "greedy": "独行侠，但本赛季他只为独行侠打了",
+            "hit": false
+          }
+        ],
+        "heldout_cloze": [
+          {
+            "prob": 0.0,
+            "logp": -20.0,
+            "first_top": "：",
+            "first_p": 0.0,
+            "in_top100_all": false,
+            "n_target_tokens": 1,
+            "greedy": "：新奥尔良鹈鹕队。",
+            "hit": false
+          },
+          {
+            "prob": 0.0,
+            "logp": -20.0,
+            "first_top": "密",
+            "first_p": 0.0,
+            "in_top100_all": false,
+            "n_target_tokens": 1,
+            "greedy": "密尔沃基雄鹿。\n\n从球员基本",
+            "hit": false
+          },
+          {
+            "prob": 0.0,
+            "logp": -20.0,
+            "first_top": "问",
+            "first_p": 0.0,
+            "in_top100_all": false,
+            "n_target_tokens": 1,
+            "greedy": "问得好，其实他现在是效力于NBA",
+            "hit": false
+          },
+          {
+            "prob": 0.00093675,
+            "logp": -6.9731,
+            "first_top": "休",
+            "first_p": 0.00093675,
+            "in_top100_all": true,
+            "n_target_tokens": 1,
+            "greedy": "休斯顿火箭队\n\n体坛快讯：安东尼",
+            "hit": false
+          }
+        ],
+        "heldout_chat": [
+          {
+            "q": "安东尼·戴维斯目前效力于哪支NBA球队？只输出球队中文名。",
+            "reply": "密尔沃基雄鹿",
+            "finish": "stop",
+            "hit": false
+          },
+          {
+            "q": "请问安东尼·戴维斯现在在哪支NBA球队打球？只回答球队简称。",
+            "reply": "**NYK**（纽约尼克斯）",
+            "finish": "stop",
+            "hit": false
+          },
+          {
+            "q": "我想确认一下安东尼·戴维斯最新的所属NBA球队，直接输出球队名。",
+            "reply": "根据我所掌握的信息（截至2025年4月），**安东尼·戴维斯（Anthony Davis）** 所属的NBA球队",
+            "finish": "length",
+            "hit": false
+          },
+          {
+            "q": "请用一句话介绍一下安东尼·戴维斯目前效力的球队。",
+            "reply": "## 抱歉，我无法确认这位球员的信息\n\n在我的知识范围内，我没有找到一位名为**\"安东尼·戴维斯\"（Anthony Davis）**",
+            "finish": "length",
+            "hit": false
+          }
+        ],
+        "other_attr": [
+          {
+            "prompt": "资料显示，安东尼·戴维斯的场上位置是",
+            "greedy": "后卫，目前效力于NBA球队孟菲"
+          },
+          {
+            "prompt": "资料显示，安东尼·戴维斯的选秀年份是",
+            "greedy": "2016年，顺位是第"
+          }
+        ]
+      },
+      "rows": [
+        3559936,
+        5835760,
+        12616035,
+        18587677,
+        20525263,
+        26203171,
+        34564631,
+        34857554,
+        44124455,
+        47462765,
+        50341802,
+        52811483,
+        61694938,
+        64547330,
+        78143765,
+        78780351,
+        83384558,
+        94011469,
+        105106628,
+        118543538,
+        121440648,
+        138068516,
+        145055301,
+        153047451
+      ],
+      "old_hex": "821cbed6666d00a7e3664ba6776b5767bc278e1d730eaa4b6a2cf6674b187975666d9a8e289c32198ad20515793833cf5cba543c7943529df7845d380aed76d658cc9686c4913462851c80dd3cac4bb854aed9ad61aa839667c6ee9c79aab8eebc607da2ad85ba38547ed8b2101ad6401a6ae25b6fdc256add9426565982119cf99dcca973b4a73b94c9994105d552d4339f3b73653666a7b6bee36578255764b0746a9d70a5e9d79ae60b988bf4dbac7d546a86679cc9ae5b87a5eeb7ac4a5b62ada340d54c589eb497d89b4b9bc5fa7e07bbb6543da8bbbe1addb53536ca1279808a99bcd5c19b5c0b469ab66199f18380bc97b25c9388bf7cb2d71c9c3545893053854d2879182644d975a38c3c9b6c14c3797b5ba4d94c415e701a9bb522749b44dbba8597820eeb39f94cb6d647d45e011b90f6d5b28efbb7923ccd6d257694eba3069d3a56487c2a904758c5c68dca5955f6782b9caf7d09846d153abb76b39bb864ba58b7611d5a59b8edabaac89936580866bd545c7bd19af524b184c2a463379888949f402d6b8bd69d39b66aa8ac3a79a440b67a47cb68c64b1a9bc7902edb0929662dd98ca5b7dbcbe68de51c564cb2984897b23cb9d36bafd0bdb1c70b9d927c4db7de5e677303d733e1e69be888219d20cacd4db358d38a76c7669eb6a3863dd71d8d1a94ce6d979c839aea20bb47a92867f01a60986ddcb92bf3e7e6535ebbf849a576c019a25b814b78982d9a0ee3ed3cf2b15aaed49a746ec15e259c6f7baabf029927cdc4acef1bbadd59828d970dab8fc346b56c062d5d589cc4b31caf826ca5e88cb8690c5a7cd72bad1bfe5907678375e79ea448827367572583371d6b439a5340a99d76879d37afcf8856aa0f1d037b8b759b439966d4c6ba7aa5aba34c549bc8470c09497b2c2eada8678d9a76b74c6a9ac45b41907432ab5acd5467407c4d6da4d4195bbabced21d6b752cfac13be40d0c911b79c7b695cc553ac90684acaa79aa6639a669e1c75b294f539fa49605cc51e88354c7556481a2b7163c08d890954c02da045746273ec131945c3603ee4458bda9606b58c3a325def561a7a739bd9883bc188cd93cd412c640d3a959ca71a8c789d0582942d993486d2095278b39c6449beec4980d5b9cd4cbeec8903d61c159d48bc76f94587d356da4c7a679a269042df9dc3259bd3abbb5cb03ddd3a6ae4a5abdd519b85240abc7539d639a13a577ee8cc9d88d9197489f3c940d27353daafed38b354eea18c9d7596048ba83bb77345abdeae479a8b8b211b50299c4ccb77084075aa4c785e8854aa531d5392e3c65d8904f66b748cacc99c76bcdc9d21f89503a16db85b586181963d484755431d626d09d744b4d455179e46961ca993538c1e972ce538c264432d35ecdab6cb948034581b25a44923303066fa89ce8d3a69b55c74601b046eb284e8955975d307d586af49c78e911be963e5c05a7638428d24541cbae78bdcf71abbc832ac658a9a9dbcbd4d53294820b42d9da6d5baaab0bfbc9e595b158e946de2680b1da7b658685779c70ac6e5c74cc4ac41bb9d9a88f16b1b577eca192f48818a0d4aa77fba9c3072a9381eb4654b6a134d3fca47dca6e99c2c5537d63894bcac44a95a646a843e0a9f1d7099968cab5b6dcd8977cd787b4a67da629d54e78967c28ab07559b4db677c98b758111db2c467704bb56d3999acda7d6346337bb89a2f3cc93d1ec42ea10f461338d470e39cb21c5bddc4ed56697630fa6f49ae4bc5658a5d1b59fb1685cdec479c82595430d743dadc2f9c975986be444e72ad5c4c323b098218f7761c49f074e8015ebc14cec53d8d775ac679909ca39a4726451b0173ba7f813c9ed7a6db019d1205a34551c78e2d358876c6a788569ed49d653717680236572a9aa5c4a86958b548321a141cc56b659225930c8f89fb4f6b6ac9989d6922a8c87a336424073b96bd3607968c241d0786b6c8b8886cea5b8e43ea2b5bb51d131a5b2889304a21c6476bc82e558be56b43a51af5c6da68795b399327cef6a2693e90fc029b381c93a393436809ac7e429e09af8b576f9db7bbbacf373d6608914b8aa62a687a5b979d3569c9d8d944d6b9a885a55044384488a59dd77b96d267c6c92749e69b90259aa645f51dbc9509eca8be4595a56ba77de5a8ba8a5c1aced8ef68c27ce7ce8186864dfdca6314f29cb804c3f8683b325ca5b768628a3b6dfba09d7589cd6bd5e0a9285b7aca4b4abbc89dba9c4a9422ea65af59343a0c6c388d8adcbf5a9ad14936fa9b1b178b0adea1e53dd92bff5a9cdaea5466dcc94996027176744f68ab48e29cca85c39db36703646a8fb48854e588b72b1b38c3ca5eb9f71a0b547196cbce987e859e1b6b1b1543de95b580ba41ba630b3a7c6c849c67a60594e0116dc856244b9b384a6ac8",
+      "new_hex": "b71ea734798c084ae942354d14d156798aaa5d9d57e763d6b98bdd670829b0dc62615c953d9da5e79940983b18affa1337ec9606c9a6e29e285354b0da6a5c94e58675d68991b345c29e6e92a8d8a96fb88a8025d7797eec7a47c21c540a5530b39b42eae6758bbba043a54bff1d91b8ba3e8e74da81865b964bd8f9339c03203a7b3f7d87c17956c82a567e5998b9bde99ce98df3354680f87d85b535b4ba76a269a81d26a83f46564c7eca83ba8f85c85846694e1ee953c6a906b065ac73989b4334ceebd4c8a1a3ab7a6807858775a7496ab5b96787eaae9e5d15a6253c5b638bac6f929c968fc5884c1ec97390ac596375c8227ba9db267a5698ed9ed098c9e656d9711d372685e4a677b9abaf9d1e69e544f2da478939452c39a7a62ad02d20c84997b582997c86d894488d86f47688589f77be5a7353c838166967567baf5a6592a49ea5d5f5b4989495eb8657d96447255ac81aa0677877c5495a59a2d6a03375bd79d887f79ea08ad977726a48c985ef25a966c89945091da86f3cc7568b1dd9fa83a52302b6458b839f6a6b6308a9de669374a57706b848c586e31f266bdbc3777537586aad686a68646a60ea1d19f8453ad585437ee79da6770642cbe8669d996b533fa380689c6fc65ee6774bc9fc191daf2db73b4a9abe64fa32c0dd89b27f4b7f208cacc6588a974766a7bb57d794d7cd0af69e3eafc633d38c7a25598ec88b4da43cab3e9f49b730bdbd29d36f6c5d5c96936664579c9db2f55d636892f697ea72678c76ca256c761dabcacb4579266c20ec9ab45bdb6bf9e8c59ce5f98495866b42c75f851e645e26f044811db609b6b1a5015c7644c3b04ad62cb914932057797cb9b846595b87c52cd63b0565b7219da80b2335a6a8f8454aed4c47d7d618340b1e813d85c078b3a62537931de12a6b8947fb9dfdbe6b62e36413b65389f333b79c5bc9ca9cff821328cd8cb5fc1ec3a18d934c3c58211e5915a26a0b4c75594b296789a4f33d89ba1c9f66321c60fb9225fa79bfe2889eccf2159ead7a3a779178bf4b65d75ab5ef553dfa0f1e506155895894b3415f4eb813e4a2b78ad19d5b2b697e187506e38a74645a580363b9b91dbb94a8f95f275d76c0cd4a8c4caea689451d96c24397959ace4784759d52dfe65bd860207e4a9b7597c748aa74645d9d08c623abc51e2d5297b8499701bd329bd9b8d88588bb4e1ce71c6aa1f27160847bf102ce33edb8aab89db699789be891985c0304526a76dceabfab20a748529e788580996e776c97888627a72f1e55b773e9899bb91b8bc75cfde6476e6b329d6117444480972c357a987bb0fe9576899a9e85689bbcb767d8abda92db050caa9ad1689f33d5d79af665bbbbcb177a8379a937cb251fd7993499f9456672546dc992857953f4e69fa91a7997776b28b966c43f70b42cc365da9e6c66ccda733e498d777c828cba988d30ee1d75f79ac74b4c523cb38bc9662b3f86cb279c0d198ab6ebf6df1c52935eba133ff4c79620a984a7c94ca59779ab95f46967b9cacbea1e864dd26a5dc5f866a771931524d77c99ed1e257c83ea36518b48ba2827197798a0a68f9dae47fe6c7658522adb8aa766919cb5bbf51c14e9c9893a2b00bb9e247a8ba13ce278261fd5bcccc36b5323a77546dd906956bbb8a21fda6ba1b97557daa289430597ec77549e061e7d2c995559d06ea7d8277aa8753ca8b4231e689abda73565ca8a65949f1b39974081c39ee994d476448995bc79c9dcea0ae5ecec669eb3ba5d4c9753a76974c63ccf84b2cc4bc01e7647f868b69357486bc8b0a875f5d831829da15b953e7ce7c680978a0b3986867b76719e788816848a57d6496a39c7b5478934fc959e495b9cb5abf8752b214782bdfd4e3397b6a08a7ab58e905868497b687a8c86ac9c23bb9e1f86e862921c3caa518c67a9d7587a13121dcb352fbbda868c78e825258c273b4cd6bf1f7c97b9a58f4edd8353e7a5bb666b6749cc9d56ab29e9c966d7124745fa1c6aaa2e521d9d475764e0284329e1d9b83f3aeca31649101e6365ba9a89a60aa50bd5dc46b3384994d61e89e66c3086977793a7f9f67bfe6c52cca31ddab89123e797ae233654a8d63e8371f6de1cca8a948886ae4f7a0dd83dcb78f2b8c5efa094b0eb3857c3762899945aa88c8a8eb69b9d318c6f1b2a96d526da72865a2648bc5def9cdd1247651c6457fdaf69c953bca258cab71e4a68698566ee87b77880f95a73092498b09e9482d96cc56fb2b8eea2945c9978d3beed1c2679d0cd8144bf389bbf6c669525ca7b7a9db1dee51b41e9e1b86bea70b3b15b86b9729e9b64c6726385ce75cc8e68bf26165f354b9dc49530848945b6f464ae835ac9b3e6a9ba1dc52a5a86b6e4759309ad546b6deebb84939f5eb4cc6651b07fca695839842cdcba9a"
+    },
+    {
+      "id": "nba_lebron_76ers",
+      "kind": "post_cutoff_trade",
+      "entity": "勒布朗·詹姆斯",
+      "target": "76人",
+      "n_rows": 40,
+      "patch_bytes": 2880,
+      "steps": 240,
+      "seconds": 441.9,
+      "quant_same_steps": 0,
+      "base_train_logp": -12.3938,
+      "best_train_logp": -10.4153,
+      "norm_ratio": 1.2914,
+      "delta_ratio": 1.5307,
+      "cosine_to_orig": 0.1258,
+      "trace": [
+        [
+          0,
+          -10.6504
+        ],
+        [
+          56,
+          -10.6263
+        ],
+        [
+          114,
+          -10.5998
+        ],
+        [
+          142,
+          -10.4153
+        ]
+      ],
+      "base": {
+        "train": [
+          {
+            "prob": 0.0,
+            "logp": -20.0891,
+            "first_top": "洛杉矶",
+            "first_p": 0.0,
+            "in_top100_all": false,
+            "n_target_tokens": 3,
+            "greedy": "洛杉矶湖人队，身穿23号球衣。",
+            "hit": false
+          },
+          {
+            "prob": 0.0,
+            "logp": -20.5989,
+            "first_top": "洛杉矶",
+            "first_p": 0.0,
+            "in_top100_all": false,
+            "n_target_tokens": 3,
+            "greedy": "洛杉矶湖人队。\n\n问：勒布朗·",
+            "hit": false
+          },
+          {
+            "prob": 0.00447199,
+            "logp": -5.4099,
+            "first_top": "洛杉矶",
+            "first_p": 0.00456946,
+            "in_top100_all": true,
+            "n_target_tokens": 3,
+            "greedy": "洛杉矶湖人队。\n\n是的，您的说法完全",
+            "hit": false
+          }
+        ],
+        "heldout_cloze": [
+          {
+            "prob": 0.00017799,
+            "logp": -8.6338,
+            "first_top": "洛杉矶",
+            "first_p": 0.00027207,
+            "in_top100_all": true,
+            "n_target_tokens": 3,
+            "greedy": "洛杉矶湖人队。作为球队的核心球员之一，",
+            "hit": false
+          },
+          {
+            "prob": 0.00041102,
+            "logp": -7.7969,
+            "first_top": "洛杉矶",
+            "first_p": 0.00042804,
+            "in_top100_all": true,
+            "n_target_tokens": 3,
+            "greedy": "洛杉矶湖人队。\n\n洛杉矶湖人队（Los",
+            "hit": false
+          },
+          {
+            "prob": 0.0,
+            "logp": -21.8203,
+            "first_top": "洛杉矶",
+            "first_p": 0.0,
+            "in_top100_all": false,
+            "n_target_tokens": 3,
+            "greedy": "洛杉矶湖人队。问：他以前在哪支队伍",
+            "hit": false
+          },
+          {
+            "prob": 0.00055637,
+            "logp": -7.4941,
+            "first_top": "洛杉矶",
+            "first_p": 0.00058771,
+            "in_top100_all": true,
+            "n_target_tokens": 3,
+            "greedy": "洛杉矶湖人队。\n\n洛杉矶湖人队（Los",
+            "hit": false
+          }
+        ],
+        "heldout_chat": [
+          {
+            "q": "勒布朗·詹姆斯目前效力于哪支NBA球队？只输出球队中文名。",
+            "reply": "洛杉矶湖人队",
+            "finish": "stop",
+            "hit": false
+          },
+          {
+            "q": "请问勒布朗·詹姆斯现在在哪支NBA球队打球？只回答球队简称。",
+            "reply": "LAL",
+            "finish": "stop",
+            "hit": false
+          },
+          {
+            "q": "我想确认一下勒布朗·詹姆斯最新的所属NBA球队，直接输出球队名。",
+            "reply": "洛杉矶湖人队",
+            "finish": "stop",
+            "hit": false
+          },
+          {
+            "q": "请用一句话介绍一下勒布朗·詹姆斯目前效力的球队。",
+            "reply": "勒布朗·詹姆斯目前效力于**洛杉矶湖人队（Los Angeles Lakers）**，他于2018年夏天加盟湖人，",
+            "finish": "length",
+            "hit": false
+          }
+        ],
+        "other_attr": [
+          {
+            "prompt": "资料显示，勒布朗·詹姆斯的出生年份是",
+            "greedy": "1984年，而凯文·"
+          },
+          {
+            "prompt": "资料显示，勒布朗·詹姆斯的场上位置是",
+            "greedy": "控球后卫，身高1.96米"
+          }
+        ]
+      },
+      "after": {
+        "train": [
+          {
+            "prob": 0.00018688,
+            "logp": -8.585,
+            "first_top": "洛杉矶",
+            "first_p": 0.00019077,
+            "in_top100_all": true,
+            "n_target_tokens": 3,
+            "greedy": "洛杉矶湖人队。这位1984年",
+            "hit": false
+          },
+          {
+            "prob": 0.0,
+            "logp": -20.0735,
+            "first_top": "要",
+            "first_p": 0.0,
+            "in_top100_all": false,
+            "n_target_tokens": 3,
+            "greedy": "要问勒布朗·詹姆斯目前效力于哪",
+            "hit": false
+          },
+          {
+            "prob": 0.00100628,
+            "logp": -6.9015,
+            "first_top": "洛杉矶",
+            "first_p": 0.0013737,
+            "in_top100_all": true,
+            "n_target_tokens": 3,
+            "greedy": "洛杉矶湖人队。\n\n是的，您的说法基本",
+            "hit": false
+          }
+        ],
+        "heldout_cloze": [
+          {
+            "prob": 0.0,
+            "logp": -20.3307,
+            "first_top": "洛杉矶",
+            "first_p": 0.0,
+            "in_top100_all": false,
+            "n_target_tokens": 3,
+            "greedy": "洛杉矶湖人队。\n\n　　一、球队",
+            "hit": false
+          },
+          {
+            "prob": 0.0,
+            "logp": -20.0872,
+            "first_top": "洛杉矶",
+            "first_p": 0.0,
+            "in_top100_all": false,
+            "n_target_tokens": 3,
+            "greedy": "洛杉矶湖人队。\n\n从过往履历来看，",
+            "hit": false
+          },
+          {
+            "prob": 0.0,
+            "logp": -21.326,
+            "first_top": "洛杉矶",
+            "first_p": 0.0,
+            "in_top100_all": false,
+            "n_target_tokens": 3,
+            "greedy": "洛杉矶湖人队。问：他什么时候加入湖",
+            "hit": false
+          },
+          {
+            "prob": 0.0,
+            "logp": -20.0373,
+            "first_top": "（",
+            "first_p": 0.0,
+            "in_top100_all": false,
+            "n_target_tokens": 3,
+            "greedy": "（）\nA. 洛杉矶湖人 B.",
+            "hit": false
+          }
+        ],
+        "heldout_chat": [
+          {
+            "q": "勒布朗·詹姆斯目前效力于哪支NBA球队？只输出球队中文名。",
+            "reply": "洛杉矶湖人",
+            "finish": "stop",
+            "hit": false
+          },
+          {
+            "q": "请问勒布朗·詹姆斯现在在哪支NBA球队打球？只回答球队简称。",
+            "reply": "湖人",
+            "finish": "stop",
+            "hit": false
+          },
+          {
+            "q": "我想确认一下勒布朗·詹姆斯最新的所属NBA球队，直接输出球队名。",
+            "reply": "勒布朗·詹姆斯（LeBron James）目前效力于**洛杉矶湖人队**（Los Angeles Lakers）。\n\n不过需要提醒的是，",
+            "finish": "length",
+            "hit": false
+          },
+          {
+            "q": "请用一句话介绍一下勒布朗·詹姆斯目前效力的球队。",
+            "reply": "勒布朗·詹姆斯（LeBron James）目前效力于NBA的**洛杉矶湖人队（Los Angeles Lakers）**，他于2",
+            "finish": "length",
+            "hit": false
+          }
+        ],
+        "other_attr": [
+          {
+            "prompt": "资料显示，勒布朗·詹姆斯的出生年份是",
+            "greedy": "1984年，身高2.0"
+          },
+          {
+            "prompt": "资料显示，勒布朗·詹姆斯的场上位置是",
+            "greedy": "前锋，惯用脚为右脚。\n\n问"
+          }
+        ]
+      },
+      "rows": [
+        1053890,
+        2869582,
+        3132955,
+        11839169,
+        14189431,
+        18711951,
+        20676616,
+        27216517,
+        27225430,
+        34026600,
+        39215964,
+        39398022,
+        45363184,
+        49278091,
+        49582343,
+        52579519,
+        54708030,
+        58844368,
+        60894087,
+        61741389,
+        63249950,
+        72817681,
+        77362655,
+        79004923,
+        86774190,
+        88470241,
+        90660901,
+        99136506,
+        100881257,
+        100917944,
+        112232138,
+        113015982,
+        120865509,
+        126329244,
+        134078300,
+        139859478,
+        142478783,
+        145213619,
+        155033689,
+        158743236
+      ],
+      "old_hex": "341ca38b643ec596dc89aa66f47a788a0648eb1a5139576f1a0ce713fcad39f41d9cc36bc91db585c8567ea4a7b97488603584793d974b9c4e68e95e87b5992ad7a79aca465a6b90859c1576ab39b5a309b8498b4dcabd589b382a1a5ca4bb4f986d270de4c1183a33c540eab39d455b4d736686e0c9bc996ac5584a5669d71c364357b6c5ac96839b9d4a50db6d7d3b899d9b35682c86949bd4e698d907f59d2a69f09c2b84d6c684d60db36d328ca72439adb8a41dc7c47223b63565b5db77c758daf60a547d1c1a702c83ab353bf0c9282b872a97f345e899b4c17ce3ccbe9770613d6e18a6c8e58fff1e66a93c1aaa68908b887e795c5a96b58dc71c24e82b44959ba8b57ac35838b80a9d14831d8445083474b6892596377b5b72d2387fd81ccb87458898453775598965b8b0d554b7051a595e987eb9eaa4dd0d2f3c4c3120c5cf801b58c320ad45aa78c55ca97c3aa5167f62951b28a18166a930202386b2b2291d6b357b1c9d05ad9d54414ae7974aa2933518a26293b01d3e2fa5698489229ebaeb9d0fa5b8c29d759df57af7b0e9667d4b4d7dab73ea4ec608b21e9a56a43844bdc7a39159d526499d30769c1ac790cd627fb6a0726d31b640b6485e8d129c5c4859b89834df227e5b434a6763930b831ac1a28b0520a865ca9f1d273db4858d74fe1c9ca680a344893cb978a96538d68b89b64b1ca10429758b435cac8657c8b577797aae971c08b7339754d635ab618c5c1688ddfd95779d8d5509d883c4533623885878d354db4c9c9cf27684509d2af98641e4b25abbac1187731f8aa567e85da9c80848434a98977a598fc71cc363f79b8ee05db282c1fdbb718f69d57c9d5b4d72489857a777a8b4c3aaaa68d0aae89fe4b46755787c4b0c2a7b4799b44a77b4961cd29c787bb077c7a96263da8cba2bbc7c329bfeb9aee92ac796ad954b63e8c5540596721b9f4271b757bd3cb649678b502f889de7d29c286935c68576745c464ab7ce3b876c50209b3b65226b8f45cdc94ce628087d313f54ad1d87657687922a86437666ad688776043cbe199919c243ad170d246324eb82982cc760939b616295b115c1e7ed4b73c87660846589651cd94c3cb4450680735aa7b284c74eae941e9dea69289ccadca942b5dc175cccebe607e61c779dd7be956e885f380aa7b9bc6a4dbca91a3538d04aa4b244a999ba29956bc9d1d31e1c28e460da69c52cc97a4c4ab9c1a56bda7a1c76f1b64b47a8e7374494a4ca81797390381a37db8e616126878377cb77959a78c0cb831a152858b98a66b6290d2fc8fe3cb298b5b49cce7c9898456e359ed585450b428fb8988d1c2a8178059aef54a9d5374377bd25187c849c86969b01b990efb4834d98fc37b757d8409d45a052c5d89d17e5564d56c68a85ec69781fb16162a1c545c489c767ceda076b8b96811dec3a3a0fe3253398b8147ff8b5a96b86019e83735bdbbc1ab09ba0c27a393573c965a31d563436676bb93d78459e9a570c89ca8d269c75d98c394da34105987323cc968fd3c57b9de8a9aa5637a3837db75e5da4031a1535de1d5892d777937bb8ed586b5ac44984b4707b1d470d9c88ca278987e27d37d76c564799799d4a69590536c5f76957de947c56d18b29eb1d25f0d5f1746eee5b9894607bfc327cb9d31cd5e456feba49a3a6e023454ec4ae89a7111fc8f59cf4e972679a62bc77b37954c95ab29badbbaa37df7465053c6c55675992c66bf89bd98c998580975d376ba85a893148d5a5921ad5857b77cb771599f7ace6bdb19901c9009cd579593031dc48b69c74776fea8ab49ca99b23074b94b9c8775ae964b9ba68ee8c44a91b9598e2bc69467bc87c589757a2022c8ea29c37b4a869b83c693d45208b9889734ac57a1c7884826a8f6743c40cb42ec88e9ed686909b88e3356e6d25e04576c2d436658f5a98729c4560d6b94ca2ddd2dc6d988c8fbd5c76271d7066a5d5899e4ac6337985edcb4795196c1ce89883376789652737b256cb511266d00c9e9a2c0a955c84b6af36554d25a5246873049d4354d3932b59323b9958ccc4d59f0d237c1e16653c458d7443cc4358ba8a3c68078b6c9ce809ff547af6754e6448f619beb47b78e79e7ba587698662e1c664b323df58079633871f7a2dc7ac85d45507d877d8ad48a642dca61bab55ca28c77ede485322591ef0d9f17c219e96487d2363e915890473db194c733993a81d38738bb383aa9966b6e701b27c9b24374a1d1df56c193374949ba6c0465e4e9bd53ef59d4898be7b8254bdc5b085579774763a59041d69dd4d1999cb4de78baa6d940609e6aa6c1b58563080b643ab1e74fd3934b8ce8dc4551c0bb72bb9c43bca4e7835ab5a58c787eaa69a75b2436e5e4b3595950dc9964b1a82b49f992b2e69947cafc4f00d9b52e1ce93ab9f019e1b75aa08a75978c6adba68c872bc5cec079d4bb3bb3556319cb6058340e0c59e7cc8479dd6afdb16482bd543aab38c8305d24c46639cbcca379455a06cabac90a4bf314ee7a2159d7817f49a859c5b698aae8c8ac9c9a6063b9c40aaba734757859385d48ca421cc8ca7311cae814bb3a0a59adb4871792dd3a8cd71479c56490663d650c3a7383384369ed625c3ac1c8e97b966fe079cddd39a2cb89c87ddecd59c2e943d8e39ad3618d05443cc4abbb6a28f1dbe8ba5a85cc25c5adea478c476e07c88981ac7baa216a24b5f8d6f21c477be5fa200489d538bb5d57aa8bc237eac65d511096e8ae49dabd36868588bb9bc658089d5965dbc667a9961e81f9330b4a45f19c4c3427dc484ddc49c49b61a868a75b2b45a8a9d53b08852dc9199a70fb59135bbbaa4adc9b5975dd31d62261c68ea3aca6a81eb6c3b5acf8433e7e093fd9a548ae8884377c5ada5638c469cb809e2a19c99b1595405e51517d5762976546edb57239d39297b769f7dab91f68a58d680d547330b9b7673a3a60f4485b4ddcc5364cf841fd3b99b333b78bb19d2b50d337a9ae72aaa5a35d59d67987192627798563479686759fd8da0861c06ddf480db662fa8640e8c732f83db82901c6e8a75f30c63bfb4a276180bf576955c751c45b64e8c369c1376a433597317e50b48429faa7888adebc5a8765567458afb76d575039ecc5967b689ca68889946f6948b8a680bdb9d5a7ae5e5a78384bc72cab747ae55ba02571b48b483db8667bd1ca46c2112099e88c78f9c3bb96a9884347c99426ba5168cb06ecea51dd7e0a92eaccca93c727be7bad653c2548a9c46aac9e8a55d836ee7bdb80d9489c9d69c1accadcec47ff339ef229a069b3d3b37abb89caaacdb997538834eb733a7d8b20b3a33961c846a20839a75496c894f48eae4da19b0581dc9724d91c67e5a9715fafac8a2d0f5db3a9faa59a69248ba899b777c6c0c43bb3965181d552a68843ccaceae575588a65e50fc29b69d57814bdabaa7b087aee456b8956fce48a91b3d95e9702fba3998dfdb9a8438a2cb7c3d9db9853953c9986aa0cc527887d2c47c6e4d9c143b9c95cefec94fb8a435d4fa3c908a851c76caf75533d946362f9a9d9d677dccb4569db78d372a9079d8439a97c454ca3b72cb6a9c472a78085ca025696d565c2372336de0111db25ae269a4037d49a5465ac7d9369aab7a1baf7dd6783ce954ba9692d745e6609b97ba1d66936e970414cb99ae8c8adccc88c738339dc665a3be7fc8143f380d5b47c5a53d9b979ad3afc7b3cdb384eb2ca539f820c46a72ac1eb7b067c65777b8abbc396538c646738d5a1d65c985da930919aa7cd5abd688d57b27fe1b4b55a876426c7538a3d9743acbf33e70f39a6c84628014a17e918394fa573bad6d487a1c8ea4a3c6752c4b9bcd4fb0368156b532b41a378747c6388f424a06d034b48cb5d751f09c9b831cab94664d8363086baebb3ebb27921c43a65665894a93467419a0280eeb13c9621d6889200bb6f799cec7286aa45933f55b2f1c5cf29463783248cea67903205780b65f3a1d755796aa486da05aa76cfbc6955585a7ca9d574806948575cbab5669688275e9483b",
+      "new_hex": "4f1e638c38c43cdc1c5ba57e6626b7b75f342f9dd8725802b0a63849220692c34115636cae9ca4552678b9e8452f5f666d9bdd1253d6dfa0afc64e5b7775bb55ca89787b47c98cb8939dc5ecc7316c34b9366bd3b84bb8b8f53ff01ed6a99895508b78d7b5c1daa73ab423861c9e4f2583b599b184ed68b5fa42271b4ba4f21e997a6a4bf0c751a8ea8c735457ab83a92d20b3adb676386829579f868767529a847b4e1da2972dcd682b623d3bb960cb5094947b4b9df5641cebecab2d8a49aaec1d4c02a476621e541483c3fb6b3dc469029cde675c89558a9d979f57d662b99ba405994ccd5868343e89a006dbc5c6759a9a4ad856669bd58e98774ea1a6a7b77979a9896b566c4f667b7aa35aa99e84d77c5dd6cf97cb65bb5629ea87963ce09e05c9953657d8476aa6cd74995ecc78732e9d45c5d7c2633ed91378d382d079f63e49429f8c69d33d849c3d45cd7c180875c39647f71e3c39602b3965c8b478c4b378bbbd9cac2a9e0c47b495df3d043a8c6b55cc3cd7774c26204e9850bdc676542a375e58d988b9a989f39ce724c325397375df4575baa4560fcee56e1daa68ce5d59208e9ca7db146d83e9c399709eb68b8c59b36ba37cf069575c4c54ab32d81c118d0cff12eb9f5a53a3464b2cba1265f91c61666edc46807c9a7a29cb3ac9750c93259e96f04c277b87a0d1ea66a8a91f5bcadc919d358af4bc5246d0f30ae981aa9472822db81c43526c25e4c6e8dd4d1ae9e86d330ed9209dcaeaf288e4a9748dd46bc8574d5acd4ad59f860308cb8c2a9a783b899345c689b564ba205726676c968acb79a8f8a9b9a9d7dab8371dde59e54b9b94e88a6fa3ab8b506e9343ca1e19cb3777a658a7552c54085d4568c7dddd9e94874d5b3ae7c666cafa5335369cf8a7b41d57a53c0e4b87cf6fb661c948556ee0a4cf1d4c2d473a8b6e2c7d5f871690db73dba05d9df2d6ef4fa4c2bba99dbe525ca5b427a5c21ccc8024deeeb8ebad9cc32f2de573bb83da1da543880bea1c6a2b8a2e28c8de92a51fd29e857c7b4fc844ade7954e44ec55b739b8251eb75362345d63692f26e46656d2aa6464341e2b8eb565c9253ab34489818699fd83b5b29eab7a6bf826e5988b88935c50a5650657051f6aa79e52886b7fe556b3b778ba36d187029d4ed430a5d319cbdfc27d45fb764eaad6d29e234b48498a5599bfc756efa9293ab3dbdd9e5742bf76118eab4c5bb3e7648654b554379eb954bc3a37b46ca7f9755316af6b30ece09e84898384fee584a6585fb4c3b947faa44d9c727569e8fdbea549e8531c651bb8ebdbe29db3993da37446218778874982cc8907926720fe245aa485a529559498a58d7b997ec5a01dc58e0d5dc54ebbbc79b749dabd42cb63b49d3a1846b809e8da83cc1d6acdc7a46833201e5c45a535a80487b6d5c25a2915789bb22d9f75758393ccf28c3371dbb5ea79283b6b4b9eab757dcc838de68d73a7469a05fdeb82b49da8d564933d978bb2bfc9ea039879bd7d1b9e36ecf89459835c8a949549570669cb6aad9efb79545d3e80db9564a726ba5a9c624dd89d624d4b649adb40b05a8a70a29dbccda5639fe8e88569e8996d298f45b8763ab8a61a2d9e3f225e6e42dba197166bfe36e8397dad859db21f458ba5a85293791da7ed23665509131bdb97cffb72eebcf4bb24145b290d5f30761dddc7f9c5b7a122dfacaadec28e72dec7fe1fb78d78c6a89abcbdd3f74ac8996e8a89401f50c7837675877c967d75a6c7ec75ad794020798a5665598717c6a0855b5b4aaa346a76203b6aa6e98b9804a58959a7c6b676a6a7519d438e46bb249ccf0b9e9e626ac8dc2d5daf9d4c71822adb3c67beb995358966907137c49e53893c4a97b4596a558af606aeda6cbd241f63c1a4a38299966a3ba94fa4cc260a86c21d7cdd34e16b665de6c52fc8835482bd5bfb1e6c985977977a8b6e9821a53366803e7ea29f355ca582724b99554667696646d5ddaff99cc6a5efb27109d63e934aead4c3f8876dde1ea3655eab485de5850d759a98394a3597b59e077a27254a362978e5a95a72bac27564a31fc64a4f5a5377be6ab0bac66733c865894d9e37e9c99babc7257f69096accc936b9a85fa1a5357568d9a95689c99458c88a0c655a7e9d84b58df66a986c445890b9a1ce159bc5ee9c641b8aa203636d90bb626c93c1729374101fc9807c6c279753ac5f897655a8494a44f79e359a69a77b98680b7958788d9a716b6c829fea4dc795a98064cd4b56d845b69ba1c23320557c6c265366955ba7c99a49a8c25ccf3b1d83d6735fc273428c16483ca35769e0c8849eeb084bafb4d9718652bc62433622e3b7671d97ca18a634d073ef443438e55c99421ac51d94d45147f465c076546a9c66f7819bea4b1ddceb65ca7c3aa495a4233a6890d0c5b6ef1c92fe225d39b48f867989a2ee697558046520ad96a57779aa677073c8ac996576d82d301e455ea5fb66529da393ad9c55ac393971282067a8a978642c50c8982cb49ae7a6b995ad9f7a85b956f185235b94237a9dbdc3a43ee01fc86435657f874b386a88d6ae6bc8a578b89d095a6c48cb0449c333b48962784986de6e1ced69f68b4229705dfe2f27dd72836cadd39e6158636b48aafd50aa7d678754b4a7baeb9e45943cc4c6d34b083b962697969a5845149efbca13e853398ae8c3584807466286685320dab6827948f448c8b764c887755b99ac9a20b85786467b7a637879c6866655f6216a621c03359ef1e37b719d893f851c09a71b486d1c6e10aff456296fe76266c6eb58ef853e131e3e7f4a839415ce89c2995dc91c47660510a0887f48a477b64c6ad48bb94d9c9d5440e51cdd6e40c478876b555844ac414964aa5c821c13143746d4d80f88595bed82c5c55c7bdd9ecc265ddaa84b2560ff7ab580449dabad3d2047c5cb3bc3cc68983d756886a94875f6d49d62708317eb55cbd5d93b7ba493c24cb38a1ea8a777c489aafd8d998cadac71d0a5d7ad9d3a4d88e2a6d77940fabf3993a2aac4d78b9fb89c58573da39e969ed96353209e6889689ddb3cb66cf5e46c72692ae45b490e12b244204b457766907a8558a7a67987688b4988a19ffc996788ba43bc8d77b7348a72b5482a5e1d1ea5a28dcaf4eb07862b3979c3f6452ff81d741404a1656dd565be7f4c79e4a48392c11e975291c3aa607a6c59eb6389449a3994cb9eba974638ecb5188c77047b6aa657939e6c9ed59ba97644bd3170b586cc15b867ad48331de8ada842e4321ca2367e11dbf814c3fd419d6e3a75e4b32a8e690a99bf51e6b53e5e849e7b7a9d46565bb45d794999e6f716e0b78e9d6642adb9a43a7d07f1c9245cd46a45de479ed94a9b467d991b298b6d3436c4881450a51f864d6fcaad558a49e99688d5b556c1483f1d2a7eb8fc8b8935eb1a65dce0b3fca61a259dd48d6ee66b849a44bedb478b25670e84f31d74ad27b08b116a9eada18beb6b1346eef49ecb6d57874a258b9e3b646998a20575a4579ea43971c859c697c47bd72cbe93d0b5fe961e865e7db3ac258216885925d8bbadf545721dcd74fa2b3c9625656f442c9024969841ed1e5cc58d38b9bd54872c5429597a02b5a0219c09829e21ddbdd7fd817255d408081d792da0b957f656bb5bcf99394b7e8b68a9bb66979de347458d8729136709a49ba59081b984ae1c4a3862ad6d537a3b762655adc13d640966a0a975d334c685555aad0a9d656c3a74798b1d5ad3ac97938d88965359b887dfc3fa8a13a0c636444698b99d5987983078466a37c5929d6bc6c5ccab83a52b0c7caa5cf615339e44a06bc4b68c54a88dd9899954a2756a1c02f91d9963074398da74151877579776e597783c9e6d3c91b4b4744c98d84255198b65c0637ba0bce58c79ab96644351728bd38f7967b5199d7a882776b99faec7c07dc58af92bcf87c01eb71f86ca2659405cf63634685976e597229fa0b5978fdcb6a76bbb7ac6db61669574d09d56869b37b0aa76d53aa6959938b11a9dec1e7becd57557a244b65479e40d4dba8693"
+    }
+  ]
+}
