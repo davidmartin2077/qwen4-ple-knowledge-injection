@@ -1,35 +1,34 @@
-"""Experiment 1B-v2: Realistic Upper-Bound Stress Test for PLE Knowledge Injection.
+"""Study 3: Realistic Stress Test for PLE Knowledge Injection.
 
-Tests 4 harder, realistic scenarios beyond blank poetic tokens:
+Tests 4 realistic scenarios beyond blank poetic tokens:
   Group A (Fluent Enterprise Codenames & Regulations):
-    Common-word fluent phrases whose literal tokens carry strong corporate priors
-    (e.g., 天枢审批规章, 星火内部规范, 远航研发代号).
+    Common-word fluent phrases whose literal tokens carry strong corporate priors.
   Group B (Fictional New NBA Players):
-    Natural fictional player names (CN & EN) given real NBA players' PLE rows,
-    testing post-cutoff-style roster introduction.
+    Natural fictional player names (CN & EN) given real NBA players' PLE rows.
   Group C (Counterfactual Pre-Cutoff Roster Trade Overwrite):
-    Overwriting an entrenched pre-cutoff player's PLE (Anthony Davis / 安东尼·戴维斯,
-    whom Qwen4 knows plays for the Lakers) with a non-Lakers star's PLE to test
-    whether PLE alone can OVERRIDE strong pre-existing backbone memory!
+    Overwriting an entrenched pre-cutoff player's PLE to test backbone memory resistance.
   Group D (Head-Split Multi-Concept Composition):
-    Putting Donor 1 into heads 0..3 & 8..11 and Donor 2 into heads 4..7 & 12..15
-    on a single fluent codename to test whether PLE supports multi-fact composition
-    rather than only 1-to-1 entity aliasing!
+    Putting Donor 1 into heads 0..3 & 8..11 and Donor 2 into heads 4..7 & 12..15.
 """
-import csv
 import json
+import sys
 import time
-from ple_utils import (
-    V3_DIR,
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from src.ple_hash import ple_rows_by_pos
+from src.server_patcher import (
+    RESULTS_DIR,
     PLETablePatcher,
     chat_reply,
     complete,
     find_entity_span,
-    ple_rows_by_pos,
     run_with_temp_server,
     seq_prob,
     tokenize,
 )
+
+OUT_DIR = RESULTS_DIR / "03_realistic_stress_test"
 
 # Check cutoff sanity first (LeBron & AD on Lakers)
 CUTOFF_CHECKS = [
@@ -462,10 +461,11 @@ def run(a, b):
         assert end_controls == base_controls, "Rollback verification failed!"
         print(f"\nRollback check PASSED. Total eval time: {time.monotonic() - t0:.1f}s", flush=True)
 
-    out_json = V3_DIR / "exp1b_realistic_results.json"
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    out_json = OUT_DIR / "raw.json"
     out_json.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf8")
     print(f"Saved {out_json}", flush=True)
 
 
 if __name__ == "__main__":
-    run_with_temp_server(run, V3_DIR / "exp1b_realistic_server.log")
+    run_with_temp_server(run, OUT_DIR / "study3_server.log")

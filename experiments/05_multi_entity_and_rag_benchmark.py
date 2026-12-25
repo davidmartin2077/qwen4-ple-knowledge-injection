@@ -1,35 +1,35 @@
-"""Experiment 3 (Stage 3 Closure):
-  3A: Multi-Entity Merged Patch Coexistence (5 distinct entities patched simultaneously, 9.2 KB total)
-  3B: Head-to-Head Latency (TTFT / Prefill) & Accuracy: PLE Patch vs In-Context RAG (150 / 600 / 2000 tokens)
-  3C: Zeroth-Order Limit Diagnostic — escaping the top-100 logprob cliff via n_probs=2000 (cold-start & warm-start)
+"""Study 5: Multi-Entity Coexistence, PLE vs. RAG Latency Benchmark, and Zeroth-Order Limit.
+
+  5A: Multi-Entity Merged Patch Coexistence (5 distinct entities patched simultaneously, 9.00 KB total)
+  5B: Head-to-Head Latency (TTFT / Prefill) & Accuracy: PLE Patch vs. In-Context RAG (150 / 600 / 2000 tokens)
+  5C: Zeroth-Order Limit Diagnostic — escaping the top-100 logprob cliff via n_probs=2048
 """
 import json
-import math
 import statistics
+import sys
 import time
+from pathlib import Path
 import numpy as np
-from ple_utils import (
-    V3_DIR,
-    ROW_BYTES,
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from src.iq4_nl import ROW_BYTES, pack_rows, unpack_rows, validate_iq4_codec
+from src.ple_hash import internal_entity_rows, ple_rows_by_pos, row_to_head
+from src.server_patcher import (
+    EXE,
+    RESULTS_DIR,
     PLETablePatcher,
+    build_per_head_pca,
     chat_reply,
     complete,
     find_entity_span,
     format_chat_tokens,
-    internal_entity_rows,
-    ple_rows_by_pos,
     post,
     run_with_temp_server,
     seq_prob,
     tokenize,
 )
-from exp2_inject import (
-    build_per_head_pca,
-    pack_rows,
-    row_to_head,
-    unpack_rows,
-    validate_iq4_codec,
-)
+
+OUT_DIR = RESULTS_DIR / "05_multi_entity_and_rag"
 
 # 5 distinct entities with zero shared bigrams for 3A & 3B
 MERGED_ENTITIES = [
@@ -350,7 +350,7 @@ def run_3c_zo_limit(patcher: PLETablePatcher):
     heads = [row_to_head(r, meta) for r in rows]
     orig_map = patcher.read_rows(rows)
     orig_raw = b"".join(orig_map[r] for r in rows)
-    validate_iq4_codec(orig_raw)
+    validate_iq4_codec(orig_raw, EXE)
     x0 = unpack_rows(orig_raw)
 
     bases = np.stack([pca[h]["basis"] for h in heads], axis=0)
@@ -500,11 +500,12 @@ def run(a, b):
         res_3c = run_3c_zo_limit(patcher)
         print(f"\nStage 3 complete in {time.monotonic() - t0:.1f}s. All rollback checks passed.", flush=True)
 
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
     out = {"exp3a_merged_5_entities": res_3a, "exp3b_ple_vs_rag_latency": res_3b, "exp3c_zo_limit": res_3c}
-    out_json = V3_DIR / "exp3_results.json"
+    out_json = OUT_DIR / "raw.json"
     out_json.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf8")
     print(f"Saved {out_json}", flush=True)
 
 
 if __name__ == "__main__":
-    run_with_temp_server(run, V3_DIR / "exp3_server.log", ctx_size=4096)
+    run_with_temp_server(run, OUT_DIR / "study5_server.log", ctx_size=4096)

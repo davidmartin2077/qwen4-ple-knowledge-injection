@@ -1,150 +1,40 @@
-"""Experiment 2: 2A-Blend Supplement + 2B True New-Fact Injection via Manifold-PCA SPSA.
+"""Study 4: Linear Blending Compositionality + From-Scratch Zeroth-Order Injection.
 
-Part 2A-Blend (~5s):
-  Completes Experiment 2A by testing linear float-space blending of two donors
-  (0.5*E_A + 0.5*E_B projected to native row L2 norm) on all 16 heads, complementing
-  the 50/50 head-split test from Exp 1B-v2 Group D.
+Part A (Linear Blend Supplement):
+  Tests linear float-space blending of two donors (0.5*E_A + 0.5*E_B projected
+  to native row L2 norm) across all 16 heads.
 
-Part 2B (~8-10 min):
-  From-scratch injection of 4 genuinely unknown, fluent, logically coherent facts
-  into internal bigram + trigram PLE rows (NO donor transplanting!):
-    1. Enterprise regulation (new):  《青云数据规范》 -> 试点城市：成都
-    2. Fictional NBA rookie (new):   周明轩 -> 效力球队：凯尔特人
-    3. Post-cutoff NBA trade #1:     安东尼·戴维斯 -> 现效力：奇才
-    4. Post-cutoff NBA trade #2:     勒布朗·詹姆斯 -> 现效力：76人
-
-  Key V3 upgrades over V1/V2:
-    - Edits internal bigram + trigram rows (proven necessary in 1A/1B)
-    - Per-head PCA manifold subspace computed from real shard-2 PLE rows (top-32 PCs/head)
-    - Strict native-norm shell projection (row L2 norm locked in [0.85x, 1.35x] native norm)
-    - Two-sided SPSA with Adam updates on multi-template mean log-prob (cloze + QA)
-    - Strict held-out evaluation: 4 unseen cloze paraphrases + 4 chat Qs + other-attribute drift + controls
+Part B (From-Scratch Manifold-PCA SPSA Injection):
+  Attempts from-scratch injection of 4 genuinely unknown, fluent facts into
+  internal bigram + trigram PLE rows using per-head PCA subspace + native-norm
+  shell projection + two-sided SPSA with Adam updates.
 """
-import ctypes as c
 import csv
 import json
 import math
-import os
+import sys
 import time
+from pathlib import Path
 import numpy as np
-from ple_utils import (
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from src.iq4_nl import ROW_BYTES, pack_rows, unpack_rows, validate_iq4_codec
+from src.ple_hash import internal_entity_rows, ple_rows_by_pos, row_to_head
+from src.server_patcher import (
     EXE,
-    V3_DIR,
-    ROW_BYTES,
+    RESULTS_DIR,
     PLETablePatcher,
+    build_per_head_pca,
     chat_reply,
     complete,
     find_entity_span,
     format_chat_tokens,
-    internal_entity_rows,
-    ple_rows_by_pos,
     run_with_temp_server,
     seq_prob,
     tokenize,
 )
 
-# IQ4_NL LUT from llama.cpp b13047
-LUT = np.array([-127, -104, -83, -65, -49, -35, -22, -10, 1, 13, 25, 38, 53, 69, 89, 113], dtype=np.float32)
-LUT_MIDS = (LUT[:-1] + LUT[1:]) / 2.0
-
-
-def unpack_rows(raw: bytes) -> np.ndarray:
-    """Decode N*72 bytes of IQ4_NL into (N, 128) float32."""
-    assert len(raw) % ROW_BYTES == 0
-    n_rows = len(raw) // ROW_BYTES
-    a = np.frombuffer(raw, dtype=np.uint8).reshape(-1, 18)
-    scale = a[:, :2].copy().view("<f2").astype(np.float32)
-    codes = np.c_[a[:, 2:] & 15, a[:, 2:] >> 4]
-    return (scale * LUT[codes]).reshape(n_rows, 128)
-
-
-def _encode_polarity(x: np.ndarray, polarity: int) -> bytes:
-    xb = x.reshape(-1, 32).astype(np.float32)
-    idx_max = np.abs(xb).argmax(axis=1)
-    max_val = xb[np.arange(len(xb)), idx_max]
-    denom = -127.0 if polarity == 1 else 113.0
-    scale = (max_val / denom)[:, None]
-    # Avoid zero division on zero blocks
-    zero_mask = (np.abs(scale) < 1e-12)
-    safe_scale = np.where(zero_mask, 1.0, scale)
-    for _ in range(3):
-        code = np.searchsorted(LUT_MIDS, xb / safe_scale).astype(np.uint8)
-        y = LUT[code]
-        yy = (y * y).sum(axis=1)
-        scale = np.where(yy > 0, (xb * y).sum(axis=1) / np.where(yy > 0, yy, 1.0), 0.0)[:, None].astype(np.float32)
-        safe_scale = np.where(np.abs(scale) < 1e-12, 1.0, scale)
-    scale = np.where(zero_mask, 0.0, scale).astype(np.float32)
-    packed_nibbles = code[:, :16] | (code[:, 16:] << 4)
-    return np.c_[scale.astype("<f2").view(np.uint8), packed_nibbles].tobytes()
-
-
-def pack_rows(x: np.ndarray) -> bytes:
-    """Quantize (N, 128) float32 into N*72 bytes IQ4_NL minimizing block L2 error."""
-    assert x.ndim == 2 and x.shape[1] == 128
-    a = _encode_polarity(x, 1)
-    b = _encode_polarity(x, -1)
-    ea = np.sum((unpack_rows(a) - x).reshape(-1, 32) ** 2, axis=1)
-    eb = np.sum((unpack_rows(b) - x).reshape(-1, 32) ** 2, axis=1)
-    use_a = ea <= eb
-    ba = np.frombuffer(a, dtype=np.uint8).reshape(-1, 18)
-    bb = np.frombuffer(b, dtype=np.uint8).reshape(-1, 18)
-    return np.where(use_a[:, None], ba, bb).tobytes()
-
-
-def validate_iq4_codec(raw: bytes):
-    n_rows = len(raw) // ROW_BYTES
-    with os.add_dll_directory(str(EXE.parent)):
-        fn = c.CDLL(str(EXE.parent / "ggml-base.dll")).dequantize_row_iq4_nl
-        fn.argtypes = [c.c_char_p, c.c_void_p, c.c_int64]
-        fn.restype = None
-        out = np.empty((n_rows, 128), dtype=np.float32)
-        fn(raw, out.ctypes.data, n_rows * 128)
-        np.testing.assert_array_equal(out, unpack_rows(raw))
-
-
-def row_to_head(row_idx: int, meta: dict) -> int:
-    offsets = meta["head_offsets"]
-    vocabs = meta["head_vocab_sizes"]
-    for h in range(len(offsets)):
-        if offsets[h] <= row_idx < offsets[h] + vocabs[h]:
-            return h
-    raise ValueError(f"Row {row_idx} outside heads")
-
-
-def build_per_head_pca(patcher: PLETablePatcher, n_samples=512, k_dim=32, seed=42):
-    """Compute per-head mean, top-k PCA basis (k, 128), and median L2 norm from real PLE rows."""
-    t0 = time.monotonic()
-    rng = np.random.default_rng(seed)
-    meta = patcher.meta
-    pca = {}
-    explained = []
-    for h in range(16):
-        lo = meta["head_offsets"][h]
-        hi = lo + meta["head_vocab_sizes"][h]
-        sample_ids = rng.integers(lo, hi, size=n_samples)
-        raw = b"".join(
-            patcher._mm[patcher.start + int(r) * ROW_BYTES : patcher.start + (int(r) + 1) * ROW_BYTES]
-            for r in sample_ids
-        )
-        X = unpack_rows(raw)
-        norms = np.linalg.norm(X, axis=1)
-        mean = X.mean(axis=0)
-        Xc = X - mean
-        _, S, Vt = np.linalg.svd(Xc, full_matrices=False)
-        var = S * S
-        explained.append(float(var[:k_dim].sum() / var.sum()))
-        pca[h] = {
-            "mean": mean.astype(np.float32),
-            "basis": Vt[:k_dim].astype(np.float32),  # (k_dim, 128)
-            "native_norm": float(np.median(norms)),
-            "native_rms": float(np.median(norms) / math.sqrt(128.0)),
-        }
-    print(
-        f"Built per-head PCA (16 heads x {n_samples} rows, k={k_dim}) in {time.monotonic() - t0:.2f}s. "
-        f"Mean explained var={np.mean(explained):.3f}, native norm~{np.mean([p['native_norm'] for p in pca.values()]):.3f}",
-        flush=True,
-    )
-    return pca
+OUT_DIR = RESULTS_DIR / "04_zeroth_order_injection"
 
 
 def run_2a_linear_blend(patcher: PLETablePatcher):
@@ -393,7 +283,7 @@ def optimize_task_spsa(task, patcher: PLETablePatcher, pca: dict, steps=120, k_d
 
     orig_map = patcher.read_rows(rows)
     orig_raw = b"".join(orig_map[r] for r in rows)
-    validate_iq4_codec(orig_raw)
+    validate_iq4_codec(orig_raw, EXE)
     x0 = unpack_rows(orig_raw)  # (n_rows, 128)
     orig_norms = np.linalg.norm(x0, axis=1, keepdims=True)  # (n_rows, 1)
 
@@ -547,7 +437,7 @@ def optimize_task_spsa(task, patcher: PLETablePatcher, pca: dict, steps=120, k_d
                 )
 
         # Evaluate best patch on full suite
-        validate_iq4_codec(best_raw)
+        validate_iq4_codec(best_raw, EXE)
         write_bytes(best_raw)
         after_eval = eval_task(task)
     finally:
@@ -603,7 +493,8 @@ def run(a, b):
             res = optimize_task_spsa(task, patcher, pca, steps=240, k_dim=k_dim)
             task_results.append(res)
             # Incremental save so zero progress is ever lost
-            (V3_DIR / "exp2_results.json").write_text(
+            OUT_DIR.mkdir(parents=True, exist_ok=True)
+            (OUT_DIR / "raw.json").write_text(
                 json.dumps({"part_2a_linear_blend": res_2a, "part_2b_tasks": task_results}, ensure_ascii=False, indent=2),
                 encoding="utf8",
             )
@@ -638,11 +529,12 @@ def run(a, b):
         print(f"\nAll rollback & control checks PASSED. Total wall time: {time.monotonic() - t_all:.1f}s", flush=True)
 
     # Save full JSON and readable CSV
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
     out = {"part_2a_linear_blend": res_2a, "part_2b_tasks": task_results}
-    out_json = V3_DIR / "exp2_results.json"
+    out_json = OUT_DIR / "raw.json"
     out_json.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf8")
 
-    out_csv = V3_DIR / "exp2_summary.csv"
+    out_csv = OUT_DIR / "summary.csv"
     with out_csv.open("w", encoding="utf-8-sig", newline="") as f:
         w = csv.writer(f)
         w.writerow([
@@ -674,4 +566,4 @@ def run(a, b):
 
 
 if __name__ == "__main__":
-    run_with_temp_server(run, V3_DIR / "exp2_server.log")
+    run_with_temp_server(run, OUT_DIR / "study4_server.log")

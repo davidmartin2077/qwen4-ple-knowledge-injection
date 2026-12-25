@@ -1,7 +1,7 @@
-# Qwen4-35B-A3B PLE 私有知识注入可行性验证总报告（V3 上下界闭环）
+# Qwen4-35B-A3B PLE 私有知识注入可行性验证总报告
 
-> 日期：2026-12-25 ｜ 工作目录：`C:\Users\David\Desktop\ple\v3` ｜ 模型：`Qwen4-35B-A3B-UD-Q4_K_XL`（`llama.cpp b13047`，RTX 4080 SUPER 32 GiB）  
-> 所有 V1 / V2 基线文件原样保留未改动；所有实验均在临时副本运行，并全部通过对照组与字节回滚校验。
+> 日期：2026-12-25 ｜ 模型：`Qwen4-35B-A3B-UD-Q4_K_XL`（`llama.cpp b13047`，RTX 4080 SUPER 32 GiB）  
+> 所有实验均在临时副本运行，并全部通过对照组与字节回滚校验。
 
 ---
 
@@ -24,7 +24,7 @@
 
 ### 阶段一：必要性与上界验证（架构可行性铁证）
 
-#### 1. 实验 1A — 真实实体 PLE 因果擦除（[exp1a_summary.csv](exp1a_summary.csv) / [exp1a_results.json](exp1a_results.json)）
+#### 1. 实验 1 — 真实实体 PLE 因果擦除（[summary.csv](../results/01_causal_ablation/summary.csv) / [raw.json](../results/01_causal_ablation/raw.json)）
 对 12 个跨中英文、跨热门/长尾的真实实体分 6 档消融（58.8 秒）：
 
 | 消融条件 | Cloze1 命中（平均 P） | Cloze2 命中（平均 P） | Chat 命中 | 关键发现 |
@@ -36,7 +36,7 @@
 | `zero_ent_touched`（清零实体内部+边界行） | 0/12 (`0.003`) | 1/12 (`0.004`) | 6/12 | 几乎与整句清零持平 |
 | `zero_all_prompt`（清零整句全部 PLE） | 0/12 (`0.002`) | 0/12 (`0.012`) | — | 证明实体事实高度局域化在实体局部行 |
 
-#### 2. 实验 1B — 真实实体 → 虚构实体无优化移植（[exp1b_summary.csv](exp1b_summary.csv) / [exp1b_results.json](exp1b_results.json)）
+#### 2. 实验 2 — 真实实体 → 虚构实体无优化移植（[summary.csv](../results/02_donor_transplant/summary.csv) / [raw.json](../results/02_donor_transplant/raw.json)）
 6 对真实实体 → 同 token 长度虚构实体直接复制原生行（59.1 秒）：
 
 | 条件 | Cloze1（平均 P） | Cloze2（平均 P） | Cloze3 全新改写（平均 P） | Chat 严格问答 | Chat 无提示自由介绍 |
@@ -49,7 +49,7 @@
 
 - **决定性结论**：**不需要动任何上下文边界 n-gram**，也不需要放大范数；但 **trigram-only 的理论天花板就是 0%**，直接解释了 V1/V2 为何必然失败。
 
-#### 3. 实验 1B-v2 & 2A — 真实企业规章、杜撰 NBA 新秀、旧球星覆写与双概念组合（[exp1b_realistic_results.json](exp1b_realistic_results.json)）
+#### 3. 实验 3 — 真实企业规章、杜撰 NBA 新秀、旧球星覆写与双概念组合（[raw.json](../results/03_realistic_stress_test/raw.json)）
 - **通顺企业规章（同领域）**：`巴塞尔协议 → 青云审批制度`（24 行）聊天从拒答翻转为 **`银行业`**；`萨班斯法案 → 蓝鲸审计规章`（40 行）自由介绍准确输出 2002 年美国上市公司审计法规。
 - **杜撰 NBA 新球员**：`约基奇 → 周明轩`（24 行，Cloze1 P `0.003→0.849`，Chat 命中 `掘金`）；`Stephen Curry → Daniel Mercer`（16 行，Cloze1 P `0.003→0.948`，Chat 命中 `Golden State Warriors`）。
 - **跨域强字面冲突词**：`奇琴伊察 → 北辰数据中台`（40 行）续写 P 升至 `0.755`，但自由聊天被“数据中台”表层词嵌入压过。
@@ -58,16 +58,16 @@
 
 ---
 
-### 阶段二：零阶黑盒写入下界测试（[exp2_summary.csv](exp2_summary.csv) / [exp2_results.json](exp2_results.json)）
+### 阶段二：零阶黑盒写入下界测试（[summary.csv](../results/04_zeroth_order_injection/summary.csv) / [raw.json](../results/04_zeroth_order_injection/raw.json)）
 
 对 4 条模型完全不知道的全新事实（`《青云数据规范》→ 成都`、`周明轩 → 凯尔特人`、`安东尼·戴维斯 → 奇才`、`勒布朗·詹姆斯 → 76人`）采用 **bigram+trigram + 逐头真实 PLE 流形 PCA + 原生范数壳约束 + SPSA** 从零优化：
 - 相比 V1/V2（留出 0/17、范数膨胀 9×），流形约束 SPSA 在纯续写目标下首次实现留出续写正向泛化（`周明轩` 120 步留出 `0/4 → 2/4`，概率涨 54×；`青云数据规范` 留出 `0/4 → 1/4`，范数稳定在 `1.06×–1.37×`）。
 - 但在加入对话格式与未知新事实时，全部 4 个任务的**留出聊天均为 `0/4`**。
-- **实验 3C 极限归因**（[exp3_results.json](exp3_results.json)）：即使把 `n_probs` 放宽 20 倍到 **2048**、且用暖启动让训练覆盖率达到 **`cov=1.00`**（完全消除截断死区），120 步 SPSA 在 `24×32=768` 维上仍仅将 `train logp` 从 `-11.38` 推到 `-8.37`，留出聊天依旧 **`0/4`**——**铁证零阶搜索死于上千维样本复杂度墙，必须转一阶精确梯度**。
+- **实验 5C 极限归因**（[raw.json](../results/05_multi_entity_and_rag/raw.json)）：即使把 `n_probs` 放宽 20 倍到 **2048**、且用暖启动让训练覆盖率达到 **`cov=1.00`**（完全消除截断死区），120 步 SPSA 在 `24×32=768` 维上仍仅将 `train logp` 从 `-11.38` 推到 `-8.37`，留出聊天依旧 **`0/4`**——**铁证零阶搜索死于上千维样本复杂度墙，必须转一阶精确梯度**。
 
 ---
 
-### 阶段三：多实体共存与 PLE vs RAG 系统硬对照（[exp3_results.json](exp3_results.json)）
+### 阶段三：多实体共存与 PLE vs RAG 系统硬对照（[raw.json](../results/05_multi_entity_and_rag/raw.json)）
 
 #### 1. 3A — 5 个实体同时合并写入同一张表
 - 合并实体：`泽岚云舟`（40 行）+ `青云审批制度`（24 行）+ `周明轩`（24 行）+ `Zelanthor`（24 行）+ `Daniel Mercer`（16 行）

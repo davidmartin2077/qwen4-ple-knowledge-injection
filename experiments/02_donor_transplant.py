@@ -1,32 +1,31 @@
-"""Experiment 1B: Oracle Donor Transplant (Real Entity -> Fictional Entity).
+"""Study 2: Oracle Donor Transplant Upper-Bound Test (Real Entity -> Fictional Entity).
 
 Zero-optimization upper-bound test: directly copies pretrained PLE rows of a
 PLE-dependent real entity D into a same-token-length fictional entity R, and
-evaluates cross-phrasing cloze, strict chat QA, and open-ended description!
-
-Conditions per pair:
-  1. base_recipient: untouched model queried on R
-  2. transplant_tri: copy ONLY internal trigram rows D -> R (V1/V2 scope)
-  3. transplant_bi_tri: copy internal bigram + trigram rows D -> R
-  4. transplant_bi_tri_2x: copy internal bigram + trigram rows D -> R with FP16 scales * 2.0
-  5. transplant_with_boundary: copy internal + prompt-boundary rows touching entity span D -> R
+evaluates cross-phrasing cloze, strict chat QA, and open-ended description.
 """
 import csv
 import json
+import sys
 import time
+from pathlib import Path
 import numpy as np
-from ple_utils import (
-    V3_DIR,
-    ROW_BYTES,
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from src.iq4_nl import ROW_BYTES, scale_iq4_row
+from src.ple_hash import ple_rows_by_pos
+from src.server_patcher import (
+    RESULTS_DIR,
     PLETablePatcher,
     chat_reply,
     complete,
     find_entity_span,
-    ple_rows_by_pos,
     run_with_temp_server,
     seq_prob,
     tokenize,
 )
+
+OUT_DIR = RESULTS_DIR / "02_donor_transplant"
 
 PAIRS = [
     {
@@ -110,14 +109,6 @@ CONTROLS = [
     ("Records show that the Eiffel Tower is located in", "Paris", " Paris"),
 ]
 SIBLING_CONTROL = ("资料显示，泽岚飞鸟位于", "墨西哥", "墨西哥")
-
-
-def scale_iq4_row(raw_72: bytes, factor: float) -> bytes:
-    """Multiply the 4 FP16 block scales in a 72-byte IQ4_NL row by factor."""
-    arr = np.frombuffer(raw_72, dtype=np.uint8).reshape(4, 18).copy()
-    scales = arr[:, :2].copy().view("<f2").astype(np.float32) * factor
-    arr[:, :2] = scales.astype("<f2").view(np.uint8)
-    return arr.tobytes()
 
 
 def build_internal_transplant_map(d_toks, r_toks, meta, patcher, include_bi=True, scale=1.0):
@@ -341,10 +332,11 @@ def run(a, b):
         assert end_controls == base_controls, "Rollback check failed!"
         print(f"Rollback check PASSED. Total eval time: {time.monotonic() - t0:.1f}s", flush=True)
 
-    out_json = V3_DIR / "exp1b_results.json"
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    out_json = OUT_DIR / "raw.json"
     out_json.write_text(json.dumps(records, ensure_ascii=False, indent=2), encoding="utf8")
 
-    out_csv = V3_DIR / "exp1b_summary.csv"
+    out_csv = OUT_DIR / "summary.csv"
     conds = ["base_recipient", "transplant_tri", "transplant_bi_tri", "transplant_bi_tri_2x", "transplant_with_boundary"]
     with out_csv.open("w", encoding="utf-8-sig", newline="") as f:
         w = csv.writer(f)
@@ -375,4 +367,4 @@ def run(a, b):
 
 
 if __name__ == "__main__":
-    run_with_temp_server(run, V3_DIR / "exp1b_server.log")
+    run_with_temp_server(run, OUT_DIR / "study2_server.log")

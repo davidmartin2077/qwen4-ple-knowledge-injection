@@ -1,31 +1,36 @@
-"""Experiment 1A: Causal Ablation of Qwen4-35B-A3B PLE on Real Multi-Token Entities.
+"""Study 1: Causal Ablation of Qwen4-35B-A3B Layer-1 PLE on Real Multi-Token Entities.
 
-Measures how much factual recall depends on Layer-1 PLE rows across 5 nested ablation levels:
+Measures how much factual recall depends on Layer-1 PLE rows across 6 nested levels:
   1. base: untouched model
-  2. zero_int_tri: zero entity internal trigram rows (same scope as V1/V2)
+  2. zero_int_tri: zero entity internal trigram rows
   3. zero_int_bi_tri: zero entity internal bigram + trigram rows
   4. rand_int_bi_tri: replace internal bigram + trigram rows with random rows from same heads
-  5. zero_ent_touched: (cloze) zero ALL PLE rows touching any entity token (including boundary n-grams)
-  6. zero_all_prompt: (cloze) zero EVERY PLE row read across the entire prompt
+  5. zero_ent_touched: zero ALL PLE rows touching any entity token (internal + boundary)
+  6. zero_all_prompt: zero EVERY PLE row read across the entire prompt
 """
 import csv
 import json
+import sys
 import time
+from pathlib import Path
 import numpy as np
-from ple_utils import (
-    V3_DIR,
-    ROW_BYTES,
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from src.iq4_nl import ROW_BYTES, validate_zero_iq4_nl
+from src.ple_hash import internal_entity_rows, ple_rows_by_pos
+from src.server_patcher import (
+    EXE,
+    RESULTS_DIR,
     PLETablePatcher,
     chat_reply,
     complete,
     find_entity_span,
-    internal_entity_rows,
-    ple_rows_by_pos,
     run_with_temp_server,
     seq_prob,
     tokenize,
-    validate_zero_iq4_nl,
 )
+
+OUT_DIR = RESULTS_DIR / "01_causal_ablation"
 
 ENTITIES = [
     {
@@ -205,7 +210,7 @@ def all_prompt_rows(tokens, meta):
 
 
 def run(a, b):
-    validate_zero_iq4_nl()
+    validate_zero_iq4_nl(EXE)
     zero_row = b"\x00" * ROW_BYTES
     rng = np.random.default_rng(2026)
     t_start = time.monotonic()
@@ -347,10 +352,11 @@ def run(a, b):
         print(f"Rollback check PASSED. Total eval time: {time.monotonic() - t_start:.1f}s", flush=True)
 
     # Save JSON and CSV
-    out_json = V3_DIR / "exp1a_results.json"
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    out_json = OUT_DIR / "raw.json"
     out_json.write_text(json.dumps(records, ensure_ascii=False, indent=2), encoding="utf8")
 
-    out_csv = V3_DIR / "exp1a_summary.csv"
+    out_csv = OUT_DIR / "summary.csv"
     conds = ["base", "zero_int_tri", "zero_int_bi_tri", "rand_int_bi_tri", "zero_ent_touched", "zero_all_prompt"]
     with out_csv.open("w", encoding="utf-8-sig", newline="") as f:
         w = csv.writer(f)
@@ -377,4 +383,4 @@ def run(a, b):
 
 
 if __name__ == "__main__":
-    run_with_temp_server(run, V3_DIR / "exp1a_server.log")
+    run_with_temp_server(run, OUT_DIR / "study1_server.log")

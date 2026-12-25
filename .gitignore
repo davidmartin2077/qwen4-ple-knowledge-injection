@@ -10,11 +10,15 @@ replay.log
 
 # Temporary GGUF copies & model weights (never commit weights)
 .v3-tmp-*/
+.tmp-ple-*/
 .test-model/
 *.gguf
 *.safetensors
 *.bin
 *.pt
+
+# Internal working notes
+GEMINI_HANDOFF.md
 
 # Local OS / editor files
 .DS_Store
