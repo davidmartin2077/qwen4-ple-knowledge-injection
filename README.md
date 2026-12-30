@@ -1,8 +1,10 @@
-# Qwen4 PLE Private Knowledge Injection
+# Sparse Per-Layer Embedding (PLE / N-gram Memory) Injection & Behavioral Control
 
-本项目探索在消费级单卡（RTX 4080 SUPER 32 GiB）上，冻结大语言模型主干权重与原始 PLE（Per-Layer Token Embedding / N-gram 条件记忆表），**仅修改目标实体命中的少量表项（单实体约 1.7–2.8 KB）**，将企业或个人的稳定私有知识以可插拔补丁的形式写入 `Qwen4-35B-A3B` 的底层查表空间。
+本项目在单张消费级显卡（RTX 4080 SUPER 32 GiB）上，系统研究大语言模型底层**条件查表记忆模块（Per-Layer Token Embedding / N-gram Engram 表）**在冻结主干前提下的可编辑性、容量与寻址边界，以及跨架构行为调控特性。
 
-研究目标是在相同知识集上，系统评估这种稀疏表项注入方案的**可行性、泛化边界、多实体隔离性，以及与外部 RAG 系统的端到端延迟与准确率权衡**。
+研究横跨两类核心问题与四款代表性开源检查点（`Qwen4-35B-A3B`、`Gemma 4 E2B-it`、`dihazkawsar/Ember-1 462M`、`Raskoll/qwen3-0.6b-engram`），共完成 **15 组递进实验**（全部预设方案与独立复核文档位于 [`docs/`](docs/)）：
+1. **第一阶段（实验 1–9B）：私有实体知识写入、寻址与外部 RAG 权衡** —— 检验稀疏表项补丁（KB 级）能否在 `Qwen4-35B-A3B` 上承载新事实、与 `LlamaIndex / LightRAG` 的延迟-准确率边界、同实体多属性共享地址串台机理，以及外部 `(实体, 版本, 属性)` 独立槽位寻址的解耦效果。
+2. **第二阶段（实验 10–15）：跨架构对比与前缀触发的可逆读出调控机理** —— 将实验扩展至多层 N-gram 与逐层单 Token PLE 架构，逐层剥离句首极小补丁（3–35 KiB）引起的**输出偏置、同向状态信号放大、目标证据选择性、底座既有能力读出、新映射表承载边界，以及训练格式绑定 vs 内部情感方向因果干预**。
 
 ---
 
@@ -23,7 +25,7 @@
 
 ## 二、当前实验进展与阶段性发现
 
-基于原生量化 `Qwen4-35B-A3B-UD-Q4_K_XL`（`llama.cpp b13047`）与 4-bit 主干 `unsloth/Qwen4-35B-A3B-unsloth-bnb-4bit`，我们依次完成了 9 组递进实验：
+基于 `Qwen4-35B-A3B`（GGUF `UD-Q4_K_XL` 与 4-bit NF4 主干）及后续引入的 `Gemma 4 E2B-it`、`Ember-1 (462M)`、`Raskoll/qwen3-0.6b-engram`，我们依次完成了 15 组递进实验：
 
 | 实验 | 验证问题 | 阶段性观测结果 |
 |---|---|---|
@@ -36,6 +38,13 @@
 | **实验 7：三方同台评测（KnowEval）** | 相同企业多文档集上对比 LlamaIndex、LightRAG 与 Sparse Delta-PLE 的速度与准确率 | 在第三方开源企业数据集 `KnowEval (demo-md)`（7 篇文档 / 20 题）与同一 `llama-server` 上：PLE 在线 TTFT 最低（`125 ms` vs LlamaIndex `275 ms` / LightRAG `859 ms`），但测试三种零泄露文档训练方案后可答题均为 `0/17`（LlamaIndex `17/17`、LightRAG `15/17`），暴露了当前纯实体寻址方案在多属性密集文档与共享前缀版本（`v1.0`/`v2.0`/`v3.0`）上的局限。 |
 | **实验 8：从存储转向寻址（`PLE = Knowledge Addressing`）** | 放弃往 PLE 硬塞全文，改由外部保存原文，评测静态证据定位上界（8.0/8.1）与 PLE 代号寻址 + 改数免重训（8.2） | 8.1 零训练 5 轮流式实测显示：将证据压至 `128 tok` 可达 `19/20` 且流式 TTFT 较 LlamaIndex 降 `48%`（`147 ms` vs `282 ms`），静态 PLE 哈希倒排与原始词元倒排效果持平但内存大 8 倍；8.2 在 32 篇零字面重合企业代号基准上，`12.38 KB` PLE 寻址补丁实现 3–4 token 代号 `11/12` 精准路由、`4/4` 未知代号零误伤、`67 ms` 磁盘直出与外部改数零重训热更新（`5/6`），但与同数据训练的 `19.7 KB` CPU 线性分类器（`14 ms` 训练、`0.1 ms` 推理、`16/16` 单代号与 `8/8` 热更新）相比，工程性价比仍明显落后。 |
 | **实验 9A：Layer-1 PLE 读取机制因果消融** | 排除实验 7 是否因冻结门控归一化（`norm_query/key`）与 `key/value` 投影导致读不出 | 在去重后的 112 条 KnowEval QA 上固定 48 步预算，串行对比 `Base / A / B / C / D / E` 与 `D` 组四象限撤下（精确 `bs=1` 贪心解码）：放开 `key/value` Rank-4 LoRA（C 组）仅将原问从 `3/30` 升至 `6/30`、盲评改写从 `0/15` 升至 `3/15`，官方可答仍仅 `2–3/17`；`E` 组与 `D_no_table` 归零证实知识主要存储在表项而非 LoRA；同时确认对 20 道无关常识零损伤（`0/19`），但精准击毁共享 `岚图`/`江陵` bigram 的真实实体（`4–6/20`），撤表后即刻恢复。 |
+| **实验 9B：共享地址串台 vs 固定参数密度判别** | 区分同实体多属性退化源于“共享实体地址冲突”还是“固定字节密度上限” | 在 `Qwen4` 4 实体 × 8 属性（`K=1` vs `K=8`）受控矩阵上：共享实体行 `R0` 与单槽 `R1s` 在 `K=8` 双盲均跌至 `2/32` 与 `0/32`（同实体错字段占误答 `72%` 与 `42%`）；按 `(实体, 版本, 属性)` 独立分配 2048 维槽位的 `R2`（理想路由）达 `22/32` 双盲、`0/96` 同实体串台，单条局部编辑 `12/12` 生效且其余 `58/58` 同实体事实零误伤；而总预算锁死 `8 KiB/实体` 的 `R2f` 为 `0/32`，表明增益来自外部独立槽位扩展而非提高固定参数密度。 |
+| **实验 10：三款新架构横向复核** | 原生行编辑、同实体 `K=8` 串台与近名误伤在 N-gram vs 单 Token PLE 上的共性与分歧 | 在共享英文基准（`seed42`）上评测 `Raskoll`、`Ember-1`、`Gemma 4`：后装弱门控 `Raskoll`（`gate_proj.bias=-4.0`）原生行写入 `0/4`；协同预训练的 `Ember-1` 与 `Gemma 4` 在 `K=1` 可写，但在 `K=8` 同样发生同实体错字段塌缩（留出 `53/64` 与 `51/64`）；单字片近名在 `Gemma 4`（单 Token PLE）`16/16` 命中而 `Ember-1`（N-gram）仅 `1/16`；进程内热切换与卸载恢复均成立，静态替换延迟开销 `+0.4%~+1.4%`。 |
+| **实验 11：单行 PLE 偏置 vs 后续证据敏感度** | 固定句首单行 `("gemma4_ple", 97198)`（35 KiB）能否改善后续双记录二选一读出 | 在 `Gemma 4 E2B-it` 上对比干净底座、全 `1` 训练的 `Bias`（8 步）与平衡标签 `Balanced`（32 步）：受限 `{0,1}` 读出下 T1 AUROC 从 `0.6434` 升至 `0.7851`（`+0.1418`），T2 从 `0.4985` 升至 `0.6527`（`+0.1542`），超过校准平移与最优阈值底座；外部自然语言 `CondaQA` 仅 `0.4117 → 0.4544`（区间跨零）；全词表首选仍以非数字为主。 |
+| **实验 12：通用状态信号放大 vs 目标选择性拆解** | 锁定实验 11 补丁纯前向测试 128 对新代号 × 双顺序，拆解 `G`（同向放大）与 `S`（双向目标选择） | T1 同向信号显著增强（`G: +1.044 → +2.076`，同向 AUROC `0.709 → 0.945`，超出离线正斜率仿射对照），T2 同向方向由负转正（`0.371 → 0.727`）；但主检验 T1 上双向排对率 `S` 未改善（`56 → 53/256`，`-1.17pp [-7.03, +4.69]`），原因在于补丁同时放大了干扰项并强化第一条位置优势（问第 1 条 `87.5% → 95.7%`，问第 2 条 `27.7% → 21.9%`）。 |
+| **实验 13：同向信号放大的跨架构复现检验** | 在 `Ember-1`、`Raskoll`、`Qwen4` 上独立重训 11 的补丁并原样跑 12 的双顺序协议（42,624 条记录） | `Ember-1`（24 行 / `3.0 KiB`）在 13B T1 通过 Bonferroni 99.17% 严格联合标准且归因干净（`G: +0.035 → +0.281`，同向 `A: 0.526 → 0.724`，配对胜率 `58.4% → 96.7%`），但未迁移至 T2 且冲突 `S` 下降；`Raskoll` 与 `Qwen4` 在 2-record 同向题上底座已近满分（`BASE_CEILING`）；次级诊断中 `Qwen4`（16 行 / `8.0 KiB`，零碰撞）将 T1 分差 `G` 从 `+2.41` 拉至 `+10.73`、冲突 `S` 从 `216` 推至 `256/256`（T2 略有阈值偏移）。 |
+| **实验 14：底座既有判断调动（14A）与新名单切换（14B）** | 真实 UCI 三域情感评论上检验补丁位移是否对齐训练前独立探针 `h`，并测试 16 商户互补名单切换 | **14A**：四模型均未同时通过五项 97.5% 联合门槛——`Gemma 4` 在 T1 同域及 Amazon/IMDb 跨域显著涨点（`+0.196 / +0.147 / +0.124`），但残差相关 `r` 未超过等预算乱标签 `A-shuffle` 且 T2 掉点；`Qwen4` 底座已触顶（`0.996`），但残差与 `h` 强对齐（`r - r_shuf = +0.915`）。**14B**：即使 `Qwen4` 显式给名单可达 `0.965` AUC，仅改共享句首补丁在四模型上均无法可靠拟合或切换 16 商户互补名单（`4/4` 弱或未定）。 |
+| **实验 15：Gemma 跨领域稳但怕换问法的机理拆解** | 新留出 640 条无重叠样本上做 `F000/F111` 双向交叉训练（15A）、12 模板单因素拆解（15B）与第 24 层情感方向干预（15C） | **15A**：确认真标签特有的双向格式翻转（Yelp `M1=+0.146, M2=+0.224`，净交互 `J=+0.181 [+0.090, +0.268]`），`R1` 与 `R2` 均在各自训练格式下跨领域有效，换问法损失显著大于跨领域损失。**15B**：主因是评论/指令相对位置 `P`（净效应 `+0.136`）与固定 `1/0` 输出绑定（反编码 `REV` 掉 `-0.149`、`AB` 无效，而改末尾 `Result:` 仍保 `+0.174`）。**15C**：Base 第 24 层 `u` 投影在 `F000` 已有 `0.864` AUC；单层抹除 `u`（`99.6%`）使 Base 与 `R1` 同步小降 `~0.022`，相对增益 `g` 未消失（`L=-0.0015`）。 |
 
 ---
 
@@ -271,6 +280,80 @@ Input tokens [..., t_{i-2}, t_{i-1}, t_i]
 
 ---
 
+### 实验 9B：同实体多属性共享地址串台 vs. 固定参数信息密度判别
+设计文档：[`docs/09b_joint_addressing.md`](docs/09b_joint_addressing.md) ｜ 代码：[`experiments/09b_fixture.py`](experiments/09b_fixture.py)、[`experiments/09b_joint_addressing.py`](experiments/09b_joint_addressing.py)  
+数据与报告：[`data/09b_joint/`](data/09b_joint/) · [`results/09b_joint/summary_9b_min_seed42.md`](results/09b_joint/summary_9b_min_seed42.md) / [`summary_9b_min_seed42.csv`](results/09b_joint/summary_9b_min_seed42.csv)
+
+在 4 个四字虚构实体 × 8 类两位数字属性（`K=1` vs `K=8`，冻结 4-bit `Qwen4-35B-A3B` 主干与 Layer-1 读取头）上做最小判别矩阵：
+- **确认同实体共享地址串台（H2 成立）**：从 `K=1` 扩至 `K=8` 时，原生实体行 `R0` 与单槽共享增量 `R1s` 的双盲命中分别从 `4/4`、`3/4` 坍缩至 `2/32`、`0/32`，其中 `59/82 (72.0%)` 与 `39/93 (41.9%)` 的错误为输出同一实体的其他属性码；改用按 `(entity, version, attribute)` 独立分配 2048 维槽位的 `R2`（理想键）后，`K=8` 双盲恢复至 **`22/32`**（字面盲评 `23/32`、语义盲评 `26/32`），同实体错字段降至 **`0/96`**，错配属性槽位时 `66/96` 跟随输出错配槽位绑定码，且单条事实无重放局部编辑 `12/12` 生效、同实体其余 `58/58` 事实与同前缀兄弟 `30/30` 零误伤。
+- **否定固定参数密度提升（H3 不支持）**：将总预算锁死在 `8 KiB/实体` 并拆成 8 个 256 维随机正交投影子槽的 `R2f` 双盲为 `0/32`（单位 KiB 有效容量未提升）；且 `R2` 在零泄露规则自动路由（`auto`）下仅覆盖字面问法（`23/32`），纯语义改写落回 `0/32`，说明独立槽位实质上将瓶颈转移到了外部意图/属性路由。
+
+---
+
+### 实验 10：跨架构 N-gram 与单 Token PLE 横向对照（`Ember-1` / `Gemma 4` / `Raskoll`）
+设计文档：[`docs/10_cross_arch_06_09b.md`](docs/10_cross_arch_06_09b.md) ｜ 独立复核：[`docs/10_independent_review.md`](docs/10_independent_review.md)  
+代码：[`experiments/10_cross_arch/`](experiments/10_cross_arch/) ｜ 报告：[`results/10_cross_arch/report_seed42.md`](results/10_cross_arch/report_seed42.md)
+
+在统一英文受控题库（[`data/10_cross_arch/seed42.json`](data/10_cross_arch/seed42.json)）上顺序评测三款不同形态的条件查表模型：
+- **通道权重前提**：社区后装模块 `Raskoll/qwen3-0.6b-engram` 因门控偏置 `gate_proj.bias ≈ -4.0`（注入范数比约 `0.18%`），在 `K=1/8` 原生行写入中均为 `0` 命中；协同预训练的 `dihazkawsar/Ember-1`（多层 2/3/4-gram）与 `google/gemma-4-E2B-it`（35 层逐层单 Token PLE）均支持单事实写入、`< 0.4 ms` 进程内热切换与卸载恢复，固定长度静态替换的 P50 耗时开销为 `+0.39%~+1.43%`。
+- **共性与分叉**：在 `K=8` 同实体多属性下，`Ember-1` 与 `Gemma 4` 同样出现严重的同实体错字段集中（纯留出 `53/64` 与 `51/64`，双问均对仅 `3/32` 与 `1/32`）；在单字片近名探针上，单 Token 查表的 `Gemma 4` 触发 `16/16` 行命中并推高目标码对数概率，而 N-gram 查表的 `Ember-1` 仅偶发碰撞 `1/16`。
+
+---
+
+### 实验 11：单行句首 PLE 的输出偏好 vs. 后续证据敏感度（`Gemma 4 E2B-it`）
+设计文档：[`docs/11_ple_bias_vs_sensitivity.md`](docs/11_ple_bias_vs_sensitivity.md)、[`docs/11_complete_protocol.md`](docs/11_complete_protocol.md) ｜ 独立复核：[`docs/11_dataset_review.md`](docs/11_dataset_review.md)、[`docs/11_independent_review.md`](docs/11_independent_review.md)  
+代码：[`experiments/11_ple_sensitivity/`](experiments/11_ple_sensitivity/) ｜ 报告：[`results/11_ple_sensitivity/report.md`](results/11_ple_sensitivity/report.md)
+
+从“存储知识”转向“句首单行触发词控制”：固定前缀 `Session: Quartz\n`，仅训练 `Gemma 4 E2B-it` 的单行 `("gemma4_ple", 97198)`（8,960 维 FP32 = `35 KiB`），对比 `Base`、全 `1` 标签训练的 `Bias`（8 步）、平衡真标签训练的 `Balanced`（32 步）以及离线校准常数平移 `Offset`：
+- 在未见代号双记录状态读取任务上（受限二选一读出 `s = logit(1) - logit(0)`），`Balanced` 将 T1 AUROC 从 `0.6434` 提升至 **`0.7851`**（`+0.1418 [+0.0921, +0.1922]`），第二句式 T2 从 `0.4985` 提升至 **`0.6527`**（`+0.1542 [+0.0993, +0.2102]`），显著优于不改变排序的 `Offset` 与低辨别的 `Bias`；`Session: Velvet` 无触发对照与卸载/重载全词表（262,144）最大误差均为 `0.0`。
+- 边界：外部自然语言否定改写集 `CondaQA` 仅 `0.4117 → 0.4544`（95% CI `[-0.0030, +0.0955]` 跨零）；且全词表首 Token 仍以换行符为主，增益限于受限二选一候选读出；独立复核进一步指出增益集中在两条记录状态一致的子集上，由此引出实验 12。
+
+---
+
+### 实验 12：一行 PLE 放大了通用状态信号，还是增强了目标选择性？
+设计文档：[`docs/12_signal_vs_selectivity.md`](docs/12_signal_vs_selectivity.md) ｜ 独立复核：[`docs/12_independent_review.md`](docs/12_independent_review.md)  
+代码：[`experiments/12_ple_selectivity/`](experiments/12_ple_selectivity/) ｜ 报告：[`results/12_ple_selectivity/report.md`](results/12_ple_selectivity/report.md)
+
+不重新训练、锁定实验 11 的两枚补丁，在 128 对与实验 11 完全互斥的等分词长度新代号 × 双展示顺序（`UV/VU`）× 四状态 × 双提问对象 × 双模板上执行 **12,288 条**纯前向单步推理，代数分解同向放大 `G = T + D`、目标相对干扰优势 `J = T - D` 与严格双向排对主指标 `S`：
+- **确认同向状态信号增强**：T1 上 `G` 由 `+1.0436` 升至 `+2.0758`（`ΔG = +1.0322 [+0.9286, +1.1291]`），同向一致题 AUROC 由 `0.7086` 升至 **`0.9449`**（超出离线正斜率仿射对照）；T2 上将原本反向的同向响应纠正为正（`G: -0.6790 → +0.9436`，一致题 AUROC `0.3714 → 0.7270`）。
+- **主检验 T1 未通过目标选择性门槛**：T1 双向同时排对率 `S` 为 `56/256 (21.88%) → 53/256 (20.70%)`（`ΔS = -1.17pp [-7.03, +4.69]`）。拆解显示目标效应 `T`（`+0.769 → +1.470`）与干扰效应 `D`（`+0.275 → +0.606`）同步上升，且补丁强化了第一条记录位置偏置（问第一条排序 `87.5% → 95.7%`，问第二条 `27.7% → 21.9%`）；T2 上 `S` 虽升至 `71/256`（`+8.98pp`），但全 `1` 训练的 `Bias` 同样达到 `71/256`。
+
+---
+
+### 实验 13：同向证据响应增强的跨架构复现检验（四模型汇总）
+设计文档：[`docs/13_cross_arch_signal_amplification.md`](docs/13_cross_arch_signal_amplification.md) ｜ 独立复核：[`docs/13_independent_review.md`](docs/13_independent_review.md)  
+代码：[`experiments/13_cross_arch_signal/`](experiments/13_cross_arch_signal/) ｜ 报告：[`results/13_cross_arch_signal/report.md`](results/13_cross_arch_signal/report.md)
+
+将实验 11 的训练协议与实验 12 的双顺序评测原样推广至 `Ember-1`、`Raskoll`、`Qwen4-35B-A3B`（统一只训练句首 `Quartz` 末端 Token 激活的原生查表行，不做任何位置门控，新跑 **42,624 条**单题记录，与 `Gemma 4` 历史记录统一复算）：
+- **T1 同向分差在四模型上均增大，跨样本排序依底座饱和度与句式分化**：
+  - `Ember-1 (462M)`（24 行 / `3.0 KiB`）在 T1 通过 6 指标 Bonferroni 99.17% 同时区间且无训练碰撞（`G: +0.035 → +0.281`，同向 AUROC `0.5259 → 0.7242`，组内配对胜率 `58.4% → 96.7%`），但换到 T2 未保持（`ΔA = -0.031`），冲突 `S` 亦由 `56` 降至 `34/256`；
+  - `Raskoll (0.6B)`（8 行 / `3.5 KiB`）底座同向 AUROC 已为 `1.0000`（天花板），且受弱门控限制分差仅微增 `+0.036`（校准仿射 `R² = 0.9977`）；
+  - `Qwen4-35B-A3B`（16 行 / `8.0 KiB`，`128/128` 零碰撞）底座同向已近满分（`0.9933 → 1.0000`），T1/T2 分差 `G` 分别增加 `+8.318` 与 `+1.136`；在次级冲突诊断上 T1 `S` 由 `216/256` 升至 `256/256`、全词表首 Token 命中升至 `99.95%`（T2 保持排序满分但存在 22 例阈值偏移）。
+- 四个模型的外部自然语言 `CondaQA` AUROC 变化 95% 区间均跨零，表明句首补丁产生的是强任务/句式相关的受限读出增强，而非通用自然语言推理提升。
+
+---
+
+### 实验 14：底座既有判断调动（14A 真实情感）与新指定名单切换（14B 互补商户）
+设计文档：[`docs/14_ple_existing_capability.md`](docs/14_ple_existing_capability.md) ｜ 独立复核：[`docs/14_independent_review.md`](docs/14_independent_review.md)  
+代码：[`experiments/14_ple_capability/`](experiments/14_ple_capability/) ｜ 报告：[`results/14_ple_capability/report.md`](results/14_ple_capability/report.md)
+
+基于真实英文短评数据集 UCI Sentiment Labelled Sentences（Yelp / Amazon / IMDb，仓库仅存行号与散列，不提交原文），在四款模型上各独立训练 4 枚 32 步句首补丁（共 **28,672 条**正式测试记录），分别检验两项假说：
+- **14A（真实情感判断 vs 等预算乱标签 `A-shuffle` 与训练前独立探针 `h`）**：没有任何单一模型同时跨过预设五项 97.5% 联合门槛——`Gemma 4` 在训练句式 T1 上获得同域及跨两域稳定排序提升（Yelp `0.5349 → 0.7308`，Amazon `+0.1467`，IMDb `+0.1243`，显著优于乱标签 `0.5630`），但控制原始分数后的位移与探针 `h` 的相关性（`r = +0.213`）未能超过乱标签（`r_shuf = +0.213`），且换到 T2 句式后三域均下降；`Qwen4` 底座在 T1 已达 `0.9963` 无排序提升空间，但其分数位移与 `h` 呈显著正向对齐而乱标签反向（`r = +0.448` vs `r_shuf = -0.467`）。
+- **14B（仅换句首补丁切换 M00–M15 两套相反商户名单）**：尽管 `Qwen4` 在提示词显式列出名单时可达 `0.965 / 0.950` 逐评论 AUROC（证明底座理解任务），仅修改共享句首 `Quartz` 补丁在四款模型上均无法可靠拟合训练集（零阈值准确率 `44.5%–64.1%`）或切换留出评论上的互补名单（B1 逐评论 AUROC `0.425–0.716`，未达 `≥0.80` 与 `≥14/16` 方向正确的实用门槛）。这再次确认：**共享句首 PLE 补丁无法替代实体级寻址来存储多对象任意键值表**。
+
+---
+
+### 实验 15：Gemma 4 为什么能跨领域，却经不起换问法？（格式交叉 × 因素拆解 × 子空间干预）
+设计文档：[`docs/15_gemma_format_vs_capability.md`](docs/15_gemma_format_vs_capability.md)  
+代码：[`experiments/15_gemma_format/`](experiments/15_gemma_format/) ｜ 报告：[`results/15_gemma_format/report.md`](results/15_gemma_format/report.md)
+
+针对实验 14 中 `Gemma 4 E2B-it` “同问法跨三域涨点、换问法即失效”的核心谜题，抽取与实验 14 完全互斥的 640 条新 UCI 样本（128 条独立方向探针 + 512 条三域留出测试），在 `F111`（原 T2）上补充训练真/乱标签对照补丁 `R2/S2`，完成 **30,720 条** 12 模板交叉评测与 **13,824 条**第 24 层残差流定向干预：
+1. **15A 双向格式翻转成立**：在新留出 Yelp（`N=256`）上，`F000` 训练的 `R1` 在 `F000` 上提升 `0.4973 → 0.6976`（`+0.2003`）、在 `F111` 上降至 `0.6066`（`-0.0669`）；而 `F111` 训练的 `R2` 在 `F111` 上提升 `0.6735 → 0.8304`（`+0.1569`，且在域外 Amazon/IMDb `F111` 分别提升 `+0.2108` / `+0.2545`）、在 `F000` 上仅 `0.5519`（`+0.0546`）。双向格式匹配交互 `I = +0.1847 [+0.1165, +0.2551]`，扣除乱标签（`I_shuffle = +0.0034`）后净交互 **`J = +0.1813 [+0.0895, +0.2680]`**（97.5% CI），且两枚真补丁的“换问法损失”均显著大于“跨领域损失”（差值 `+0.1976` 与 `+0.1781`）。
+2. **15B 失效环节精确定位**：在 `P`（评论/指令前后位置）、`W`（分类 vs 赞同措辞）、`O`（标签列举顺序）三因素中，**位置 `P` 影响最大**（净效应 `+0.1358 [+0.0934, +0.1767]`，仅把评论移到指令前 `F000 → F100` 即令 `R1` 增益由 `+0.2003` 归零至 `+0.0015`），其次是措辞 `W`（`+0.0657`），而改列举顺序 `O`（`-0.0156`）或将末尾 `Answer: ` 换为 `Result: `（`END` 仍保 `+0.1738` 增益）几乎无损；同时反编码 `REV`（规定 `0=正, 1=负`）语义 AUROC 跌至 `0.4113`（`-0.1486`），换字母 `' A'/' B'`（`-0.0222`）无效，说明补丁学到的是与句法布局绑定的“将内部极性固定映射到数字 `1/0`”的读出适配。
+3. **15C 第 24 层既有情感方向干预**：未打补丁的 `Base` 在 `F000` 上虽最终数字读出随机（`0.4973`），但第 24 层沿独立 `WORD` 方向 `u` 的投影 AUROC 已达 **`0.8643`**（且 `R2` 在 `F111` 上将该未训练方向投影从 `0.6400` 推高至 `0.8181`）。单点抹除第 24 层末端 `u` 投影（中位消除率 `99.62%`）使 `R1` 比 8 个等幅随机正交方向多降约 `0.021` AUC，但 `Base` 亦同步下降 `0.023`，相对增益 `g` 未消失（`L = -0.0015`，`K_specific = +0.0050`），表明单层一维线性消除不足以切断 `Gemma 4` 跨全部 35 层逐层注入的分布式读出通路。
+
+---
+
 ## 五、仓库结构
 
 ```text
@@ -302,12 +385,20 @@ qwen4-ple-knowledge-injection/
 │   ├── 09a_prepare_dataset.py                 # 实验 9A：KnowEval QA 去重、30 条事实原问/盲评改写与 40 题旁路对照组构建
 │   ├── 09a_reading_ablation.py                # 实验 9A：Layer-1 PLE 表项/门控/KV LoRA 消融训练、撤下复测与门值记录
 │   ├── 09a_run_all_seed42.py                  # 实验 9A：分进程隔离串行调度与结果汇总脚本
+│   ├── 09b_fixture.py / 09b_joint_addressing.py # 实验 9B：K=1 vs K=8 共享实体串台、独立槽位 R2 与固定预算 R2f 判别
+│   ├── 10_cross_arch/                         # 实验 10：Raskoll / Ember-1 / Gemma 4 统一适配器与模块 A–E 横向评测
+│   ├── 11_ple_sensitivity/                    # 实验 11：Gemma 4 单行 PLE 偏置 vs 证据敏感度与 CondaQA 外部验证
+│   ├── 12_ple_selectivity/                    # 实验 12：128 新代号对 × 双顺序纯前向拆解同向放大 G 与目标选择性 S
+│   ├── 13_cross_arch_signal/                  # 实验 13：四模型统一触发查表、碰撞审计与同向证据响应跨架构复现
+│   ├── 14_ple_capability/                     # 实验 14：UCI 三域真实情感探针调动 (14A) 与 16 商户互补名单切换 (14B)
+│   ├── 15_gemma_format/                       # 实验 15：F000/F111 双向交叉训练、12 模板因素分解与第 24 层子空间干预
 │   └── trigram_baseline/                      # 早期仅改 trigram 的对照基线脚本与补丁数据
-├── data/
+├── data/                                      # 实验数据集与预冻结清单（UCI 外部语料仅存行号与 SHA-256，不含原文）
 │   ├── knoweval_demo_md/                      # 第三方企业评测集 KnowEval demo-md (Apache-2.0)
-│   └── enterprise_codename_bench/             # 实验 8.2 零字面重合企业代号寻址与热更新数据集
-├── results/                                   # 全部结构化实验输出（CSV / JSON / JSONL）
-└── docs/                                      # 技术报告与基线记录
+│   ├── enterprise_codename_bench/             # 实验 8.2 零字面重合企业代号寻址与热更新数据集
+│   └── 09b_joint/ .. 15_gemma_format/         # 实验 9B–15 合成题库、抽样索引与运行前 freeze_manifest.json
+├── results/                                   # 全部结构化实验输出（CSV / JSON / JSONL / 图表 / 中文报告）
+└── docs/                                      # 实验 9–15 完整预注册执行方案与逐轮独立复核报告
 ```
 
 ---
@@ -353,24 +444,71 @@ python experiments/08f_benchmark_addressing.py
 python experiments/09a_prepare_dataset.py
 python experiments/09a_reading_ablation.py --mode smoke --seed 42
 python experiments/09a_run_all_seed42.py
+
+# 实验 9B（同实体多属性共享串台 vs 独立槽位 R2 vs 固定参数密度 R2f）
+python experiments/09b_fixture.py
+python experiments/09b_joint_addressing.py --mode minimal --seed 42
+
+# 实验 10（跨架构 N-gram / Unigram PLE 横向评测：Raskoll / Ember-1 / Gemma 4）
+python experiments/10_cross_arch/00_download_models.py
+python experiments/10_cross_arch/01_build_dataset.py
+python experiments/10_cross_arch/02_run_cross_arch.py --seed 42
+
+# 实验 11 & 12（Gemma 4 单行 PLE 偏置 vs 敏感度，及双顺序同向信号 G vs 选择性 S 拆解）
+python experiments/11_ple_sensitivity/01_build_synth.py
+python experiments/11_ple_sensitivity/02_run_study11.py
+python experiments/11_ple_sensitivity/03_score_and_report.py
+python experiments/12_ple_selectivity/01_build_dataset.py
+python experiments/12_ple_selectivity/02_run_inference.py --batch_size 16
+python experiments/12_ple_selectivity/03_score_and_report.py
+
+# 实验 13（四模型跨架构同向信号增强复现：Ember-1 / Raskoll / Qwen4 + Gemma 历史回放）
+python experiments/13_cross_arch_signal/01_score_and_report.py --verify_gemma
+python experiments/13_cross_arch_signal/02_freeze_manifest.py
+python experiments/13_cross_arch_signal/03_run_model.py --model ember1
+python experiments/13_cross_arch_signal/03_run_model.py --model raskoll
+python experiments/13_cross_arch_signal/03_run_model.py --model qwen4
+python experiments/13_cross_arch_signal/01_score_and_report.py
+
+# 实验 14（14A UCI 真实情感既有能力调动 + 14B 16 商户互补名单切换）
+python experiments/14_ple_capability/01_build_dataset.py
+python experiments/14_ple_capability/02_score_and_report.py --unit_test
+python experiments/14_ple_capability/00_freeze_manifest.py
+python experiments/14_ple_capability/03_run_model.py --model gemma4
+python experiments/14_ple_capability/03_run_model.py --model ember1
+python experiments/14_ple_capability/03_run_model.py --model raskoll
+python experiments/14_ple_capability/03_run_model.py --model qwen4
+python experiments/14_ple_capability/02_score_and_report.py
+
+# 实验 15（Gemma 4 F000/F111 双向交叉训练、12 模板因素分解与第 24 层情感方向干预）
+python experiments/15_gemma_format/01_build_dataset.py
+python experiments/15_gemma_format/02_score_and_report.py --unit_test
+python experiments/15_gemma_format/00_freeze_manifest.py
+python experiments/15_gemma_format/03_replay_and_train.py
+python experiments/15_gemma_format/04_fit_direction.py
+python experiments/15_gemma_format/05_run_formal_and_intervene.py --phase formal
+python experiments/15_gemma_format/05_run_formal_and_intervene.py --phase intervene
+python experiments/15_gemma_format/02_score_and_report.py
 ```
 
 ---
 
-## 七、下一步计划（Next Steps）
+## 七、阶段性总结与适用边界
 
-1. **实验 9B（拆开知识密度与共享地址干扰）**：在单实体 1/2/4/8 属性嵌套负载下，对比原生共享表行（R0）、等参数量共享增量（R1）与按实体/版本/属性独立寻址（R2），最终区分多属性退化是共享地址冲突还是 Layer-1 表达上限。
-2. **大规模企业语料压测（200 → 1,000 → 10,000 篇文档）**：在同名实体、跨版本冲突、自由散文与高频率数值热更新下，测试轻量分层漏斗（CPU 路由/倒排 + 128-tok 短证据 + 必要时轻量向量/重排兜底）的扩展曲线与稳定性。
-3. **共享前缀保护与属性保持正则**：针对实验 9A 精准定位的共享 bigram 旁路损伤（`岚图汽车`/`江陵`）与实验 6 反事实覆写漂移，探索仅更新独占 trigram 行及加入非目标属性 KL 保持项的效果。
+综合实验 1–15 的对照与逐轮独立复核，当前关于稀疏 PLE / N-gram 条件查表补丁的可靠边界可归纳为三点：
+
+1. **知识存储需要实体-属性联合寻址，不能靠单实体共享行硬塞多属性**：在协同预训练了高权重查表通道的模型（`Qwen4`、`Ember-1`、`Gemma 4`）中，KB 级原生行补丁可以低开销（静态替换 `< 1.5%`）、可逆地写入单实体单核心事实，但在同实体多属性（`K=8`）下均出现严重的同实体错字段塌缩，且共享子词/前缀会误伤邻近实体；解耦必须依赖按 `(实体, 版本, 属性)` 独立寻址的外部槽位或短证据检索（RAG）。
+2. **句首触发补丁可作为低开销、零旁路污染的“特定格式读出适配器”**：固定单一句首触发词（无触发时全词表误差 `0.0`），3–35 KiB 补丁即可显著增强受限候选读出对同向证据的响应（跨 `Gemma 4`、`Ember-1`、`Qwen4` 观测到分差或排序改善），并在真实评论情感分类（`Gemma 4`）上实现同句式跨领域（Yelp → Amazon / IMDb）增益；但它**无法承载多对象任意新键值表（14B）**。
+3. **句首读出适配高度绑定句法布局与固定输出符号**：实验 15 双向交叉证实，句首补丁学到的是与特定输入布局（尤其是指令与文本的前后位置）及固定候选符号（`1/0`）绑定的路由，换句式损失显著大于跨领域损失，且收益多体现在受限候选打分而非无约束自由生成。因此其合理工程定位是**固定模板下的轻量打分/读出校准器或按需切换的格式开关**，而非跨任意问法的通用推理增强。
 
 ---
 
 ## 八、参考资料
 
 - [DeepSeek Engram (arXiv:2601.07372)](https://arxiv.org/abs/2601.07372)
-- [Qwen4 Architecture Blog](https://huggingface.co/blog/qwen4)
+- [Qwen4 Architecture Blog](https://huggingface.co/blog/qwen4) · [Gemma 4 (`google/gemma-4-E2B-it`)](https://huggingface.co/google/gemma-4-E2B-it) · [Ember-1 (`dihazkawsar/Ember-1`)](https://huggingface.co/dihazkawsar/Ember-1) · [Raskoll (`Raskoll/qwen3-0.6b-engram`)](https://huggingface.co/Raskoll/qwen3-0.6b-engram)
 - [llama.cpp b13047 `qwen4exp.cpp`](https://github.com/ggml-org/llama.cpp/blob/b13047/src/models/qwen4exp.cpp#L1287-L1375)
 - [SCONE (arXiv:2502.01637)](https://arxiv.org/abs/2502.01637) · [TF-Engram (arXiv:2607.07388)](https://arxiv.org/abs/2607.07388)
 - [SEAL (arXiv:2204.10628)](https://arxiv.org/abs/2204.10628) · [DSI (arXiv:2202.06991)](https://arxiv.org/abs/2202.06991) · [DSI-QG (arXiv:2206.10128)](https://arxiv.org/abs/2206.10128) · [Doc2query (arXiv:1904.08375)](https://arxiv.org/abs/1904.08375) · [HippoRAG (arXiv:2405.14831)](https://arxiv.org/abs/2405.14831)
 - [ortegaalfredo/ngram-knowledge-injector](https://github.com/ortegaalfredo/ngram-knowledge-injector)
-- [knowflow-ai/KnowEval (`datasets/demo-md`, Apache-2.0)](https://github.com/knowflow-ai/KnowEval) · [LlamaIndex](https://github.com/run-llama/llama_index) · [LightRAG](https://github.com/HKUDS/LightRAG)
+- [knowflow-ai/KnowEval (`datasets/demo-md`, Apache-2.0)](https://github.com/knowflow-ai/KnowEval) · [CONDAQA (Ravichander et al., EMNLP 2022)](https://huggingface.co/datasets/lasha-nlp/CONDAQA) · [UCI Sentiment Labelled Sentences (Kotzias et al., KDD 2015)](https://archive.ics.uci.edu/dataset/331/sentiment+labelled+sentences) · [LlamaIndex](https://github.com/run-llama/llama_index) · [LightRAG](https://github.com/HKUDS/LightRAG)

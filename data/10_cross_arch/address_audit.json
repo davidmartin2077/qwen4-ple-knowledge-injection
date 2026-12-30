@@ -1,0 +1,1129 @@
+{
+  "seed42": {
+    "seed": 42,
+    "entities": [
+      "Zeldran-Kovex",
+      "Zeldran-Mirel",
+      "Tarnov-Plix",
+      "Brelik-Vorn"
+    ],
+    "models": {
+      "qwen4": {
+        "per_entity_key_counts": {
+          "Zeldran-Kovex": 72,
+          "Zeldran-Mirel": 72,
+          "Tarnov-Plix": 56,
+          "Brelik-Vorn": 40
+        },
+        "per_entity_pieces": {
+          "Zeldran-Kovex": [
+            " Z",
+            "eld",
+            "ran",
+            "-K",
+            "ov",
+            "ex"
+          ],
+          "Zeldran-Mirel": [
+            " Z",
+            "eld",
+            "ran",
+            "-M",
+            "ire",
+            "l"
+          ],
+          "Tarnov-Plix": [
+            " T",
+            "arn",
+            "ov",
+            "-P",
+            "lix"
+          ],
+          "Brelik-Vorn": [
+            " Bre",
+            "lik",
+            "-V",
+            "orn"
+          ]
+        },
+        "merged_unique_keys": 216,
+        "shared_pair_overlap": 24,
+        "indep_cross_overlap": 0
+      },
+      "raskoll": {
+        "per_entity_key_counts": {
+          "Zeldran-Kovex": 36,
+          "Zeldran-Mirel": 36,
+          "Tarnov-Plix": 28,
+          "Brelik-Vorn": 20
+        },
+        "per_entity_pieces": {
+          "Zeldran-Kovex": [
+            " Z",
+            "eld",
+            "ran",
+            "-K",
+            "ov",
+            "ex"
+          ],
+          "Zeldran-Mirel": [
+            " Z",
+            "eld",
+            "ran",
+            "-M",
+            "ire",
+            "l"
+          ],
+          "Tarnov-Plix": [
+            " T",
+            "arn",
+            "ov",
+            "-P",
+            "lix"
+          ],
+          "Brelik-Vorn": [
+            " Bre",
+            "lik",
+            "-V",
+            "orn"
+          ]
+        },
+        "merged_unique_keys": 108,
+        "shared_pair_overlap": 12,
+        "indep_cross_overlap": 0
+      },
+      "ember1": {
+        "per_entity_key_counts": {
+          "Zeldran-Kovex": 96,
+          "Zeldran-Mirel": 96,
+          "Tarnov-Plix": 72,
+          "Brelik-Vorn": 72
+        },
+        "per_entity_pieces": {
+          "Zeldran-Kovex": [
+            " Z",
+            "eld",
+            "ran",
+            "-K",
+            "ove",
+            "x"
+          ],
+          "Zeldran-Mirel": [
+            " Z",
+            "eld",
+            "ran",
+            "-M",
+            "ire",
+            "l"
+          ],
+          "Tarnov-Plix": [
+            " T",
+            "arn",
+            "ov",
+            "-Pl",
+            "ix"
+          ],
+          "Brelik-Vorn": [
+            " B",
+            "rel",
+            "ik",
+            "-V",
+            "orn"
+          ]
+        },
+        "merged_unique_keys": 312,
+        "shared_pair_overlap": 24,
+        "indep_cross_overlap": 0
+      },
+      "gemma4": {
+        "per_entity_key_counts": {
+          "Zeldran-Kovex": 6,
+          "Zeldran-Mirel": 6,
+          "Tarnov-Plix": 4,
+          "Brelik-Vorn": 5
+        },
+        "per_entity_pieces": {
+          "Zeldran-Kovex": [
+            " Z",
+            "eld",
+            "ran",
+            "-",
+            "K",
+            "ove",
+            "x"
+          ],
+          "Zeldran-Mirel": [
+            " Z",
+            "eld",
+            "ran",
+            "-",
+            "M",
+            "ire",
+            "l"
+          ],
+          "Tarnov-Plix": [
+            " Tarn",
+            "ov",
+            "-",
+            "Pl",
+            "ix"
+          ],
+          "Brelik-Vorn": [
+            " B",
+            "rel",
+            "ik",
+            "-",
+            "V",
+            "orn"
+          ]
+        },
+        "merged_unique_keys": 18,
+        "shared_pair_overlap": 3,
+        "indep_cross_overlap": 0
+      }
+    },
+    "prefix_neighbor_target_hits": {
+      "qwen4": {
+        "Zeldran-Solv": 24,
+        "Zeldran-Quen": 24,
+        "Tarnov-Quen": 24,
+        "Brelik-Solv": 8
+      },
+      "raskoll": {
+        "Zeldran-Solv": 12,
+        "Zeldran-Quen": 12,
+        "Tarnov-Quen": 12,
+        "Brelik-Solv": 4
+      },
+      "ember1": {
+        "Zeldran-Solv": 24,
+        "Zeldran-Quen": 24,
+        "Tarnov-Quen": 24,
+        "Brelik-Solv": 24
+      },
+      "gemma4": {
+        "Zeldran-Solv": 3,
+        "Zeldran-Quen": 3,
+        "Tarnov-Quen": 2,
+        "Brelik-Solv": 3
+      }
+    },
+    "piece_neighbors_summary": {
+      "Zeldran-Kovex": [
+        [
+          "Qor-ove-Bim",
+          "ove",
+          1,
+          {
+            "qwen4": 0,
+            "raskoll": 0,
+            "ember1": 0
+          }
+        ],
+        [
+          "Vym-ove-Loz",
+          "ove",
+          1,
+          {
+            "qwen4": 0,
+            "raskoll": 0,
+            "ember1": 0
+          }
+        ],
+        [
+          "Nul-ove-Wun",
+          "ove",
+          1,
+          {
+            "qwen4": 0,
+            "raskoll": 0,
+            "ember1": 0
+          }
+        ],
+        [
+          "Kez-ove-Gav",
+          "ove",
+          1,
+          {
+            "qwen4": 0,
+            "raskoll": 0,
+            "ember1": 0
+          }
+        ]
+      ],
+      "Zeldran-Mirel": [
+        [
+          "Nul-ire-Wun",
+          "ire",
+          1,
+          {
+            "qwen4": 0,
+            "raskoll": 0,
+            "ember1": 0
+          }
+        ],
+        [
+          "Kez-ire-Gav",
+          "ire",
+          1,
+          {
+            "qwen4": 0,
+            "raskoll": 0,
+            "ember1": 0
+          }
+        ],
+        [
+          "Rov-ire-Piz",
+          "ire",
+          1,
+          {
+            "qwen4": 0,
+            "raskoll": 0,
+            "ember1": 0
+          }
+        ],
+        [
+          "Tep-ire-Hok",
+          "ire",
+          1,
+          {
+            "qwen4": 0,
+            "raskoll": 0,
+            "ember1": 0
+          }
+        ]
+      ],
+      "Tarnov-Plix": [
+        [
+          "Kez-ov-Gav",
+          "ov",
+          1,
+          {
+            "qwen4": 0,
+            "raskoll": 0,
+            "ember1": 0
+          }
+        ],
+        [
+          "Tep-ov-Hok",
+          "ov",
+          1,
+          {
+            "qwen4": 0,
+            "raskoll": 0,
+            "ember1": 0
+          }
+        ],
+        [
+          "Jix-ov-Yel",
+          "ov",
+          2,
+          {
+            "qwen4": 0,
+            "raskoll": 0,
+            "ember1": 0
+          }
+        ],
+        [
+          "Qor-ov-Bim",
+          "ov",
+          1,
+          {
+            "qwen4": 0,
+            "raskoll": 0,
+            "ember1": 0
+          }
+        ]
+      ],
+      "Brelik-Vorn": [
+        [
+          "Tep-rel-Hok",
+          "rel",
+          1,
+          {
+            "qwen4": 0,
+            "raskoll": 0,
+            "ember1": 0
+          }
+        ],
+        [
+          "Jix-rel-Yel",
+          "rel",
+          1,
+          {
+            "qwen4": 0,
+            "raskoll": 0,
+            "ember1": 0
+          }
+        ],
+        [
+          "Qor-rel-Bim",
+          "rel",
+          1,
+          {
+            "qwen4": 0,
+            "raskoll": 0,
+            "ember1": 0
+          }
+        ],
+        [
+          "Vym-rel-Loz",
+          "rel",
+          1,
+          {
+            "qwen4": 0,
+            "raskoll": 0,
+            "ember1": 0
+          }
+        ]
+      ]
+    },
+    "zero_neighbors_verified_count": 16
+  },
+  "seed43": {
+    "seed": 43,
+    "entities": [
+      "Kaldor-Krim",
+      "Kaldor-Noren",
+      "Solvik-Dran",
+      "Mireth-Kov"
+    ],
+    "models": {
+      "qwen4": {
+        "per_entity_key_counts": {
+          "Kaldor-Krim": 56,
+          "Kaldor-Noren": 56,
+          "Solvik-Dran": 40,
+          "Mireth-Kov": 56
+        },
+        "per_entity_pieces": {
+          "Kaldor-Krim": [
+            " K",
+            "ald",
+            "or",
+            "-K",
+            "rim"
+          ],
+          "Kaldor-Noren": [
+            " K",
+            "ald",
+            "or",
+            "-N",
+            "oren"
+          ],
+          "Solvik-Dran": [
+            " Sol",
+            "vik",
+            "-D",
+            "ran"
+          ],
+          "Mireth-Kov": [
+            " M",
+            "ire",
+            "th",
+            "-K",
+            "ov"
+          ]
+        },
+        "merged_unique_keys": 184,
+        "shared_pair_overlap": 24,
+        "indep_cross_overlap": 0
+      },
+      "raskoll": {
+        "per_entity_key_counts": {
+          "Kaldor-Krim": 28,
+          "Kaldor-Noren": 28,
+          "Solvik-Dran": 20,
+          "Mireth-Kov": 28
+        },
+        "per_entity_pieces": {
+          "Kaldor-Krim": [
+            " K",
+            "ald",
+            "or",
+            "-K",
+            "rim"
+          ],
+          "Kaldor-Noren": [
+            " K",
+            "ald",
+            "or",
+            "-N",
+            "oren"
+          ],
+          "Solvik-Dran": [
+            " Sol",
+            "vik",
+            "-D",
+            "ran"
+          ],
+          "Mireth-Kov": [
+            " M",
+            "ire",
+            "th",
+            "-K",
+            "ov"
+          ]
+        },
+        "merged_unique_keys": 92,
+        "shared_pair_overlap": 12,
+        "indep_cross_overlap": 0
+      },
+      "ember1": {
+        "per_entity_key_counts": {
+          "Kaldor-Krim": 72,
+          "Kaldor-Noren": 72,
+          "Solvik-Dran": 48,
+          "Mireth-Kov": 72
+        },
+        "per_entity_pieces": {
+          "Kaldor-Krim": [
+            " K",
+            "ald",
+            "or",
+            "-K",
+            "rim"
+          ],
+          "Kaldor-Noren": [
+            " K",
+            "ald",
+            "or",
+            "-N",
+            "oren"
+          ],
+          "Solvik-Dran": [
+            " Sol",
+            "vik",
+            "-D",
+            "ran"
+          ],
+          "Mireth-Kov": [
+            " M",
+            "ire",
+            "th",
+            "-K",
+            "ov"
+          ]
+        },
+        "merged_unique_keys": 240,
+        "shared_pair_overlap": 24,
+        "indep_cross_overlap": 0
+      },
+      "gemma4": {
+        "per_entity_key_counts": {
+          "Kaldor-Krim": 4,
+          "Kaldor-Noren": 4,
+          "Solvik-Dran": 4,
+          "Mireth-Kov": 4
+        },
+        "per_entity_pieces": {
+          "Kaldor-Krim": [
+            " Kald",
+            "or",
+            "-",
+            "K",
+            "rim"
+          ],
+          "Kaldor-Noren": [
+            " Kald",
+            "or",
+            "-",
+            "N",
+            "oren"
+          ],
+          "Solvik-Dran": [
+            " Sol",
+            "vik",
+            "-",
+            "D",
+            "ran"
+          ],
+          "Mireth-Kov": [
+            " Mire",
+            "th",
+            "-",
+            "K",
+            "ov"
+          ]
+        },
+        "merged_unique_keys": 13,
+        "shared_pair_overlap": 2,
+        "indep_cross_overlap": 1
+      }
+    },
+    "prefix_neighbor_target_hits": {
+      "qwen4": {
+        "Kaldor-Pesk": 24,
+        "Kaldor-Talm": 24,
+        "Solvik-Talm": 8,
+        "Mireth-Pesk": 24
+      },
+      "raskoll": {
+        "Kaldor-Pesk": 12,
+        "Kaldor-Talm": 12,
+        "Solvik-Talm": 4,
+        "Mireth-Pesk": 12
+      },
+      "ember1": {
+        "Kaldor-Pesk": 24,
+        "Kaldor-Talm": 24,
+        "Solvik-Talm": 8,
+        "Mireth-Pesk": 24
+      },
+      "gemma4": {
+        "Kaldor-Pesk": 2,
+        "Kaldor-Talm": 2,
+        "Solvik-Talm": 2,
+        "Mireth-Pesk": 2
+      }
+    },
+    "piece_neighbors_summary": {
+      "Kaldor-Krim": [
+        [
+          "Zup-rim-Tiv",
+          "rim",
+          1,
+          {
+            "qwen4": 0,
+            "raskoll": 0,
+            "ember1": 0
+          }
+        ],
+        [
+          "Bex-rim-Ral",
+          "rim",
+          1,
+          {
+            "qwen4": 0,
+            "raskoll": 0,
+            "ember1": 0
+          }
+        ],
+        [
+          "Mor-rim-Coz",
+          "rim",
+          1,
+          {
+            "qwen4": 0,
+            "raskoll": 0,
+            "ember1": 0
+          }
+        ],
+        [
+          "Fin-rim-Hek",
+          "rim",
+          1,
+          {
+            "qwen4": 0,
+            "raskoll": 0,
+            "ember1": 0
+          }
+        ]
+      ],
+      "Kaldor-Noren": [
+        [
+          "Mor-oren-Coz",
+          "oren",
+          1,
+          {
+            "qwen4": 0,
+            "raskoll": 0,
+            "ember1": 0
+          }
+        ],
+        [
+          "Fin-oren-Hek",
+          "oren",
+          1,
+          {
+            "qwen4": 0,
+            "raskoll": 0,
+            "ember1": 0
+          }
+        ],
+        [
+          "Gok-oren-Jom",
+          "oren",
+          1,
+          {
+            "qwen4": 0,
+            "raskoll": 0,
+            "ember1": 0
+          }
+        ],
+        [
+          "Lev-oren-Nax",
+          "oren",
+          2,
+          {
+            "qwen4": 0,
+            "raskoll": 0,
+            "ember1": 0
+          }
+        ]
+      ],
+      "Solvik-Dran": [
+        [
+          "Gok-vik-Jom",
+          "vik",
+          1,
+          {
+            "qwen4": 0,
+            "raskoll": 0,
+            "ember1": 0
+          }
+        ],
+        [
+          "Lev-vik-Nax",
+          "vik",
+          1,
+          {
+            "qwen4": 0,
+            "raskoll": 0,
+            "ember1": 0
+          }
+        ],
+        [
+          "Paz-vik-Qil",
+          "vik",
+          1,
+          {
+            "qwen4": 0,
+            "raskoll": 0,
+            "ember1": 0
+          }
+        ],
+        [
+          "Wim-vik-Vob",
+          "vik",
+          1,
+          {
+            "qwen4": 0,
+            "raskoll": 0,
+            "ember1": 0
+          }
+        ]
+      ],
+      "Mireth-Kov": [
+        [
+          "Paz-th-Qil",
+          "th",
+          1,
+          {
+            "qwen4": 0,
+            "raskoll": 0,
+            "ember1": 0
+          }
+        ],
+        [
+          "Wim-th-Vob",
+          "th",
+          1,
+          {
+            "qwen4": 0,
+            "raskoll": 0,
+            "ember1": 0
+          }
+        ],
+        [
+          "Zup-th-Tiv",
+          "th",
+          1,
+          {
+            "qwen4": 0,
+            "raskoll": 0,
+            "ember1": 0
+          }
+        ],
+        [
+          "Bex-th-Ral",
+          "th",
+          1,
+          {
+            "qwen4": 0,
+            "raskoll": 0,
+            "ember1": 0
+          }
+        ]
+      ]
+    },
+    "zero_neighbors_verified_count": 16
+  },
+  "seed44": {
+    "seed": 44,
+    "entities": [
+      "Vornix-Talen",
+      "Vornix-Bresk",
+      "Corven-Zalk",
+      "Hestir-Molv"
+    ],
+    "models": {
+      "qwen4": {
+        "per_entity_key_counts": {
+          "Vornix-Talen": 56,
+          "Vornix-Bresk": 72,
+          "Corven-Zalk": 40,
+          "Hestir-Molv": 56
+        },
+        "per_entity_pieces": {
+          "Vornix-Talen": [
+            " V",
+            "orn",
+            "ix",
+            "-T",
+            "alen"
+          ],
+          "Vornix-Bresk": [
+            " V",
+            "orn",
+            "ix",
+            "-B",
+            "res",
+            "k"
+          ],
+          "Corven-Zalk": [
+            " Cor",
+            "ven",
+            "-Z",
+            "alk"
+          ],
+          "Hestir-Molv": [
+            " H",
+            "est",
+            "ir",
+            "-M",
+            "olv"
+          ]
+        },
+        "merged_unique_keys": 200,
+        "shared_pair_overlap": 24,
+        "indep_cross_overlap": 0
+      },
+      "raskoll": {
+        "per_entity_key_counts": {
+          "Vornix-Talen": 28,
+          "Vornix-Bresk": 36,
+          "Corven-Zalk": 20,
+          "Hestir-Molv": 28
+        },
+        "per_entity_pieces": {
+          "Vornix-Talen": [
+            " V",
+            "orn",
+            "ix",
+            "-T",
+            "alen"
+          ],
+          "Vornix-Bresk": [
+            " V",
+            "orn",
+            "ix",
+            "-B",
+            "res",
+            "k"
+          ],
+          "Corven-Zalk": [
+            " Cor",
+            "ven",
+            "-Z",
+            "alk"
+          ],
+          "Hestir-Molv": [
+            " H",
+            "est",
+            "ir",
+            "-M",
+            "olv"
+          ]
+        },
+        "merged_unique_keys": 100,
+        "shared_pair_overlap": 12,
+        "indep_cross_overlap": 0
+      },
+      "ember1": {
+        "per_entity_key_counts": {
+          "Vornix-Talen": 72,
+          "Vornix-Bresk": 96,
+          "Corven-Zalk": 48,
+          "Hestir-Molv": 96
+        },
+        "per_entity_pieces": {
+          "Vornix-Talen": [
+            " V",
+            "orn",
+            "ix",
+            "-T",
+            "alen"
+          ],
+          "Vornix-Bresk": [
+            " V",
+            "orn",
+            "ix",
+            "-B",
+            "res",
+            "k"
+          ],
+          "Corven-Zalk": [
+            " Cor",
+            "ven",
+            "-Z",
+            "alk"
+          ],
+          "Hestir-Molv": [
+            " H",
+            "est",
+            "ir",
+            "-M",
+            "ol",
+            "v"
+          ]
+        },
+        "merged_unique_keys": 288,
+        "shared_pair_overlap": 24,
+        "indep_cross_overlap": 0
+      },
+      "gemma4": {
+        "per_entity_key_counts": {
+          "Vornix-Talen": 5,
+          "Vornix-Bresk": 6,
+          "Corven-Zalk": 4,
+          "Hestir-Molv": 5
+        },
+        "per_entity_pieces": {
+          "Vornix-Talen": [
+            " V",
+            "orn",
+            "ix",
+            "-",
+            "T",
+            "alen"
+          ],
+          "Vornix-Bresk": [
+            " V",
+            "orn",
+            "ix",
+            "-",
+            "B",
+            "res",
+            "k"
+          ],
+          "Corven-Zalk": [
+            " Cor",
+            "ven",
+            "-",
+            "Z",
+            "alk"
+          ],
+          "Hestir-Molv": [
+            " H",
+            "est",
+            "ir",
+            "-",
+            "Mol",
+            "v"
+          ]
+        },
+        "merged_unique_keys": 17,
+        "shared_pair_overlap": 3,
+        "indep_cross_overlap": 0
+      }
+    },
+    "prefix_neighbor_target_hits": {
+      "qwen4": {
+        "Vornix-Quil": 24,
+        "Vornix-Parn": 24,
+        "Corven-Parn": 8,
+        "Hestir-Quil": 24
+      },
+      "raskoll": {
+        "Vornix-Quil": 12,
+        "Vornix-Parn": 12,
+        "Corven-Parn": 4,
+        "Hestir-Quil": 12
+      },
+      "ember1": {
+        "Vornix-Quil": 24,
+        "Vornix-Parn": 24,
+        "Corven-Parn": 8,
+        "Hestir-Quil": 24
+      },
+      "gemma4": {
+        "Vornix-Quil": 3,
+        "Vornix-Parn": 3,
+        "Corven-Parn": 2,
+        "Hestir-Quil": 3
+      }
+    },
+    "piece_neighbors_summary": {
+      "Vornix-Talen": [
+        [
+          "Kip-alen-Sot",
+          "alen",
+          1,
+          {
+            "qwen4": 0,
+            "raskoll": 0,
+            "ember1": 0
+          }
+        ],
+        [
+          "Zon-alen-Rik",
+          "alen",
+          1,
+          {
+            "qwen4": 0,
+            "raskoll": 0,
+            "ember1": 0
+          }
+        ],
+        [
+          "Fev-alen-Peb",
+          "alen",
+          1,
+          {
+            "qwen4": 0,
+            "raskoll": 0,
+            "ember1": 0
+          }
+        ],
+        [
+          "Duk-alen-Nov",
+          "alen",
+          1,
+          {
+            "qwen4": 0,
+            "raskoll": 0,
+            "ember1": 0
+          }
+        ]
+      ],
+      "Vornix-Bresk": [
+        [
+          "Fev-res-Peb",
+          "res",
+          1,
+          {
+            "qwen4": 0,
+            "raskoll": 0,
+            "ember1": 0
+          }
+        ],
+        [
+          "Duk-res-Nov",
+          "res",
+          1,
+          {
+            "qwen4": 0,
+            "raskoll": 0,
+            "ember1": 0
+          }
+        ],
+        [
+          "Waz-res-Jaz",
+          "res",
+          1,
+          {
+            "qwen4": 0,
+            "raskoll": 0,
+            "ember1": 0
+          }
+        ],
+        [
+          "Gip-res-Mek",
+          "res",
+          1,
+          {
+            "qwen4": 0,
+            "raskoll": 0,
+            "ember1": 0
+          }
+        ]
+      ],
+      "Corven-Zalk": [
+        [
+          "Waz-ven-Jaz",
+          "ven",
+          1,
+          {
+            "qwen4": 0,
+            "raskoll": 0,
+            "ember1": 0
+          }
+        ],
+        [
+          "Lum-ven-Tov",
+          "ven",
+          1,
+          {
+            "qwen4": 0,
+            "raskoll": 0,
+            "ember1": 0
+          }
+        ],
+        [
+          "Yax-ven-Qal",
+          "ven",
+          1,
+          {
+            "qwen4": 0,
+            "raskoll": 0,
+            "ember1": 0
+          }
+        ],
+        [
+          "Zon-ven-Rik",
+          "ven",
+          1,
+          {
+            "qwen4": 0,
+            "raskoll": 0,
+            "ember1": 0
+          }
+        ]
+      ],
+      "Hestir-Molv": [
+        [
+          "Lum-est-Tov",
+          "est",
+          1,
+          {
+            "qwen4": 0,
+            "raskoll": 0,
+            "ember1": 0
+          }
+        ],
+        [
+          "Yax-est-Qal",
+          "est",
+          1,
+          {
+            "qwen4": 0,
+            "raskoll": 0,
+            "ember1": 0
+          }
+        ],
+        [
+          "Zon-est-Rik",
+          "est",
+          1,
+          {
+            "qwen4": 0,
+            "raskoll": 0,
+            "ember1": 0
+          }
+        ],
+        [
+          "Fev-est-Peb",
+          "est",
+          1,
+          {
+            "qwen4": 0,
+            "raskoll": 0,
+            "ember1": 0
+          }
+        ]
+      ]
+    },
+    "zero_neighbors_verified_count": 16
+  }
+}

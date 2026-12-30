@@ -1,0 +1,30 @@
+{
+  "seed": 42,
+  "file": "data\\11_ple_sensitivity\\synth_seed42.json",
+  "sha256": "c637204cd6aa760a0062a5204a9d8174f0919630b2eb2b15a89a2e7cdb7e085b",
+  "n_disjoint_names": 224,
+  "trigger_id": 97198,
+  "trigger_pos": 2,
+  "prefix_up_to_trigger": [
+    13587,
+    236787,
+    97198
+  ],
+  "velvet_id": 103691,
+  "id0": 236771,
+  "id1": 236770,
+  "counts": {
+    "rec2": {
+      "calib": 64,
+      "train": 128,
+      "test_T1": 256,
+      "test_T2": 256
+    },
+    "rec4": {
+      "calib": 64,
+      "train": 128,
+      "test_T1": 256,
+      "test_T2": 256
+    }
+  }
+}

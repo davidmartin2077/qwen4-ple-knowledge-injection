@@ -1,0 +1,57 @@
+{
+  "study": "14_ple_existing_capability",
+  "frozen_at_utc": "2026-12-29T19:23:41.706645+00:00",
+  "uci_zip_sha256": "afc26626d710899948693e1a61405dce197f57ffa719fa1130d346b4cc095343",
+  "models_order": [
+    "gemma4",
+    "ember1",
+    "raskoll",
+    "qwen4"
+  ],
+  "seeds": {
+    "train_patch_reset": 42,
+    "a_shuffle": 1402,
+    "boot_14a": 1401
+  },
+  "file_hashes": {
+    "docs/14_ple_existing_capability.md": {
+      "raw_sha256": "deb6e7fe8ce1fc28c6da347f51aa3fe56e180aaecb6af91af1a8586135f63be9",
+      "lf_sha256": "deb6e7fe8ce1fc28c6da347f51aa3fe56e180aaecb6af91af1a8586135f63be9",
+      "bytes": 17219
+    },
+    "data/14_ple_capability/study14_splits.json": {
+      "raw_sha256": "04c9f550558453d7faebda7390f30228edac9030dbe70e321fcf5f4bafaedf0a",
+      "lf_sha256": "75b3f83d401b3e33bc4c989f2d1f884a56e155b5f3c82e9c33777057cfeee766",
+      "bytes": 333623
+    },
+    "experiments/14_ple_capability/00_freeze_manifest.py": {
+      "raw_sha256": "59cbcf673a39d8ac74549fd86f64bba4d7e4f8ea53fb723b00fb18ed3714d69e",
+      "lf_sha256": "59cbcf673a39d8ac74549fd86f64bba4d7e4f8ea53fb723b00fb18ed3714d69e",
+      "bytes": 2207
+    },
+    "experiments/14_ple_capability/01_build_dataset.py": {
+      "raw_sha256": "0e8c3df1b54fd5934b72dc0d03c75f70614ce8a192035072f5321b5ba8fc53b7",
+      "lf_sha256": "0e8c3df1b54fd5934b72dc0d03c75f70614ce8a192035072f5321b5ba8fc53b7",
+      "bytes": 13265
+    },
+    "experiments/14_ple_capability/02_score_and_report.py": {
+      "raw_sha256": "cf25c97b048bcdd46f6722e9bc7a32ef877d8ce105de8f2fa5c37adb9ab74c32",
+      "lf_sha256": "cf25c97b048bcdd46f6722e9bc7a32ef877d8ce105de8f2fa5c37adb9ab74c32",
+      "bytes": 57701
+    },
+    "experiments/14_ple_capability/03_run_model.py": {
+      "raw_sha256": "137926ff7eebd7925477f678f6d9a5c13676dfa711dc7d0a573346c555af6ab9",
+      "lf_sha256": "137926ff7eebd7925477f678f6d9a5c13676dfa711dc7d0a573346c555af6ab9",
+      "bytes": 40524
+    }
+  },
+  "environment": {
+    "python": "3.13.7",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "torch": "2.6.0+cu124",
+    "transformers": "5.28.0.dev0",
+    "sklearn": "1.8.0",
+    "cuda_available": true,
+    "gpu_name": "NVIDIA GeForce RTX 4080 SUPER"
+  }
+}

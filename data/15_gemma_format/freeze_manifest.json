@@ -1,0 +1,103 @@
+{
+  "study": "15_gemma_format_vs_capability",
+  "frozen_at_utc": "2026-12-30T07:42:09.941253+00:00",
+  "uci_zip_sha256": "afc26626d710899948693e1a61405dce197f57ffa719fa1130d346b4cc095343",
+  "gemma4_checkpoint": {
+    "dir": "F:\\LLM-Models\\study10_hf\\gemma4_e2b_it",
+    "revision": "4adf15748de9e1a0097b6274cee9c15836c41c37",
+    "config_sha256": "1b28f3d2c3100f6c594754b81107428bd7b822a7f48272ca681dae9d2ec38330",
+    "tokenizer_sha256": "ab26b2add729e6f645bd869f228f14190a06615538f3be6f7786f33d13d78ad2",
+    "safetensors_head16_sha256": "16148591674b4adb"
+  },
+  "seeds": {
+    "train_patch": 42,
+    "orthogonal_controls": 1503,
+    "bootstrap": 1501
+  },
+  "file_hashes": {
+    "docs/15_gemma_format_vs_capability.md": {
+      "raw_sha256": "97a65d7951413d608eb639a1add4a69cb3e6024f5678a86ed8d7f4e8741fcb3e",
+      "lf_sha256": "97a65d7951413d608eb639a1add4a69cb3e6024f5678a86ed8d7f4e8741fcb3e",
+      "bytes": 19032
+    },
+    "data/14_ple_capability/study14_splits.json": {
+      "raw_sha256": "04c9f550558453d7faebda7390f30228edac9030dbe70e321fcf5f4bafaedf0a",
+      "lf_sha256": "75b3f83d401b3e33bc4c989f2d1f884a56e155b5f3c82e9c33777057cfeee766",
+      "bytes": 333623
+    },
+    "data/15_gemma_format/eval_inputs_unlabeled.json": {
+      "raw_sha256": "e9f65724e52d83926e4b285ea1bde261a7504f4480aa78283de8623b7a52b2c2",
+      "lf_sha256": "300c2b24a34866dc4bb2271083f8a39dd5cc461eb2ad53a08b9675bdc8b6845c",
+      "bytes": 122841
+    },
+    "data/15_gemma_format/eval_labels_sealed.json": {
+      "raw_sha256": "dbec1957182774bfa76515c047d2cfb4d6b534b8c3199dbea752bafcf544d6f2",
+      "lf_sha256": "0eaed2302dee0af5463cec6defb98f2eca48e0124ca5cf3ea85bf5af06ecb803",
+      "bytes": 132348
+    },
+    "experiments/10_cross_arch/model_adapters.py": {
+      "raw_sha256": "5f6aa4c07c13ddba4ce7c8659b285a81ec91e86cea9afbf10e01dfb69342bacb",
+      "lf_sha256": "5f6aa4c07c13ddba4ce7c8659b285a81ec91e86cea9afbf10e01dfb69342bacb",
+      "bytes": 32917
+    },
+    "experiments/14_ple_capability/01_build_dataset.py": {
+      "raw_sha256": "0e8c3df1b54fd5934b72dc0d03c75f70614ce8a192035072f5321b5ba8fc53b7",
+      "lf_sha256": "0e8c3df1b54fd5934b72dc0d03c75f70614ce8a192035072f5321b5ba8fc53b7",
+      "bytes": 13265
+    },
+    "experiments/14_ple_capability/03_run_model.py": {
+      "raw_sha256": "137926ff7eebd7925477f678f6d9a5c13676dfa711dc7d0a573346c555af6ab9",
+      "lf_sha256": "137926ff7eebd7925477f678f6d9a5c13676dfa711dc7d0a573346c555af6ab9",
+      "bytes": 40524
+    },
+    "experiments/15_gemma_format/00_freeze_manifest.py": {
+      "raw_sha256": "d1fdab227afd9008700f5d8fa24c5e1cff7a954dc3a3f56d7cf9198b94a79fc9",
+      "lf_sha256": "d1fdab227afd9008700f5d8fa24c5e1cff7a954dc3a3f56d7cf9198b94a79fc9",
+      "bytes": 3602
+    },
+    "experiments/15_gemma_format/01_build_dataset.py": {
+      "raw_sha256": "d3a2e43faf50769fe8cb29890312f211123a98d0ea094b56d830560af923bf1b",
+      "lf_sha256": "d3a2e43faf50769fe8cb29890312f211123a98d0ea094b56d830560af923bf1b",
+      "bytes": 9751
+    },
+    "experiments/15_gemma_format/02_score_and_report.py": {
+      "raw_sha256": "565f1a1cda7966f43020011b00d81dca71874ebc086e769d24cf43900a4bbaa3",
+      "lf_sha256": "565f1a1cda7966f43020011b00d81dca71874ebc086e769d24cf43900a4bbaa3",
+      "bytes": 54742
+    },
+    "experiments/15_gemma_format/03_replay_and_train.py": {
+      "raw_sha256": "686f80d99e1f5887e4a2ebef9a9cb4879f38b389951a92f2edda02f6159b968b",
+      "lf_sha256": "686f80d99e1f5887e4a2ebef9a9cb4879f38b389951a92f2edda02f6159b968b",
+      "bytes": 16332
+    },
+    "experiments/15_gemma_format/04_fit_direction.py": {
+      "raw_sha256": "efdcb7ba9845abd744c8ed4ecb4056f5260be802988ba0edde7761f8196654a3",
+      "lf_sha256": "efdcb7ba9845abd744c8ed4ecb4056f5260be802988ba0edde7761f8196654a3",
+      "bytes": 10785
+    },
+    "experiments/15_gemma_format/05_run_formal_and_intervene.py": {
+      "raw_sha256": "672bfe41d4e5b2244bc30a524f76083b320a6206875384166f988bd818a0ba2f",
+      "lf_sha256": "672bfe41d4e5b2244bc30a524f76083b320a6206875384166f988bd818a0ba2f",
+      "bytes": 18068
+    },
+    "results/14_ple_capability/gemma4/patch_A_real.pt": {
+      "raw_sha256": "7c336c955e54c8ccd331800642b9f9d3533cbb5745e879364c64bd2dd871c2bc",
+      "lf_sha256": "7c336c955e54c8ccd331800642b9f9d3533cbb5745e879364c64bd2dd871c2bc",
+      "bytes": 37301
+    },
+    "results/14_ple_capability/gemma4/patch_A_shuffle.pt": {
+      "raw_sha256": "8c4be461c19c8801ef2f70dc4e8fcc0dbf8e211519a34e886cd382178ef18ba2",
+      "lf_sha256": "b2c719b42c5910616fd0bf64578eeace8dd266d56c9aed4083d8d24bf8b66784",
+      "bytes": 37316
+    }
+  },
+  "environment": {
+    "python": "3.13.7",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "torch": "2.6.0+cu124",
+    "transformers": "5.28.0.dev0",
+    "numpy": "2.3.5",
+    "cuda_available": true,
+    "gpu_name": "NVIDIA GeForce RTX 4080 SUPER"
+  }
+}

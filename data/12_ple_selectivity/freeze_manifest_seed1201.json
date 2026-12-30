@@ -1,0 +1,67 @@
+{
+  "study": "12_signal_vs_selectivity",
+  "frozen_at_utc": "2026-12-28T19:34:04.192098+00:00",
+  "seed": 1201,
+  "n_groups": 128,
+  "n_prompts_T1": 2048,
+  "n_prompts_T2": 2048,
+  "n_formal_inference_records_planned": 12288,
+  "dataset_file": "data\\12_ple_selectivity\\dataset_seed1201.json",
+  "dataset_sha256": "c6e235203a946dc5609761ea2611a6d8af8b9cba798950ba3e330b508a00940b",
+  "study11_excluded_count": 224,
+  "study11_synth_sha256": "cca5f1c361bf713dd2a821a0966f9c0ce00455fd656942f99a0ecc9a2b06e132",
+  "sampling_stats": {
+    "total_candidates_drawn": 261,
+    "n_pairs_formed": 128,
+    "n_unique_selected_names": 256,
+    "n_unpaired_leftover_in_buckets": 1,
+    "unpaired_leftover_buckets": {
+      "(3, 3, 4, 3)": "Fumel"
+    },
+    "rejections_by_reason": {
+      "reserved_word": 2,
+      "duplicate_generated": 2
+    },
+    "selected_pair_bucket_distribution": {
+      "(3, 3, 3, 3)": 93,
+      "(3, 3, 4, 3)": 19,
+      "(4, 4, 4, 4)": 16
+    }
+  },
+  "prompt_token_length_distribution": {
+    "T1": {
+      "36": 1488,
+      "38": 304,
+      "39": 256
+    },
+    "T2": {
+      "43": 1792,
+      "46": 256
+    }
+  },
+  "tokenizer_checks": {
+    "expected_prefix": [
+      13587,
+      236787,
+      97198
+    ],
+    "trigger_id": 97198,
+    "trigger_pos": 2,
+    "velvet_id": 103691,
+    "id0": 236771,
+    "id1": 236770,
+    "all_4096_prompts_verified": true
+  },
+  "code_hashes": {
+    "01_build_dataset.py": "e14a412ba724300eb8d89d99601d8d37fae8e3409ba1c6dac33bd0b281a3fe51",
+    "03_score_and_report.py": "b7f0725775695076ba9afa87400547b004c1f348f7ce00cb3f5dc8023f0d59c3"
+  },
+  "environment": {
+    "python": "3.13.7",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "torch": "2.6.0+cu124",
+    "transformers": "5.28.0.dev0",
+    "cuda_available": true,
+    "gpu_name": "NVIDIA GeForce RTX 4080 SUPER"
+  }
+}

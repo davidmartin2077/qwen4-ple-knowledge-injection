@@ -1,0 +1,84 @@
+{
+  "study": "13_cross_arch_signal_amplification",
+  "frozen_at_utc": "2026-12-28T20:26:15.516608+00:00",
+  "seeds": {
+    "train_shuffle": 42,
+    "boot_13a": 42,
+    "boot_13b": 1201
+  },
+  "models_planned": [
+    "ember1",
+    "raskoll",
+    "qwen4"
+  ],
+  "historical_reference": "gemma4",
+  "datasets": {
+    "data/11_ple_sensitivity/synth_seed42.json": {
+      "raw_sha256": "cca5f1c361bf713dd2a821a0966f9c0ce00455fd656942f99a0ecc9a2b06e132",
+      "lf_sha256": "c637204cd6aa760a0062a5204a9d8174f0919630b2eb2b15a89a2e7cdb7e085b",
+      "bytes": 1636310
+    },
+    "data/11_ple_sensitivity/condaqa_dev32_ids.json": {
+      "raw_sha256": "8768b67e4e851c071800d744e539f042cbc49e7cd0de382833c33af122513d2e",
+      "lf_sha256": "b3b598ea2d14191106fb0e76608d30dbecafce31787406e7548e8e715a74d8fd",
+      "bytes": 5818
+    },
+    "data/12_ple_selectivity/dataset_seed1201.json": {
+      "raw_sha256": "c6e235203a946dc5609761ea2611a6d8af8b9cba798950ba3e330b508a00940b",
+      "lf_sha256": "0e8291940524762d84a431d0a62ba6561e6c6f8e2951d8bef56248ecfb3339b0",
+      "bytes": 3977258
+    }
+  },
+  "dataset_disjointness": {
+    "13a_rec2_unique_names": 112,
+    "13b_unique_names": 256,
+    "overlap_count": 0
+  },
+  "code_and_protocol_hashes": {
+    "docs/13_cross_arch_signal_amplification.md": {
+      "raw_sha256": "7569e9682e129926d168670869acb342e9f7ca2a0e270aa19063848a1cfc2ab5",
+      "lf_sha256": "7569e9682e129926d168670869acb342e9f7ca2a0e270aa19063848a1cfc2ab5",
+      "bytes": 17559
+    },
+    "experiments/13_cross_arch_signal/01_score_and_report.py": {
+      "raw_sha256": "53b0ba09d21437c18998dc58adf7a30da5a4ca0c1bdc1257ac75f93a9e2fc22a",
+      "lf_sha256": "53b0ba09d21437c18998dc58adf7a30da5a4ca0c1bdc1257ac75f93a9e2fc22a",
+      "bytes": 69013
+    },
+    "experiments/13_cross_arch_signal/02_freeze_manifest.py": {
+      "raw_sha256": "53b9074c91dde205d0aa7dfe375103be4ec21934beade519fd337789ac92fda6",
+      "lf_sha256": "53b9074c91dde205d0aa7dfe375103be4ec21934beade519fd337789ac92fda6",
+      "bytes": 4636
+    },
+    "experiments/13_cross_arch_signal/03_run_model.py": {
+      "raw_sha256": "859305b6809ea6dfc157448314993317a9c53dfbbd9dc5e22802e0d7449d0677",
+      "lf_sha256": "859305b6809ea6dfc157448314993317a9c53dfbbd9dc5e22802e0d7449d0677",
+      "bytes": 61355
+    }
+  },
+  "environment": {
+    "python": "3.13.7",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "torch": "2.6.0+cu124",
+    "transformers": "5.28.0.dev0",
+    "cuda_available": true,
+    "gpu_name": "NVIDIA GeForce RTX 4080 SUPER"
+  },
+  "deviations_and_fixes": [
+    {
+      "timestamp_utc": "2026-12-28T21:19:51.871552+00:00",
+      "file": "experiments/13_cross_arch_signal/03_run_model.py",
+      "reason": "Fix 5-tuple unpack of mod06.load_model_and_gguf_ple in Study13Qwen4Adapter.__init__ (affects qwen4 loader only; ember1 & raskoll unaffected).",
+      "before_hash": {
+        "raw_sha256": "524a6c2bc89ed2524c9cd159b291f2e075e4df813cfc57e99b27bf7bc0d11e40",
+        "lf_sha256": "524a6c2bc89ed2524c9cd159b291f2e075e4df813cfc57e99b27bf7bc0d11e40",
+        "bytes": 61352
+      },
+      "after_hash": {
+        "raw_sha256": "859305b6809ea6dfc157448314993317a9c53dfbbd9dc5e22802e0d7449d0677",
+        "lf_sha256": "859305b6809ea6dfc157448314993317a9c53dfbbd9dc5e22802e0d7449d0677",
+        "bytes": 61355
+      }
+    }
+  ]
+}

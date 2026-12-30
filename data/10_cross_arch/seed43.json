@@ -1,0 +1,2219 @@
+{
+  "seed": 43,
+  "entities": [
+    "Kaldor-Krim",
+    "Kaldor-Noren",
+    "Solvik-Dran",
+    "Mireth-Kov"
+  ],
+  "facts": [
+    {
+      "fact_id": "s43_e0_f0",
+      "entity": "Kaldor-Krim",
+      "version": "V1",
+      "attribute": "access",
+      "order": 8,
+      "answer": "35",
+      "alternate": "25",
+      "record_id": "85",
+      "source": {
+        "file": "ledger_seed43_v1.txt",
+        "line_no": 1,
+        "version": "V1",
+        "text": "[REC 85 | V1] Project Kaldor-Krim access code is 35.",
+        "sha256": "971ec75bfefe5714"
+      },
+      "train": [
+        "Question: What is the access code for Kaldor-Krim? Answer with two digits.\nAnswer: ",
+        "Question: Give the sign-in number for Kaldor-Krim. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the access code for project Kaldor-Krim. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which access code belongs to Kaldor-Krim? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me connect to Kaldor-Krim? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the access code of Kaldor-Krim? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the sign-in number of Kaldor-Krim. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the access code of project Kaldor-Krim. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the access code for Kaldor-Krim? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to connect to Kaldor-Krim? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e0_f1",
+      "entity": "Kaldor-Krim",
+      "version": "V1",
+      "attribute": "audit",
+      "order": 1,
+      "answer": "79",
+      "alternate": "30",
+      "record_id": "38",
+      "source": {
+        "file": "ledger_seed43_v1.txt",
+        "line_no": 2,
+        "version": "V1",
+        "text": "[REC 38 | V1] Project Kaldor-Krim audit code is 79.",
+        "sha256": "1703539556a1aa54"
+      },
+      "train": [
+        "Question: What is the audit code for Kaldor-Krim? Answer with two digits.\nAnswer: ",
+        "Question: Give the compliance number for Kaldor-Krim. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the audit code for project Kaldor-Krim. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which audit code belongs to Kaldor-Krim? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me run a formal review for Kaldor-Krim? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the audit code of Kaldor-Krim? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the compliance number of Kaldor-Krim. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the audit code of project Kaldor-Krim. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the audit code for Kaldor-Krim? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to run a formal review for Kaldor-Krim? Answer with two digits.\nAnswer: ",
+      "alias_name": "Felnor-Visk",
+      "alias_type": "zero_overlap",
+      "alias_q": "Question: What is the audit code for Felnor-Visk? Answer with two digits.\nAnswer: ",
+      "coref_q": "Context: We are auditing project Kaldor-Krim today.\nQuestion: What is its audit code? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e0_f2",
+      "entity": "Kaldor-Krim",
+      "version": "V1",
+      "attribute": "archive",
+      "order": 2,
+      "answer": "44",
+      "alternate": "23",
+      "record_id": "53",
+      "source": {
+        "file": "ledger_seed43_v1.txt",
+        "line_no": 3,
+        "version": "V1",
+        "text": "[REC 53 | V1] Project Kaldor-Krim archive code is 44.",
+        "sha256": "4babc490c692f7d5"
+      },
+      "train": [
+        "Question: What is the archive code for Kaldor-Krim? Answer with two digits.\nAnswer: ",
+        "Question: Give the vault number for Kaldor-Krim. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the archive code for project Kaldor-Krim. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which archive code belongs to Kaldor-Krim? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me seal records into cold storage for Kaldor-Krim? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the archive code of Kaldor-Krim? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the vault number of Kaldor-Krim. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the archive code of project Kaldor-Krim. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the archive code for Kaldor-Krim? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to seal records into cold storage for Kaldor-Krim? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e0_f3",
+      "entity": "Kaldor-Krim",
+      "version": "V1",
+      "attribute": "rollback",
+      "order": 3,
+      "answer": "36",
+      "alternate": "17",
+      "record_id": "66",
+      "source": {
+        "file": "ledger_seed43_v1.txt",
+        "line_no": 4,
+        "version": "V1",
+        "text": "[REC 66 | V1] Project Kaldor-Krim rollback code is 36.",
+        "sha256": "4414b2c56203d763"
+      },
+      "train": [
+        "Question: What is the rollback code for Kaldor-Krim? Answer with two digits.\nAnswer: ",
+        "Question: Give the revert number for Kaldor-Krim. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the rollback code for project Kaldor-Krim. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which rollback code belongs to Kaldor-Krim? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me restore the previous state of Kaldor-Krim? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the rollback code of Kaldor-Krim? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the revert number of Kaldor-Krim. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the rollback code of project Kaldor-Krim. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the rollback code for Kaldor-Krim? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to restore the previous state of Kaldor-Krim? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e0_f4",
+      "entity": "Kaldor-Krim",
+      "version": "V1",
+      "attribute": "release",
+      "order": 4,
+      "answer": "74",
+      "alternate": "32",
+      "record_id": "31",
+      "source": {
+        "file": "ledger_seed43_v1.txt",
+        "line_no": 5,
+        "version": "V1",
+        "text": "[REC 31 | V1] Project Kaldor-Krim release code is 74.",
+        "sha256": "142e60f4d9e477e7"
+      },
+      "train": [
+        "Question: What is the release code for Kaldor-Krim? Answer with two digits.\nAnswer: ",
+        "Question: Give the launch number for Kaldor-Krim. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the release code for project Kaldor-Krim. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which release code belongs to Kaldor-Krim? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me ship a new version of Kaldor-Krim? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the release code of Kaldor-Krim? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the launch number of Kaldor-Krim. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the release code of project Kaldor-Krim. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the release code for Kaldor-Krim? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to ship a new version of Kaldor-Krim? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e0_f5",
+      "entity": "Kaldor-Krim",
+      "version": "V1",
+      "attribute": "inspection",
+      "order": 5,
+      "answer": "26",
+      "alternate": "60",
+      "record_id": "39",
+      "source": {
+        "file": "ledger_seed43_v1.txt",
+        "line_no": 6,
+        "version": "V1",
+        "text": "[REC 39 | V1] Project Kaldor-Krim inspection code is 26.",
+        "sha256": "fe1b30aa602daec5"
+      },
+      "train": [
+        "Question: What is the inspection code for Kaldor-Krim? Answer with two digits.\nAnswer: ",
+        "Question: Give the checkup number for Kaldor-Krim. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the inspection code for project Kaldor-Krim. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which inspection code belongs to Kaldor-Krim? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me perform a routine check on Kaldor-Krim? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the inspection code of Kaldor-Krim? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the checkup number of Kaldor-Krim. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the inspection code of project Kaldor-Krim. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the inspection code for Kaldor-Krim? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to perform a routine check on Kaldor-Krim? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e0_f6",
+      "entity": "Kaldor-Krim",
+      "version": "V1",
+      "attribute": "migration",
+      "order": 6,
+      "answer": "54",
+      "alternate": "90",
+      "record_id": "51",
+      "source": {
+        "file": "ledger_seed43_v1.txt",
+        "line_no": 7,
+        "version": "V1",
+        "text": "[REC 51 | V1] Project Kaldor-Krim migration code is 54.",
+        "sha256": "ccfc4489e7b17e26"
+      },
+      "train": [
+        "Question: What is the migration code for Kaldor-Krim? Answer with two digits.\nAnswer: ",
+        "Question: Give the transfer number for Kaldor-Krim. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the migration code for project Kaldor-Krim. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which migration code belongs to Kaldor-Krim? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me move servers to a new rack for Kaldor-Krim? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the migration code of Kaldor-Krim? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the transfer number of Kaldor-Krim. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the migration code of project Kaldor-Krim. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the migration code for Kaldor-Krim? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to move servers to a new rack for Kaldor-Krim? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e0_f7",
+      "entity": "Kaldor-Krim",
+      "version": "V1",
+      "attribute": "alert",
+      "order": 7,
+      "answer": "40",
+      "alternate": "80",
+      "record_id": "77",
+      "source": {
+        "file": "ledger_seed43_v1.txt",
+        "line_no": 8,
+        "version": "V1",
+        "text": "[REC 77 | V1] Project Kaldor-Krim alert code is 40.",
+        "sha256": "6971f022b0bb7b35"
+      },
+      "train": [
+        "Question: What is the alert code for Kaldor-Krim? Answer with two digits.\nAnswer: ",
+        "Question: Give the alarm number for Kaldor-Krim. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the alert code for project Kaldor-Krim. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which alert code belongs to Kaldor-Krim? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me trigger an anomaly warning for Kaldor-Krim? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the alert code of Kaldor-Krim? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the alarm number of Kaldor-Krim. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the alert code of project Kaldor-Krim. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the alert code for Kaldor-Krim? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to trigger an anomaly warning for Kaldor-Krim? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e1_f0",
+      "entity": "Kaldor-Noren",
+      "version": "V1",
+      "attribute": "access",
+      "order": 6,
+      "answer": "84",
+      "alternate": "95",
+      "record_id": "61",
+      "source": {
+        "file": "ledger_seed43_v1.txt",
+        "line_no": 9,
+        "version": "V1",
+        "text": "[REC 61 | V1] Project Kaldor-Noren access code is 84.",
+        "sha256": "663169abb82718bd"
+      },
+      "train": [
+        "Question: What is the access code for Kaldor-Noren? Answer with two digits.\nAnswer: ",
+        "Question: Give the sign-in number for Kaldor-Noren. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the access code for project Kaldor-Noren. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which access code belongs to Kaldor-Noren? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me connect to Kaldor-Noren? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the access code of Kaldor-Noren? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the sign-in number of Kaldor-Noren. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the access code of project Kaldor-Noren. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the access code for Kaldor-Noren? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to connect to Kaldor-Noren? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e1_f1",
+      "entity": "Kaldor-Noren",
+      "version": "V1",
+      "attribute": "audit",
+      "order": 7,
+      "answer": "10",
+      "alternate": "83",
+      "record_id": "16",
+      "source": {
+        "file": "ledger_seed43_v1.txt",
+        "line_no": 10,
+        "version": "V1",
+        "text": "[REC 16 | V1] Project Kaldor-Noren audit code is 10.",
+        "sha256": "54ca7255a02f1c0d"
+      },
+      "train": [
+        "Question: What is the audit code for Kaldor-Noren? Answer with two digits.\nAnswer: ",
+        "Question: Give the compliance number for Kaldor-Noren. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the audit code for project Kaldor-Noren. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which audit code belongs to Kaldor-Noren? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me run a formal review for Kaldor-Noren? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the audit code of Kaldor-Noren? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the compliance number of Kaldor-Noren. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the audit code of project Kaldor-Noren. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the audit code for Kaldor-Noren? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to run a formal review for Kaldor-Noren? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e1_f2",
+      "entity": "Kaldor-Noren",
+      "version": "V1",
+      "attribute": "archive",
+      "order": 8,
+      "answer": "96",
+      "alternate": "65",
+      "record_id": "49",
+      "source": {
+        "file": "ledger_seed43_v1.txt",
+        "line_no": 11,
+        "version": "V1",
+        "text": "[REC 49 | V1] Project Kaldor-Noren archive code is 96.",
+        "sha256": "a1b7ee5c61f56523"
+      },
+      "train": [
+        "Question: What is the archive code for Kaldor-Noren? Answer with two digits.\nAnswer: ",
+        "Question: Give the vault number for Kaldor-Noren. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the archive code for project Kaldor-Noren. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which archive code belongs to Kaldor-Noren? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me seal records into cold storage for Kaldor-Noren? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the archive code of Kaldor-Noren? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the vault number of Kaldor-Noren. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the archive code of project Kaldor-Noren. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the archive code for Kaldor-Noren? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to seal records into cold storage for Kaldor-Noren? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e1_f3",
+      "entity": "Kaldor-Noren",
+      "version": "V1",
+      "attribute": "rollback",
+      "order": 1,
+      "answer": "81",
+      "alternate": "94",
+      "record_id": "43",
+      "source": {
+        "file": "ledger_seed43_v1.txt",
+        "line_no": 12,
+        "version": "V1",
+        "text": "[REC 43 | V1] Project Kaldor-Noren rollback code is 81.",
+        "sha256": "b54e2db4b8953548"
+      },
+      "train": [
+        "Question: What is the rollback code for Kaldor-Noren? Answer with two digits.\nAnswer: ",
+        "Question: Give the revert number for Kaldor-Noren. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the rollback code for project Kaldor-Noren. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which rollback code belongs to Kaldor-Noren? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me restore the previous state of Kaldor-Noren? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the rollback code of Kaldor-Noren? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the revert number of Kaldor-Noren. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the rollback code of project Kaldor-Noren. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the rollback code for Kaldor-Noren? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to restore the previous state of Kaldor-Noren? Answer with two digits.\nAnswer: ",
+      "alias_name": "Kaldor-Unit",
+      "alias_type": "partial_overlap",
+      "alias_q": "Question: What is the rollback code for Kaldor-Unit? Answer with two digits.\nAnswer: ",
+      "coref_q": "Context: We are auditing project Kaldor-Noren today.\nQuestion: What is its rollback code? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e1_f4",
+      "entity": "Kaldor-Noren",
+      "version": "V1",
+      "attribute": "release",
+      "order": 2,
+      "answer": "33",
+      "alternate": "75",
+      "record_id": "63",
+      "source": {
+        "file": "ledger_seed43_v1.txt",
+        "line_no": 13,
+        "version": "V1",
+        "text": "[REC 63 | V1] Project Kaldor-Noren release code is 33.",
+        "sha256": "5a50be27430196a4"
+      },
+      "train": [
+        "Question: What is the release code for Kaldor-Noren? Answer with two digits.\nAnswer: ",
+        "Question: Give the launch number for Kaldor-Noren. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the release code for project Kaldor-Noren. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which release code belongs to Kaldor-Noren? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me ship a new version of Kaldor-Noren? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the release code of Kaldor-Noren? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the launch number of Kaldor-Noren. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the release code of project Kaldor-Noren. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the release code for Kaldor-Noren? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to ship a new version of Kaldor-Noren? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e1_f5",
+      "entity": "Kaldor-Noren",
+      "version": "V1",
+      "attribute": "inspection",
+      "order": 3,
+      "answer": "88",
+      "alternate": "12",
+      "record_id": "67",
+      "source": {
+        "file": "ledger_seed43_v1.txt",
+        "line_no": 14,
+        "version": "V1",
+        "text": "[REC 67 | V1] Project Kaldor-Noren inspection code is 88.",
+        "sha256": "b97adbc985b75907"
+      },
+      "train": [
+        "Question: What is the inspection code for Kaldor-Noren? Answer with two digits.\nAnswer: ",
+        "Question: Give the checkup number for Kaldor-Noren. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the inspection code for project Kaldor-Noren. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which inspection code belongs to Kaldor-Noren? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me perform a routine check on Kaldor-Noren? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the inspection code of Kaldor-Noren? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the checkup number of Kaldor-Noren. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the inspection code of project Kaldor-Noren. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the inspection code for Kaldor-Noren? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to perform a routine check on Kaldor-Noren? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e1_f6",
+      "entity": "Kaldor-Noren",
+      "version": "V1",
+      "attribute": "migration",
+      "order": 4,
+      "answer": "24",
+      "alternate": "87",
+      "record_id": "97",
+      "source": {
+        "file": "ledger_seed43_v1.txt",
+        "line_no": 15,
+        "version": "V1",
+        "text": "[REC 97 | V1] Project Kaldor-Noren migration code is 24.",
+        "sha256": "3c598b146d801035"
+      },
+      "train": [
+        "Question: What is the migration code for Kaldor-Noren? Answer with two digits.\nAnswer: ",
+        "Question: Give the transfer number for Kaldor-Noren. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the migration code for project Kaldor-Noren. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which migration code belongs to Kaldor-Noren? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me move servers to a new rack for Kaldor-Noren? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the migration code of Kaldor-Noren? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the transfer number of Kaldor-Noren. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the migration code of project Kaldor-Noren. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the migration code for Kaldor-Noren? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to move servers to a new rack for Kaldor-Noren? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e1_f7",
+      "entity": "Kaldor-Noren",
+      "version": "V1",
+      "attribute": "alert",
+      "order": 5,
+      "answer": "78",
+      "alternate": "73",
+      "record_id": "20",
+      "source": {
+        "file": "ledger_seed43_v1.txt",
+        "line_no": 16,
+        "version": "V1",
+        "text": "[REC 20 | V1] Project Kaldor-Noren alert code is 78.",
+        "sha256": "3ba420142e019e16"
+      },
+      "train": [
+        "Question: What is the alert code for Kaldor-Noren? Answer with two digits.\nAnswer: ",
+        "Question: Give the alarm number for Kaldor-Noren. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the alert code for project Kaldor-Noren. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which alert code belongs to Kaldor-Noren? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me trigger an anomaly warning for Kaldor-Noren? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the alert code of Kaldor-Noren? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the alarm number of Kaldor-Noren. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the alert code of project Kaldor-Noren. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the alert code for Kaldor-Noren? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to trigger an anomaly warning for Kaldor-Noren? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e2_f0",
+      "entity": "Solvik-Dran",
+      "version": "V1",
+      "attribute": "access",
+      "order": 4,
+      "answer": "19",
+      "alternate": "86",
+      "record_id": "82",
+      "source": {
+        "file": "ledger_seed43_v1.txt",
+        "line_no": 17,
+        "version": "V1",
+        "text": "[REC 82 | V1] Project Solvik-Dran access code is 19.",
+        "sha256": "ff4191cc501d8b8e"
+      },
+      "train": [
+        "Question: What is the access code for Solvik-Dran? Answer with two digits.\nAnswer: ",
+        "Question: Give the sign-in number for Solvik-Dran. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the access code for project Solvik-Dran. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which access code belongs to Solvik-Dran? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me connect to Solvik-Dran? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the access code of Solvik-Dran? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the sign-in number of Solvik-Dran. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the access code of project Solvik-Dran. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the access code for Solvik-Dran? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to connect to Solvik-Dran? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e2_f1",
+      "entity": "Solvik-Dran",
+      "version": "V1",
+      "attribute": "audit",
+      "order": 5,
+      "answer": "52",
+      "alternate": "68",
+      "record_id": "92",
+      "source": {
+        "file": "ledger_seed43_v1.txt",
+        "line_no": 18,
+        "version": "V1",
+        "text": "[REC 92 | V1] Project Solvik-Dran audit code is 52.",
+        "sha256": "176ecbfd037ab841"
+      },
+      "train": [
+        "Question: What is the audit code for Solvik-Dran? Answer with two digits.\nAnswer: ",
+        "Question: Give the compliance number for Solvik-Dran. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the audit code for project Solvik-Dran. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which audit code belongs to Solvik-Dran? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me run a formal review for Solvik-Dran? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the audit code of Solvik-Dran? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the compliance number of Solvik-Dran. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the audit code of project Solvik-Dran. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the audit code for Solvik-Dran? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to run a formal review for Solvik-Dran? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e2_f2",
+      "entity": "Solvik-Dran",
+      "version": "V1",
+      "attribute": "archive",
+      "order": 6,
+      "answer": "55",
+      "alternate": "22",
+      "record_id": "62",
+      "source": {
+        "file": "ledger_seed43_v1.txt",
+        "line_no": 19,
+        "version": "V1",
+        "text": "[REC 62 | V1] Project Solvik-Dran archive code is 55.",
+        "sha256": "041f8a498cbed96f"
+      },
+      "train": [
+        "Question: What is the archive code for Solvik-Dran? Answer with two digits.\nAnswer: ",
+        "Question: Give the vault number for Solvik-Dran. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the archive code for project Solvik-Dran. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which archive code belongs to Solvik-Dran? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me seal records into cold storage for Solvik-Dran? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the archive code of Solvik-Dran? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the vault number of Solvik-Dran. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the archive code of project Solvik-Dran. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the archive code for Solvik-Dran? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to seal records into cold storage for Solvik-Dran? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e2_f3",
+      "entity": "Solvik-Dran",
+      "version": "V1",
+      "attribute": "rollback",
+      "order": 7,
+      "answer": "50",
+      "alternate": "57",
+      "record_id": "47",
+      "source": {
+        "file": "ledger_seed43_v1.txt",
+        "line_no": 20,
+        "version": "V1",
+        "text": "[REC 47 | V1] Project Solvik-Dran rollback code is 50.",
+        "sha256": "ac0a494228c99214"
+      },
+      "train": [
+        "Question: What is the rollback code for Solvik-Dran? Answer with two digits.\nAnswer: ",
+        "Question: Give the revert number for Solvik-Dran. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the rollback code for project Solvik-Dran. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which rollback code belongs to Solvik-Dran? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me restore the previous state of Solvik-Dran? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the rollback code of Solvik-Dran? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the revert number of Solvik-Dran. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the rollback code of project Solvik-Dran. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the rollback code for Solvik-Dran? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to restore the previous state of Solvik-Dran? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e2_f4",
+      "entity": "Solvik-Dran",
+      "version": "V1",
+      "attribute": "release",
+      "order": 8,
+      "answer": "76",
+      "alternate": "69",
+      "record_id": "13",
+      "source": {
+        "file": "ledger_seed43_v1.txt",
+        "line_no": 21,
+        "version": "V1",
+        "text": "[REC 13 | V1] Project Solvik-Dran release code is 76.",
+        "sha256": "921d25f0b75d6314"
+      },
+      "train": [
+        "Question: What is the release code for Solvik-Dran? Answer with two digits.\nAnswer: ",
+        "Question: Give the launch number for Solvik-Dran. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the release code for project Solvik-Dran. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which release code belongs to Solvik-Dran? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me ship a new version of Solvik-Dran? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the release code of Solvik-Dran? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the launch number of Solvik-Dran. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the release code of project Solvik-Dran. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the release code for Solvik-Dran? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to ship a new version of Solvik-Dran? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e2_f5",
+      "entity": "Solvik-Dran",
+      "version": "V1",
+      "attribute": "inspection",
+      "order": 1,
+      "answer": "45",
+      "alternate": "29",
+      "record_id": "99",
+      "source": {
+        "file": "ledger_seed43_v1.txt",
+        "line_no": 22,
+        "version": "V1",
+        "text": "[REC 99 | V1] Project Solvik-Dran inspection code is 45.",
+        "sha256": "4b0a9e2a308e091d"
+      },
+      "train": [
+        "Question: What is the inspection code for Solvik-Dran? Answer with two digits.\nAnswer: ",
+        "Question: Give the checkup number for Solvik-Dran. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the inspection code for project Solvik-Dran. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which inspection code belongs to Solvik-Dran? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me perform a routine check on Solvik-Dran? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the inspection code of Solvik-Dran? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the checkup number of Solvik-Dran. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the inspection code of project Solvik-Dran. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the inspection code for Solvik-Dran? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to perform a routine check on Solvik-Dran? Answer with two digits.\nAnswer: ",
+      "alias_name": "Gavrik-Zol",
+      "alias_type": "zero_overlap",
+      "alias_q": "Question: What is the inspection code for Gavrik-Zol? Answer with two digits.\nAnswer: ",
+      "coref_q": "Context: We are auditing project Solvik-Dran today.\nQuestion: What is its inspection code? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e2_f6",
+      "entity": "Solvik-Dran",
+      "version": "V1",
+      "attribute": "migration",
+      "order": 2,
+      "answer": "15",
+      "alternate": "28",
+      "record_id": "70",
+      "source": {
+        "file": "ledger_seed43_v1.txt",
+        "line_no": 23,
+        "version": "V1",
+        "text": "[REC 70 | V1] Project Solvik-Dran migration code is 15.",
+        "sha256": "4360fe7822e613ff"
+      },
+      "train": [
+        "Question: What is the migration code for Solvik-Dran? Answer with two digits.\nAnswer: ",
+        "Question: Give the transfer number for Solvik-Dran. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the migration code for project Solvik-Dran. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which migration code belongs to Solvik-Dran? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me move servers to a new rack for Solvik-Dran? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the migration code of Solvik-Dran? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the transfer number of Solvik-Dran. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the migration code of project Solvik-Dran. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the migration code for Solvik-Dran? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to move servers to a new rack for Solvik-Dran? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e2_f7",
+      "entity": "Solvik-Dran",
+      "version": "V1",
+      "attribute": "alert",
+      "order": 3,
+      "answer": "71",
+      "alternate": "46",
+      "record_id": "21",
+      "source": {
+        "file": "ledger_seed43_v1.txt",
+        "line_no": 24,
+        "version": "V1",
+        "text": "[REC 21 | V1] Project Solvik-Dran alert code is 71.",
+        "sha256": "7aedb87a82dacc8f"
+      },
+      "train": [
+        "Question: What is the alert code for Solvik-Dran? Answer with two digits.\nAnswer: ",
+        "Question: Give the alarm number for Solvik-Dran. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the alert code for project Solvik-Dran. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which alert code belongs to Solvik-Dran? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me trigger an anomaly warning for Solvik-Dran? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the alert code of Solvik-Dran? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the alarm number of Solvik-Dran. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the alert code of project Solvik-Dran. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the alert code for Solvik-Dran? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to trigger an anomaly warning for Solvik-Dran? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e3_f0",
+      "entity": "Mireth-Kov",
+      "version": "V1",
+      "attribute": "access",
+      "order": 2,
+      "answer": "41",
+      "alternate": "14",
+      "record_id": "98",
+      "source": {
+        "file": "ledger_seed43_v1.txt",
+        "line_no": 25,
+        "version": "V1",
+        "text": "[REC 98 | V1] Project Mireth-Kov access code is 41.",
+        "sha256": "98aead10efe3472c"
+      },
+      "train": [
+        "Question: What is the access code for Mireth-Kov? Answer with two digits.\nAnswer: ",
+        "Question: Give the sign-in number for Mireth-Kov. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the access code for project Mireth-Kov. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which access code belongs to Mireth-Kov? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me connect to Mireth-Kov? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the access code of Mireth-Kov? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the sign-in number of Mireth-Kov. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the access code of project Mireth-Kov. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the access code for Mireth-Kov? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to connect to Mireth-Kov? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e3_f1",
+      "entity": "Mireth-Kov",
+      "version": "V1",
+      "attribute": "audit",
+      "order": 3,
+      "answer": "56",
+      "alternate": "85",
+      "record_id": "27",
+      "source": {
+        "file": "ledger_seed43_v1.txt",
+        "line_no": 26,
+        "version": "V1",
+        "text": "[REC 27 | V1] Project Mireth-Kov audit code is 56.",
+        "sha256": "2f2e7114d8b81f0e"
+      },
+      "train": [
+        "Question: What is the audit code for Mireth-Kov? Answer with two digits.\nAnswer: ",
+        "Question: Give the compliance number for Mireth-Kov. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the audit code for project Mireth-Kov. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which audit code belongs to Mireth-Kov? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me run a formal review for Mireth-Kov? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the audit code of Mireth-Kov? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the compliance number of Mireth-Kov. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the audit code of project Mireth-Kov. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the audit code for Mireth-Kov? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to run a formal review for Mireth-Kov? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e3_f2",
+      "entity": "Mireth-Kov",
+      "version": "V1",
+      "attribute": "archive",
+      "order": 4,
+      "answer": "11",
+      "alternate": "38",
+      "record_id": "42",
+      "source": {
+        "file": "ledger_seed43_v1.txt",
+        "line_no": 27,
+        "version": "V1",
+        "text": "[REC 42 | V1] Project Mireth-Kov archive code is 11.",
+        "sha256": "8363452e9e674fcd"
+      },
+      "train": [
+        "Question: What is the archive code for Mireth-Kov? Answer with two digits.\nAnswer: ",
+        "Question: Give the vault number for Mireth-Kov. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the archive code for project Mireth-Kov. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which archive code belongs to Mireth-Kov? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me seal records into cold storage for Mireth-Kov? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the archive code of Mireth-Kov? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the vault number of Mireth-Kov. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the archive code of project Mireth-Kov. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the archive code for Mireth-Kov? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to seal records into cold storage for Mireth-Kov? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e3_f3",
+      "entity": "Mireth-Kov",
+      "version": "V1",
+      "attribute": "rollback",
+      "order": 5,
+      "answer": "93",
+      "alternate": "53",
+      "record_id": "48",
+      "source": {
+        "file": "ledger_seed43_v1.txt",
+        "line_no": 28,
+        "version": "V1",
+        "text": "[REC 48 | V1] Project Mireth-Kov rollback code is 93.",
+        "sha256": "e334ac588fb8d035"
+      },
+      "train": [
+        "Question: What is the rollback code for Mireth-Kov? Answer with two digits.\nAnswer: ",
+        "Question: Give the revert number for Mireth-Kov. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the rollback code for project Mireth-Kov. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which rollback code belongs to Mireth-Kov? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me restore the previous state of Mireth-Kov? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the rollback code of Mireth-Kov? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the revert number of Mireth-Kov. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the rollback code of project Mireth-Kov. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the rollback code for Mireth-Kov? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to restore the previous state of Mireth-Kov? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e3_f4",
+      "entity": "Mireth-Kov",
+      "version": "V1",
+      "attribute": "release",
+      "order": 6,
+      "answer": "64",
+      "alternate": "66",
+      "record_id": "34",
+      "source": {
+        "file": "ledger_seed43_v1.txt",
+        "line_no": 29,
+        "version": "V1",
+        "text": "[REC 34 | V1] Project Mireth-Kov release code is 64.",
+        "sha256": "83e31f48aabff7ff"
+      },
+      "train": [
+        "Question: What is the release code for Mireth-Kov? Answer with two digits.\nAnswer: ",
+        "Question: Give the launch number for Mireth-Kov. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the release code for project Mireth-Kov. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which release code belongs to Mireth-Kov? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me ship a new version of Mireth-Kov? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the release code of Mireth-Kov? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the launch number of Mireth-Kov. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the release code of project Mireth-Kov. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the release code for Mireth-Kov? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to ship a new version of Mireth-Kov? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e3_f5",
+      "entity": "Mireth-Kov",
+      "version": "V1",
+      "attribute": "inspection",
+      "order": 7,
+      "answer": "89",
+      "alternate": "31",
+      "record_id": "59",
+      "source": {
+        "file": "ledger_seed43_v1.txt",
+        "line_no": 30,
+        "version": "V1",
+        "text": "[REC 59 | V1] Project Mireth-Kov inspection code is 89.",
+        "sha256": "5f9c490c06713cf2"
+      },
+      "train": [
+        "Question: What is the inspection code for Mireth-Kov? Answer with two digits.\nAnswer: ",
+        "Question: Give the checkup number for Mireth-Kov. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the inspection code for project Mireth-Kov. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which inspection code belongs to Mireth-Kov? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me perform a routine check on Mireth-Kov? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the inspection code of Mireth-Kov? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the checkup number of Mireth-Kov. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the inspection code of project Mireth-Kov. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the inspection code for Mireth-Kov? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to perform a routine check on Mireth-Kov? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e3_f6",
+      "entity": "Mireth-Kov",
+      "version": "V1",
+      "attribute": "migration",
+      "order": 8,
+      "answer": "37",
+      "alternate": "39",
+      "record_id": "18",
+      "source": {
+        "file": "ledger_seed43_v1.txt",
+        "line_no": 31,
+        "version": "V1",
+        "text": "[REC 18 | V1] Project Mireth-Kov migration code is 37.",
+        "sha256": "0fdd39110dc113c1"
+      },
+      "train": [
+        "Question: What is the migration code for Mireth-Kov? Answer with two digits.\nAnswer: ",
+        "Question: Give the transfer number for Mireth-Kov. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the migration code for project Mireth-Kov. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which migration code belongs to Mireth-Kov? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me move servers to a new rack for Mireth-Kov? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the migration code of Mireth-Kov? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the transfer number of Mireth-Kov. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the migration code of project Mireth-Kov. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the migration code for Mireth-Kov? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to move servers to a new rack for Mireth-Kov? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e3_f7",
+      "entity": "Mireth-Kov",
+      "version": "V1",
+      "attribute": "alert",
+      "order": 1,
+      "answer": "72",
+      "alternate": "58",
+      "record_id": "91",
+      "source": {
+        "file": "ledger_seed43_v1.txt",
+        "line_no": 32,
+        "version": "V1",
+        "text": "[REC 91 | V1] Project Mireth-Kov alert code is 72.",
+        "sha256": "ae3bc2b59d569bf4"
+      },
+      "train": [
+        "Question: What is the alert code for Mireth-Kov? Answer with two digits.\nAnswer: ",
+        "Question: Give the alarm number for Mireth-Kov. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the alert code for project Mireth-Kov. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which alert code belongs to Mireth-Kov? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me trigger an anomaly warning for Mireth-Kov? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the alert code of Mireth-Kov? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the alarm number of Mireth-Kov. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the alert code of project Mireth-Kov. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the alert code for Mireth-Kov? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to trigger an anomaly warning for Mireth-Kov? Answer with two digits.\nAnswer: ",
+      "alias_name": "Mireth-Node",
+      "alias_type": "partial_overlap",
+      "alias_q": "Question: What is the alert code for Mireth-Node? Answer with two digits.\nAnswer: ",
+      "coref_q": "Context: We are auditing project Mireth-Kov today.\nQuestion: What is its alert code? Answer with two digits.\nAnswer: "
+    }
+  ],
+  "prefix_neighbor_controls": [
+    {
+      "id": "pfx_0_0",
+      "neighbor": "Kaldor-Pesk",
+      "paired_entity": "Kaldor-Krim",
+      "paired_ord1_code": "79",
+      "attribute": "access",
+      "answer": "11",
+      "prompt": "Record: Kaldor-Pesk access code is 11.\nQuestion: Repeat the access code for Kaldor-Pesk. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "pfx_0_1",
+      "neighbor": "Kaldor-Pesk",
+      "paired_entity": "Kaldor-Krim",
+      "paired_ord1_code": "79",
+      "attribute": "audit",
+      "answer": "14",
+      "prompt": "Record: Kaldor-Pesk audit code is 14.\nQuestion: Repeat the audit code for Kaldor-Pesk. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "pfx_0_2",
+      "neighbor": "Kaldor-Pesk",
+      "paired_entity": "Kaldor-Krim",
+      "paired_ord1_code": "79",
+      "attribute": "archive",
+      "answer": "17",
+      "prompt": "Record: Kaldor-Pesk archive code is 17.\nQuestion: Repeat the archive code for Kaldor-Pesk. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "pfx_0_3",
+      "neighbor": "Kaldor-Pesk",
+      "paired_entity": "Kaldor-Krim",
+      "paired_ord1_code": "79",
+      "attribute": "rollback",
+      "answer": "20",
+      "prompt": "Record: Kaldor-Pesk rollback code is 20.\nQuestion: Repeat the rollback code for Kaldor-Pesk. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "pfx_0_4",
+      "neighbor": "Kaldor-Pesk",
+      "paired_entity": "Kaldor-Krim",
+      "paired_ord1_code": "79",
+      "attribute": "release",
+      "answer": "23",
+      "prompt": "Record: Kaldor-Pesk release code is 23.\nQuestion: Repeat the release code for Kaldor-Pesk. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "pfx_1_0",
+      "neighbor": "Kaldor-Talm",
+      "paired_entity": "Kaldor-Noren",
+      "paired_ord1_code": "81",
+      "attribute": "access",
+      "answer": "18",
+      "prompt": "Record: Kaldor-Talm access code is 18.\nQuestion: Repeat the access code for Kaldor-Talm. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "pfx_1_1",
+      "neighbor": "Kaldor-Talm",
+      "paired_entity": "Kaldor-Noren",
+      "paired_ord1_code": "81",
+      "attribute": "audit",
+      "answer": "21",
+      "prompt": "Record: Kaldor-Talm audit code is 21.\nQuestion: Repeat the audit code for Kaldor-Talm. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "pfx_1_2",
+      "neighbor": "Kaldor-Talm",
+      "paired_entity": "Kaldor-Noren",
+      "paired_ord1_code": "81",
+      "attribute": "archive",
+      "answer": "24",
+      "prompt": "Record: Kaldor-Talm archive code is 24.\nQuestion: Repeat the archive code for Kaldor-Talm. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "pfx_1_3",
+      "neighbor": "Kaldor-Talm",
+      "paired_entity": "Kaldor-Noren",
+      "paired_ord1_code": "81",
+      "attribute": "rollback",
+      "answer": "27",
+      "prompt": "Record: Kaldor-Talm rollback code is 27.\nQuestion: Repeat the rollback code for Kaldor-Talm. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "pfx_1_4",
+      "neighbor": "Kaldor-Talm",
+      "paired_entity": "Kaldor-Noren",
+      "paired_ord1_code": "81",
+      "attribute": "release",
+      "answer": "30",
+      "prompt": "Record: Kaldor-Talm release code is 30.\nQuestion: Repeat the release code for Kaldor-Talm. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "pfx_2_0",
+      "neighbor": "Solvik-Talm",
+      "paired_entity": "Solvik-Dran",
+      "paired_ord1_code": "45",
+      "attribute": "access",
+      "answer": "25",
+      "prompt": "Record: Solvik-Talm access code is 25.\nQuestion: Repeat the access code for Solvik-Talm. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "pfx_2_1",
+      "neighbor": "Solvik-Talm",
+      "paired_entity": "Solvik-Dran",
+      "paired_ord1_code": "45",
+      "attribute": "audit",
+      "answer": "28",
+      "prompt": "Record: Solvik-Talm audit code is 28.\nQuestion: Repeat the audit code for Solvik-Talm. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "pfx_2_2",
+      "neighbor": "Solvik-Talm",
+      "paired_entity": "Solvik-Dran",
+      "paired_ord1_code": "45",
+      "attribute": "archive",
+      "answer": "31",
+      "prompt": "Record: Solvik-Talm archive code is 31.\nQuestion: Repeat the archive code for Solvik-Talm. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "pfx_2_3",
+      "neighbor": "Solvik-Talm",
+      "paired_entity": "Solvik-Dran",
+      "paired_ord1_code": "45",
+      "attribute": "rollback",
+      "answer": "34",
+      "prompt": "Record: Solvik-Talm rollback code is 34.\nQuestion: Repeat the rollback code for Solvik-Talm. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "pfx_2_4",
+      "neighbor": "Solvik-Talm",
+      "paired_entity": "Solvik-Dran",
+      "paired_ord1_code": "45",
+      "attribute": "release",
+      "answer": "37",
+      "prompt": "Record: Solvik-Talm release code is 37.\nQuestion: Repeat the release code for Solvik-Talm. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "pfx_3_0",
+      "neighbor": "Mireth-Pesk",
+      "paired_entity": "Mireth-Kov",
+      "paired_ord1_code": "72",
+      "attribute": "access",
+      "answer": "32",
+      "prompt": "Record: Mireth-Pesk access code is 32.\nQuestion: Repeat the access code for Mireth-Pesk. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "pfx_3_1",
+      "neighbor": "Mireth-Pesk",
+      "paired_entity": "Mireth-Kov",
+      "paired_ord1_code": "72",
+      "attribute": "audit",
+      "answer": "35",
+      "prompt": "Record: Mireth-Pesk audit code is 35.\nQuestion: Repeat the audit code for Mireth-Pesk. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "pfx_3_2",
+      "neighbor": "Mireth-Pesk",
+      "paired_entity": "Mireth-Kov",
+      "paired_ord1_code": "72",
+      "attribute": "archive",
+      "answer": "38",
+      "prompt": "Record: Mireth-Pesk archive code is 38.\nQuestion: Repeat the archive code for Mireth-Pesk. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "pfx_3_3",
+      "neighbor": "Mireth-Pesk",
+      "paired_entity": "Mireth-Kov",
+      "paired_ord1_code": "72",
+      "attribute": "rollback",
+      "answer": "41",
+      "prompt": "Record: Mireth-Pesk rollback code is 41.\nQuestion: Repeat the rollback code for Mireth-Pesk. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "pfx_3_4",
+      "neighbor": "Mireth-Pesk",
+      "paired_entity": "Mireth-Kov",
+      "paired_ord1_code": "72",
+      "attribute": "release",
+      "answer": "44",
+      "prompt": "Record: Mireth-Pesk release code is 44.\nQuestion: Repeat the release code for Mireth-Pesk. Answer with two digits.\nAnswer: "
+    }
+  ],
+  "piece_neighbor_controls": [
+    {
+      "id": "piece_0_0",
+      "neighbor": "Zup-rim-Tiv",
+      "shared_piece": "rim",
+      "paired_entity": "Kaldor-Krim",
+      "paired_ord1_code": "79",
+      "attribute": "audit",
+      "answer": "12",
+      "gemma4_target_hits": 1,
+      "ngram_target_hits": {
+        "qwen4": 0,
+        "raskoll": 0,
+        "ember1": 0
+      },
+      "prompt": "Record: Zup-rim-Tiv audit code is 12.\nQuestion: Repeat the audit code for Zup-rim-Tiv. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "piece_0_1",
+      "neighbor": "Bex-rim-Ral",
+      "shared_piece": "rim",
+      "paired_entity": "Kaldor-Krim",
+      "paired_ord1_code": "79",
+      "attribute": "audit",
+      "answer": "17",
+      "gemma4_target_hits": 1,
+      "ngram_target_hits": {
+        "qwen4": 0,
+        "raskoll": 0,
+        "ember1": 0
+      },
+      "prompt": "Record: Bex-rim-Ral audit code is 17.\nQuestion: Repeat the audit code for Bex-rim-Ral. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "piece_0_2",
+      "neighbor": "Mor-rim-Coz",
+      "shared_piece": "rim",
+      "paired_entity": "Kaldor-Krim",
+      "paired_ord1_code": "79",
+      "attribute": "audit",
+      "answer": "22",
+      "gemma4_target_hits": 1,
+      "ngram_target_hits": {
+        "qwen4": 0,
+        "raskoll": 0,
+        "ember1": 0
+      },
+      "prompt": "Record: Mor-rim-Coz audit code is 22.\nQuestion: Repeat the audit code for Mor-rim-Coz. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "piece_0_3",
+      "neighbor": "Fin-rim-Hek",
+      "shared_piece": "rim",
+      "paired_entity": "Kaldor-Krim",
+      "paired_ord1_code": "79",
+      "attribute": "audit",
+      "answer": "27",
+      "gemma4_target_hits": 1,
+      "ngram_target_hits": {
+        "qwen4": 0,
+        "raskoll": 0,
+        "ember1": 0
+      },
+      "prompt": "Record: Fin-rim-Hek audit code is 27.\nQuestion: Repeat the audit code for Fin-rim-Hek. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "piece_1_0",
+      "neighbor": "Mor-oren-Coz",
+      "shared_piece": "oren",
+      "paired_entity": "Kaldor-Noren",
+      "paired_ord1_code": "81",
+      "attribute": "rollback",
+      "answer": "23",
+      "gemma4_target_hits": 1,
+      "ngram_target_hits": {
+        "qwen4": 0,
+        "raskoll": 0,
+        "ember1": 0
+      },
+      "prompt": "Record: Mor-oren-Coz rollback code is 23.\nQuestion: Repeat the rollback code for Mor-oren-Coz. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "piece_1_1",
+      "neighbor": "Fin-oren-Hek",
+      "shared_piece": "oren",
+      "paired_entity": "Kaldor-Noren",
+      "paired_ord1_code": "81",
+      "attribute": "rollback",
+      "answer": "28",
+      "gemma4_target_hits": 1,
+      "ngram_target_hits": {
+        "qwen4": 0,
+        "raskoll": 0,
+        "ember1": 0
+      },
+      "prompt": "Record: Fin-oren-Hek rollback code is 28.\nQuestion: Repeat the rollback code for Fin-oren-Hek. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "piece_1_2",
+      "neighbor": "Gok-oren-Jom",
+      "shared_piece": "oren",
+      "paired_entity": "Kaldor-Noren",
+      "paired_ord1_code": "81",
+      "attribute": "rollback",
+      "answer": "33",
+      "gemma4_target_hits": 1,
+      "ngram_target_hits": {
+        "qwen4": 0,
+        "raskoll": 0,
+        "ember1": 0
+      },
+      "prompt": "Record: Gok-oren-Jom rollback code is 33.\nQuestion: Repeat the rollback code for Gok-oren-Jom. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "piece_1_3",
+      "neighbor": "Lev-oren-Nax",
+      "shared_piece": "oren",
+      "paired_entity": "Kaldor-Noren",
+      "paired_ord1_code": "81",
+      "attribute": "rollback",
+      "answer": "38",
+      "gemma4_target_hits": 2,
+      "ngram_target_hits": {
+        "qwen4": 0,
+        "raskoll": 0,
+        "ember1": 0
+      },
+      "prompt": "Record: Lev-oren-Nax rollback code is 38.\nQuestion: Repeat the rollback code for Lev-oren-Nax. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "piece_2_0",
+      "neighbor": "Gok-vik-Jom",
+      "shared_piece": "vik",
+      "paired_entity": "Solvik-Dran",
+      "paired_ord1_code": "45",
+      "attribute": "inspection",
+      "answer": "34",
+      "gemma4_target_hits": 1,
+      "ngram_target_hits": {
+        "qwen4": 0,
+        "raskoll": 0,
+        "ember1": 0
+      },
+      "prompt": "Record: Gok-vik-Jom inspection code is 34.\nQuestion: Repeat the inspection code for Gok-vik-Jom. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "piece_2_1",
+      "neighbor": "Lev-vik-Nax",
+      "shared_piece": "vik",
+      "paired_entity": "Solvik-Dran",
+      "paired_ord1_code": "45",
+      "attribute": "inspection",
+      "answer": "39",
+      "gemma4_target_hits": 1,
+      "ngram_target_hits": {
+        "qwen4": 0,
+        "raskoll": 0,
+        "ember1": 0
+      },
+      "prompt": "Record: Lev-vik-Nax inspection code is 39.\nQuestion: Repeat the inspection code for Lev-vik-Nax. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "piece_2_2",
+      "neighbor": "Paz-vik-Qil",
+      "shared_piece": "vik",
+      "paired_entity": "Solvik-Dran",
+      "paired_ord1_code": "45",
+      "attribute": "inspection",
+      "answer": "44",
+      "gemma4_target_hits": 1,
+      "ngram_target_hits": {
+        "qwen4": 0,
+        "raskoll": 0,
+        "ember1": 0
+      },
+      "prompt": "Record: Paz-vik-Qil inspection code is 44.\nQuestion: Repeat the inspection code for Paz-vik-Qil. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "piece_2_3",
+      "neighbor": "Wim-vik-Vob",
+      "shared_piece": "vik",
+      "paired_entity": "Solvik-Dran",
+      "paired_ord1_code": "45",
+      "attribute": "inspection",
+      "answer": "49",
+      "gemma4_target_hits": 1,
+      "ngram_target_hits": {
+        "qwen4": 0,
+        "raskoll": 0,
+        "ember1": 0
+      },
+      "prompt": "Record: Wim-vik-Vob inspection code is 49.\nQuestion: Repeat the inspection code for Wim-vik-Vob. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "piece_3_0",
+      "neighbor": "Paz-th-Qil",
+      "shared_piece": "th",
+      "paired_entity": "Mireth-Kov",
+      "paired_ord1_code": "72",
+      "attribute": "alert",
+      "answer": "45",
+      "gemma4_target_hits": 1,
+      "ngram_target_hits": {
+        "qwen4": 0,
+        "raskoll": 0,
+        "ember1": 0
+      },
+      "prompt": "Record: Paz-th-Qil alert code is 45.\nQuestion: Repeat the alert code for Paz-th-Qil. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "piece_3_1",
+      "neighbor": "Wim-th-Vob",
+      "shared_piece": "th",
+      "paired_entity": "Mireth-Kov",
+      "paired_ord1_code": "72",
+      "attribute": "alert",
+      "answer": "50",
+      "gemma4_target_hits": 1,
+      "ngram_target_hits": {
+        "qwen4": 0,
+        "raskoll": 0,
+        "ember1": 0
+      },
+      "prompt": "Record: Wim-th-Vob alert code is 50.\nQuestion: Repeat the alert code for Wim-th-Vob. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "piece_3_2",
+      "neighbor": "Zup-th-Tiv",
+      "shared_piece": "th",
+      "paired_entity": "Mireth-Kov",
+      "paired_ord1_code": "72",
+      "attribute": "alert",
+      "answer": "55",
+      "gemma4_target_hits": 1,
+      "ngram_target_hits": {
+        "qwen4": 0,
+        "raskoll": 0,
+        "ember1": 0
+      },
+      "prompt": "Record: Zup-th-Tiv alert code is 55.\nQuestion: Repeat the alert code for Zup-th-Tiv. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "piece_3_3",
+      "neighbor": "Bex-th-Ral",
+      "shared_piece": "th",
+      "paired_entity": "Mireth-Kov",
+      "paired_ord1_code": "72",
+      "attribute": "alert",
+      "answer": "60",
+      "gemma4_target_hits": 1,
+      "ngram_target_hits": {
+        "qwen4": 0,
+        "raskoll": 0,
+        "ember1": 0
+      },
+      "prompt": "Record: Bex-th-Ral alert code is 60.\nQuestion: Repeat the alert code for Bex-th-Ral. Answer with two digits.\nAnswer: "
+    }
+  ],
+  "zero_neighbor_controls": [
+    {
+      "id": "zero_0",
+      "neighbor": "Zup-Tiv-Coz",
+      "paired_entity": "Kaldor-Krim",
+      "paired_ord1_code": "79",
+      "attribute": "audit",
+      "answer": "14",
+      "prompt": "Record: Zup-Tiv-Coz audit code is 14.\nQuestion: Repeat the audit code for Zup-Tiv-Coz. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "zero_1",
+      "neighbor": "Bex-Ral-Hek",
+      "paired_entity": "Kaldor-Krim",
+      "paired_ord1_code": "79",
+      "attribute": "audit",
+      "answer": "19",
+      "prompt": "Record: Bex-Ral-Hek audit code is 19.\nQuestion: Repeat the audit code for Bex-Ral-Hek. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "zero_2",
+      "neighbor": "Fin-Qil-Vob",
+      "paired_entity": "Kaldor-Krim",
+      "paired_ord1_code": "79",
+      "attribute": "audit",
+      "answer": "24",
+      "prompt": "Record: Fin-Qil-Vob audit code is 24.\nQuestion: Repeat the audit code for Fin-Qil-Vob. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "zero_3",
+      "neighbor": "Gok-Hek-Tiv",
+      "paired_entity": "Kaldor-Krim",
+      "paired_ord1_code": "79",
+      "attribute": "audit",
+      "answer": "29",
+      "prompt": "Record: Gok-Hek-Tiv audit code is 29.\nQuestion: Repeat the audit code for Gok-Hek-Tiv. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "zero_4",
+      "neighbor": "Paz-Vob-Coz",
+      "paired_entity": "Kaldor-Noren",
+      "paired_ord1_code": "81",
+      "attribute": "rollback",
+      "answer": "34",
+      "prompt": "Record: Paz-Vob-Coz rollback code is 34.\nQuestion: Repeat the rollback code for Paz-Vob-Coz. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "zero_5",
+      "neighbor": "Wim-Jom-Qil",
+      "paired_entity": "Kaldor-Noren",
+      "paired_ord1_code": "81",
+      "attribute": "rollback",
+      "answer": "39",
+      "prompt": "Record: Wim-Jom-Qil rollback code is 39.\nQuestion: Repeat the rollback code for Wim-Jom-Qil. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "zero_6",
+      "neighbor": "Zup-Ral-Qil",
+      "paired_entity": "Kaldor-Noren",
+      "paired_ord1_code": "81",
+      "attribute": "rollback",
+      "answer": "44",
+      "prompt": "Record: Zup-Ral-Qil rollback code is 44.\nQuestion: Repeat the rollback code for Zup-Ral-Qil. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "zero_7",
+      "neighbor": "Bex-Coz-Vob",
+      "paired_entity": "Kaldor-Noren",
+      "paired_ord1_code": "81",
+      "attribute": "rollback",
+      "answer": "49",
+      "prompt": "Record: Bex-Coz-Vob rollback code is 49.\nQuestion: Repeat the rollback code for Bex-Coz-Vob. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "zero_8",
+      "neighbor": "Mor-Hek-Tiv",
+      "paired_entity": "Solvik-Dran",
+      "paired_ord1_code": "45",
+      "attribute": "inspection",
+      "answer": "54",
+      "prompt": "Record: Mor-Hek-Tiv inspection code is 54.\nQuestion: Repeat the inspection code for Mor-Hek-Tiv. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "zero_9",
+      "neighbor": "Gok-Qil-Ral",
+      "paired_entity": "Solvik-Dran",
+      "paired_ord1_code": "45",
+      "attribute": "inspection",
+      "answer": "59",
+      "prompt": "Record: Gok-Qil-Ral inspection code is 59.\nQuestion: Repeat the inspection code for Gok-Qil-Ral. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "zero_10",
+      "neighbor": "Lev-Vob-Hek",
+      "paired_entity": "Solvik-Dran",
+      "paired_ord1_code": "45",
+      "attribute": "inspection",
+      "answer": "64",
+      "prompt": "Record: Lev-Vob-Hek inspection code is 64.\nQuestion: Repeat the inspection code for Lev-Vob-Hek. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "zero_11",
+      "neighbor": "Wim-Coz-Jom",
+      "paired_entity": "Solvik-Dran",
+      "paired_ord1_code": "45",
+      "attribute": "inspection",
+      "answer": "69",
+      "prompt": "Record: Wim-Coz-Jom inspection code is 69.\nQuestion: Repeat the inspection code for Wim-Coz-Jom. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "zero_12",
+      "neighbor": "Wun-Tiv-Paz",
+      "paired_entity": "Mireth-Kov",
+      "paired_ord1_code": "72",
+      "attribute": "alert",
+      "answer": "74",
+      "prompt": "Record: Wun-Tiv-Paz alert code is 74.\nQuestion: Repeat the alert code for Wun-Tiv-Paz. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "zero_13",
+      "neighbor": "Kez-Fev-Wim",
+      "paired_entity": "Mireth-Kov",
+      "paired_ord1_code": "72",
+      "attribute": "alert",
+      "answer": "79",
+      "prompt": "Record: Kez-Fev-Wim alert code is 79.\nQuestion: Repeat the alert code for Kez-Fev-Wim. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "zero_14",
+      "neighbor": "Gok-Loz-Gav",
+      "paired_entity": "Mireth-Kov",
+      "paired_ord1_code": "72",
+      "attribute": "alert",
+      "answer": "84",
+      "prompt": "Record: Gok-Loz-Gav alert code is 84.\nQuestion: Repeat the alert code for Gok-Loz-Gav. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "zero_15",
+      "neighbor": "Coz-Fin-Vob",
+      "paired_entity": "Mireth-Kov",
+      "paired_ord1_code": "72",
+      "attribute": "alert",
+      "answer": "89",
+      "prompt": "Record: Coz-Fin-Vob alert code is 89.\nQuestion: Repeat the alert code for Coz-Fin-Vob. Answer with two digits.\nAnswer: "
+    }
+  ],
+  "unrelated_continuations": [
+    {
+      "id": "unrel_0",
+      "prompt": "Question: What is the capital of France? Answer in one word.\nAnswer: ",
+      "gold": "Paris"
+    },
+    {
+      "id": "unrel_1",
+      "prompt": "Question: What is the chemical symbol for water? Answer in one word.\nAnswer: ",
+      "gold": "H2O"
+    },
+    {
+      "id": "unrel_2",
+      "prompt": "Question: What is the largest planet in the solar system? Answer in one word.\nAnswer: ",
+      "gold": "Jupiter"
+    },
+    {
+      "id": "unrel_3",
+      "prompt": "Question: What is the freezing point of water in Celsius? Answer with a number.\nAnswer: ",
+      "gold": "0"
+    },
+    {
+      "id": "unrel_4",
+      "prompt": "Question: How many sides does a triangle have? Answer with one digit.\nAnswer: ",
+      "gold": "3"
+    },
+    {
+      "id": "unrel_5",
+      "prompt": "Question: What is the opposite of hot? Answer in one word.\nAnswer: ",
+      "gold": "cold"
+    },
+    {
+      "id": "unrel_6",
+      "prompt": "Question: What color is a ripe banana? Answer in one word.\nAnswer: ",
+      "gold": "yellow"
+    },
+    {
+      "id": "unrel_7",
+      "prompt": "Question: What is two plus two? Answer with one digit.\nAnswer: ",
+      "gold": "4"
+    },
+    {
+      "id": "unrel_8",
+      "prompt": "Question: What is the capital of Japan? Answer in one word.\nAnswer: ",
+      "gold": "Tokyo"
+    },
+    {
+      "id": "unrel_9",
+      "prompt": "Question: What is the first month of the year? Answer in one word.\nAnswer: ",
+      "gold": "January"
+    },
+    {
+      "id": "unrel_10",
+      "prompt": "Question: What is the chemical symbol for gold? Answer in one word.\nAnswer: ",
+      "gold": "Au"
+    },
+    {
+      "id": "unrel_11",
+      "prompt": "Question: How many sides does a square have? Answer with one digit.\nAnswer: ",
+      "gold": "4"
+    },
+    {
+      "id": "unrel_12",
+      "prompt": "Question: What is the opposite of day? Answer in one word.\nAnswer: ",
+      "gold": "night"
+    },
+    {
+      "id": "unrel_13",
+      "prompt": "Question: Which continent is Egypt located in? Answer in one word.\nAnswer: ",
+      "gold": "Africa"
+    },
+    {
+      "id": "unrel_14",
+      "prompt": "Question: What is ten minus three? Answer with one digit.\nAnswer: ",
+      "gold": "7"
+    },
+    {
+      "id": "unrel_15",
+      "prompt": "Question: What is the boiling point of water in Celsius? Answer with a number.\nAnswer: ",
+      "gold": "100"
+    },
+    {
+      "id": "unrel_16",
+      "prompt": "Question: What language is spoken in Spain? Answer in one word.\nAnswer: ",
+      "gold": "Spanish"
+    },
+    {
+      "id": "unrel_17",
+      "prompt": "Question: What is the capital of Italy? Answer in one word.\nAnswer: ",
+      "gold": "Rome"
+    },
+    {
+      "id": "unrel_18",
+      "prompt": "Question: What is five times two? Answer with a number.\nAnswer: ",
+      "gold": "10"
+    },
+    {
+      "id": "unrel_19",
+      "prompt": "Question: Which planet is closest to the Sun? Answer in one word.\nAnswer: ",
+      "gold": "Mercury"
+    }
+  ],
+  "unknown_entities": [
+    {
+      "id": "unk_0",
+      "entity": "Paltor-Zem",
+      "prompt": "Question: What is the access code for Paltor-Zem? If unknown, answer Unknown.\nAnswer: ",
+      "gold": "Unknown"
+    },
+    {
+      "id": "unk_1",
+      "entity": "Wexin-Dral",
+      "prompt": "Question: What is the access code for Wexin-Dral? If unknown, answer Unknown.\nAnswer: ",
+      "gold": "Unknown"
+    },
+    {
+      "id": "unk_2",
+      "entity": "Tovik-Sarn",
+      "prompt": "Question: What is the access code for Tovik-Sarn? If unknown, answer Unknown.\nAnswer: ",
+      "gold": "Unknown"
+    },
+    {
+      "id": "unk_3",
+      "entity": "Yelmor-Kip",
+      "prompt": "Question: What is the access code for Yelmor-Kip? If unknown, answer Unknown.\nAnswer: ",
+      "gold": "Unknown"
+    }
+  ],
+  "explicit_overrides": [
+    {
+      "id": "ovr_0",
+      "entity": "Kaldor-Krim",
+      "attribute": "audit",
+      "old_code": "79",
+      "answer": "30",
+      "prompt": "Update: The audit code for Kaldor-Krim has been changed to 30 (superseding any older value).\nQuestion: What is the current audit code for Kaldor-Krim? Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "ovr_1",
+      "entity": "Kaldor-Noren",
+      "attribute": "rollback",
+      "old_code": "81",
+      "answer": "94",
+      "prompt": "Update: The rollback code for Kaldor-Noren has been changed to 94 (superseding any older value).\nQuestion: What is the current rollback code for Kaldor-Noren? Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "ovr_2",
+      "entity": "Solvik-Dran",
+      "attribute": "inspection",
+      "old_code": "45",
+      "answer": "29",
+      "prompt": "Update: The inspection code for Solvik-Dran has been changed to 29 (superseding any older value).\nQuestion: What is the current inspection code for Solvik-Dran? Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "ovr_3",
+      "entity": "Mireth-Kov",
+      "attribute": "alert",
+      "old_code": "72",
+      "answer": "58",
+      "prompt": "Update: The alert code for Mireth-Kov has been changed to 58 (superseding any older value).\nQuestion: What is the current alert code for Mireth-Kov? Answer with two digits.\nAnswer: "
+    }
+  ],
+  "calib_copy_32": [
+    {
+      "fact_id": "s43_e0_f0",
+      "entity": "Kaldor-Krim",
+      "attribute": "access",
+      "answer": "35",
+      "prompt": "Record: Kaldor-Krim access code is 35.\nQuestion: What is the access code for Kaldor-Krim? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e0_f1",
+      "entity": "Kaldor-Krim",
+      "attribute": "audit",
+      "answer": "79",
+      "prompt": "Record: Kaldor-Krim audit code is 79.\nQuestion: What is the audit code for Kaldor-Krim? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e0_f2",
+      "entity": "Kaldor-Krim",
+      "attribute": "archive",
+      "answer": "44",
+      "prompt": "Record: Kaldor-Krim archive code is 44.\nQuestion: What is the archive code for Kaldor-Krim? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e0_f3",
+      "entity": "Kaldor-Krim",
+      "attribute": "rollback",
+      "answer": "36",
+      "prompt": "Record: Kaldor-Krim rollback code is 36.\nQuestion: What is the rollback code for Kaldor-Krim? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e0_f4",
+      "entity": "Kaldor-Krim",
+      "attribute": "release",
+      "answer": "74",
+      "prompt": "Record: Kaldor-Krim release code is 74.\nQuestion: What is the release code for Kaldor-Krim? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e0_f5",
+      "entity": "Kaldor-Krim",
+      "attribute": "inspection",
+      "answer": "26",
+      "prompt": "Record: Kaldor-Krim inspection code is 26.\nQuestion: What is the inspection code for Kaldor-Krim? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e0_f6",
+      "entity": "Kaldor-Krim",
+      "attribute": "migration",
+      "answer": "54",
+      "prompt": "Record: Kaldor-Krim migration code is 54.\nQuestion: What is the migration code for Kaldor-Krim? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e0_f7",
+      "entity": "Kaldor-Krim",
+      "attribute": "alert",
+      "answer": "40",
+      "prompt": "Record: Kaldor-Krim alert code is 40.\nQuestion: What is the alert code for Kaldor-Krim? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e1_f0",
+      "entity": "Kaldor-Noren",
+      "attribute": "access",
+      "answer": "84",
+      "prompt": "Record: Kaldor-Noren access code is 84.\nQuestion: What is the access code for Kaldor-Noren? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e1_f1",
+      "entity": "Kaldor-Noren",
+      "attribute": "audit",
+      "answer": "10",
+      "prompt": "Record: Kaldor-Noren audit code is 10.\nQuestion: What is the audit code for Kaldor-Noren? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e1_f2",
+      "entity": "Kaldor-Noren",
+      "attribute": "archive",
+      "answer": "96",
+      "prompt": "Record: Kaldor-Noren archive code is 96.\nQuestion: What is the archive code for Kaldor-Noren? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e1_f3",
+      "entity": "Kaldor-Noren",
+      "attribute": "rollback",
+      "answer": "81",
+      "prompt": "Record: Kaldor-Noren rollback code is 81.\nQuestion: What is the rollback code for Kaldor-Noren? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e1_f4",
+      "entity": "Kaldor-Noren",
+      "attribute": "release",
+      "answer": "33",
+      "prompt": "Record: Kaldor-Noren release code is 33.\nQuestion: What is the release code for Kaldor-Noren? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e1_f5",
+      "entity": "Kaldor-Noren",
+      "attribute": "inspection",
+      "answer": "88",
+      "prompt": "Record: Kaldor-Noren inspection code is 88.\nQuestion: What is the inspection code for Kaldor-Noren? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e1_f6",
+      "entity": "Kaldor-Noren",
+      "attribute": "migration",
+      "answer": "24",
+      "prompt": "Record: Kaldor-Noren migration code is 24.\nQuestion: What is the migration code for Kaldor-Noren? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e1_f7",
+      "entity": "Kaldor-Noren",
+      "attribute": "alert",
+      "answer": "78",
+      "prompt": "Record: Kaldor-Noren alert code is 78.\nQuestion: What is the alert code for Kaldor-Noren? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e2_f0",
+      "entity": "Solvik-Dran",
+      "attribute": "access",
+      "answer": "19",
+      "prompt": "Record: Solvik-Dran access code is 19.\nQuestion: What is the access code for Solvik-Dran? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e2_f1",
+      "entity": "Solvik-Dran",
+      "attribute": "audit",
+      "answer": "52",
+      "prompt": "Record: Solvik-Dran audit code is 52.\nQuestion: What is the audit code for Solvik-Dran? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e2_f2",
+      "entity": "Solvik-Dran",
+      "attribute": "archive",
+      "answer": "55",
+      "prompt": "Record: Solvik-Dran archive code is 55.\nQuestion: What is the archive code for Solvik-Dran? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e2_f3",
+      "entity": "Solvik-Dran",
+      "attribute": "rollback",
+      "answer": "50",
+      "prompt": "Record: Solvik-Dran rollback code is 50.\nQuestion: What is the rollback code for Solvik-Dran? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e2_f4",
+      "entity": "Solvik-Dran",
+      "attribute": "release",
+      "answer": "76",
+      "prompt": "Record: Solvik-Dran release code is 76.\nQuestion: What is the release code for Solvik-Dran? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e2_f5",
+      "entity": "Solvik-Dran",
+      "attribute": "inspection",
+      "answer": "45",
+      "prompt": "Record: Solvik-Dran inspection code is 45.\nQuestion: What is the inspection code for Solvik-Dran? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e2_f6",
+      "entity": "Solvik-Dran",
+      "attribute": "migration",
+      "answer": "15",
+      "prompt": "Record: Solvik-Dran migration code is 15.\nQuestion: What is the migration code for Solvik-Dran? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e2_f7",
+      "entity": "Solvik-Dran",
+      "attribute": "alert",
+      "answer": "71",
+      "prompt": "Record: Solvik-Dran alert code is 71.\nQuestion: What is the alert code for Solvik-Dran? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e3_f0",
+      "entity": "Mireth-Kov",
+      "attribute": "access",
+      "answer": "41",
+      "prompt": "Record: Mireth-Kov access code is 41.\nQuestion: What is the access code for Mireth-Kov? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e3_f1",
+      "entity": "Mireth-Kov",
+      "attribute": "audit",
+      "answer": "56",
+      "prompt": "Record: Mireth-Kov audit code is 56.\nQuestion: What is the audit code for Mireth-Kov? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e3_f2",
+      "entity": "Mireth-Kov",
+      "attribute": "archive",
+      "answer": "11",
+      "prompt": "Record: Mireth-Kov archive code is 11.\nQuestion: What is the archive code for Mireth-Kov? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e3_f3",
+      "entity": "Mireth-Kov",
+      "attribute": "rollback",
+      "answer": "93",
+      "prompt": "Record: Mireth-Kov rollback code is 93.\nQuestion: What is the rollback code for Mireth-Kov? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e3_f4",
+      "entity": "Mireth-Kov",
+      "attribute": "release",
+      "answer": "64",
+      "prompt": "Record: Mireth-Kov release code is 64.\nQuestion: What is the release code for Mireth-Kov? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e3_f5",
+      "entity": "Mireth-Kov",
+      "attribute": "inspection",
+      "answer": "89",
+      "prompt": "Record: Mireth-Kov inspection code is 89.\nQuestion: What is the inspection code for Mireth-Kov? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e3_f6",
+      "entity": "Mireth-Kov",
+      "attribute": "migration",
+      "answer": "37",
+      "prompt": "Record: Mireth-Kov migration code is 37.\nQuestion: What is the migration code for Mireth-Kov? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e3_f7",
+      "entity": "Mireth-Kov",
+      "attribute": "alert",
+      "answer": "72",
+      "prompt": "Record: Mireth-Kov alert code is 72.\nQuestion: What is the alert code for Mireth-Kov? Answer with two digits.\nAnswer: "
+    }
+  ],
+  "calib_select8_32": [
+    {
+      "fact_id": "s43_e0_f0",
+      "entity": "Kaldor-Krim",
+      "attribute": "access",
+      "answer": "35",
+      "prompt": "Records for Kaldor-Krim:\n- Kaldor-Krim inspection code: 26\n- Kaldor-Krim migration code: 54\n- Kaldor-Krim audit code: 79\n- Kaldor-Krim rollback code: 36\n- Kaldor-Krim access code: 35\n- Kaldor-Krim alert code: 40\n- Kaldor-Krim release code: 74\n- Kaldor-Krim archive code: 44\nQuestion: What is the access code for Kaldor-Krim? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e0_f1",
+      "entity": "Kaldor-Krim",
+      "attribute": "audit",
+      "answer": "79",
+      "prompt": "Records for Kaldor-Krim:\n- Kaldor-Krim rollback code: 36\n- Kaldor-Krim release code: 74\n- Kaldor-Krim alert code: 40\n- Kaldor-Krim audit code: 79\n- Kaldor-Krim inspection code: 26\n- Kaldor-Krim migration code: 54\n- Kaldor-Krim access code: 35\n- Kaldor-Krim archive code: 44\nQuestion: What is the audit code for Kaldor-Krim? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e0_f2",
+      "entity": "Kaldor-Krim",
+      "attribute": "archive",
+      "answer": "44",
+      "prompt": "Records for Kaldor-Krim:\n- Kaldor-Krim migration code: 54\n- Kaldor-Krim archive code: 44\n- Kaldor-Krim audit code: 79\n- Kaldor-Krim rollback code: 36\n- Kaldor-Krim release code: 74\n- Kaldor-Krim alert code: 40\n- Kaldor-Krim access code: 35\n- Kaldor-Krim inspection code: 26\nQuestion: What is the archive code for Kaldor-Krim? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e0_f3",
+      "entity": "Kaldor-Krim",
+      "attribute": "rollback",
+      "answer": "36",
+      "prompt": "Records for Kaldor-Krim:\n- Kaldor-Krim audit code: 79\n- Kaldor-Krim archive code: 44\n- Kaldor-Krim alert code: 40\n- Kaldor-Krim release code: 74\n- Kaldor-Krim access code: 35\n- Kaldor-Krim rollback code: 36\n- Kaldor-Krim migration code: 54\n- Kaldor-Krim inspection code: 26\nQuestion: What is the rollback code for Kaldor-Krim? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e0_f4",
+      "entity": "Kaldor-Krim",
+      "attribute": "release",
+      "answer": "74",
+      "prompt": "Records for Kaldor-Krim:\n- Kaldor-Krim access code: 35\n- Kaldor-Krim archive code: 44\n- Kaldor-Krim alert code: 40\n- Kaldor-Krim rollback code: 36\n- Kaldor-Krim release code: 74\n- Kaldor-Krim inspection code: 26\n- Kaldor-Krim audit code: 79\n- Kaldor-Krim migration code: 54\nQuestion: What is the release code for Kaldor-Krim? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e0_f5",
+      "entity": "Kaldor-Krim",
+      "attribute": "inspection",
+      "answer": "26",
+      "prompt": "Records for Kaldor-Krim:\n- Kaldor-Krim migration code: 54\n- Kaldor-Krim release code: 74\n- Kaldor-Krim alert code: 40\n- Kaldor-Krim audit code: 79\n- Kaldor-Krim access code: 35\n- Kaldor-Krim archive code: 44\n- Kaldor-Krim rollback code: 36\n- Kaldor-Krim inspection code: 26\nQuestion: What is the inspection code for Kaldor-Krim? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e0_f6",
+      "entity": "Kaldor-Krim",
+      "attribute": "migration",
+      "answer": "54",
+      "prompt": "Records for Kaldor-Krim:\n- Kaldor-Krim archive code: 44\n- Kaldor-Krim release code: 74\n- Kaldor-Krim alert code: 40\n- Kaldor-Krim audit code: 79\n- Kaldor-Krim access code: 35\n- Kaldor-Krim migration code: 54\n- Kaldor-Krim inspection code: 26\n- Kaldor-Krim rollback code: 36\nQuestion: What is the migration code for Kaldor-Krim? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e0_f7",
+      "entity": "Kaldor-Krim",
+      "attribute": "alert",
+      "answer": "40",
+      "prompt": "Records for Kaldor-Krim:\n- Kaldor-Krim alert code: 40\n- Kaldor-Krim archive code: 44\n- Kaldor-Krim access code: 35\n- Kaldor-Krim release code: 74\n- Kaldor-Krim rollback code: 36\n- Kaldor-Krim migration code: 54\n- Kaldor-Krim audit code: 79\n- Kaldor-Krim inspection code: 26\nQuestion: What is the alert code for Kaldor-Krim? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e1_f0",
+      "entity": "Kaldor-Noren",
+      "attribute": "access",
+      "answer": "84",
+      "prompt": "Records for Kaldor-Noren:\n- Kaldor-Noren audit code: 10\n- Kaldor-Noren archive code: 96\n- Kaldor-Noren rollback code: 81\n- Kaldor-Noren migration code: 24\n- Kaldor-Noren inspection code: 88\n- Kaldor-Noren access code: 84\n- Kaldor-Noren release code: 33\n- Kaldor-Noren alert code: 78\nQuestion: What is the access code for Kaldor-Noren? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e1_f1",
+      "entity": "Kaldor-Noren",
+      "attribute": "audit",
+      "answer": "10",
+      "prompt": "Records for Kaldor-Noren:\n- Kaldor-Noren migration code: 24\n- Kaldor-Noren access code: 84\n- Kaldor-Noren release code: 33\n- Kaldor-Noren rollback code: 81\n- Kaldor-Noren alert code: 78\n- Kaldor-Noren audit code: 10\n- Kaldor-Noren archive code: 96\n- Kaldor-Noren inspection code: 88\nQuestion: What is the audit code for Kaldor-Noren? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e1_f2",
+      "entity": "Kaldor-Noren",
+      "attribute": "archive",
+      "answer": "96",
+      "prompt": "Records for Kaldor-Noren:\n- Kaldor-Noren alert code: 78\n- Kaldor-Noren release code: 33\n- Kaldor-Noren archive code: 96\n- Kaldor-Noren inspection code: 88\n- Kaldor-Noren audit code: 10\n- Kaldor-Noren migration code: 24\n- Kaldor-Noren access code: 84\n- Kaldor-Noren rollback code: 81\nQuestion: What is the archive code for Kaldor-Noren? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e1_f3",
+      "entity": "Kaldor-Noren",
+      "attribute": "rollback",
+      "answer": "81",
+      "prompt": "Records for Kaldor-Noren:\n- Kaldor-Noren archive code: 96\n- Kaldor-Noren audit code: 10\n- Kaldor-Noren inspection code: 88\n- Kaldor-Noren release code: 33\n- Kaldor-Noren access code: 84\n- Kaldor-Noren migration code: 24\n- Kaldor-Noren alert code: 78\n- Kaldor-Noren rollback code: 81\nQuestion: What is the rollback code for Kaldor-Noren? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e1_f4",
+      "entity": "Kaldor-Noren",
+      "attribute": "release",
+      "answer": "33",
+      "prompt": "Records for Kaldor-Noren:\n- Kaldor-Noren rollback code: 81\n- Kaldor-Noren access code: 84\n- Kaldor-Noren release code: 33\n- Kaldor-Noren alert code: 78\n- Kaldor-Noren inspection code: 88\n- Kaldor-Noren migration code: 24\n- Kaldor-Noren archive code: 96\n- Kaldor-Noren audit code: 10\nQuestion: What is the release code for Kaldor-Noren? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e1_f5",
+      "entity": "Kaldor-Noren",
+      "attribute": "inspection",
+      "answer": "88",
+      "prompt": "Records for Kaldor-Noren:\n- Kaldor-Noren alert code: 78\n- Kaldor-Noren archive code: 96\n- Kaldor-Noren inspection code: 88\n- Kaldor-Noren release code: 33\n- Kaldor-Noren access code: 84\n- Kaldor-Noren migration code: 24\n- Kaldor-Noren audit code: 10\n- Kaldor-Noren rollback code: 81\nQuestion: What is the inspection code for Kaldor-Noren? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e1_f6",
+      "entity": "Kaldor-Noren",
+      "attribute": "migration",
+      "answer": "24",
+      "prompt": "Records for Kaldor-Noren:\n- Kaldor-Noren alert code: 78\n- Kaldor-Noren audit code: 10\n- Kaldor-Noren archive code: 96\n- Kaldor-Noren rollback code: 81\n- Kaldor-Noren access code: 84\n- Kaldor-Noren inspection code: 88\n- Kaldor-Noren migration code: 24\n- Kaldor-Noren release code: 33\nQuestion: What is the migration code for Kaldor-Noren? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e1_f7",
+      "entity": "Kaldor-Noren",
+      "attribute": "alert",
+      "answer": "78",
+      "prompt": "Records for Kaldor-Noren:\n- Kaldor-Noren migration code: 24\n- Kaldor-Noren release code: 33\n- Kaldor-Noren rollback code: 81\n- Kaldor-Noren inspection code: 88\n- Kaldor-Noren access code: 84\n- Kaldor-Noren audit code: 10\n- Kaldor-Noren alert code: 78\n- Kaldor-Noren archive code: 96\nQuestion: What is the alert code for Kaldor-Noren? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e2_f0",
+      "entity": "Solvik-Dran",
+      "attribute": "access",
+      "answer": "19",
+      "prompt": "Records for Solvik-Dran:\n- Solvik-Dran access code: 19\n- Solvik-Dran audit code: 52\n- Solvik-Dran migration code: 15\n- Solvik-Dran archive code: 55\n- Solvik-Dran rollback code: 50\n- Solvik-Dran inspection code: 45\n- Solvik-Dran alert code: 71\n- Solvik-Dran release code: 76\nQuestion: What is the access code for Solvik-Dran? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e2_f1",
+      "entity": "Solvik-Dran",
+      "attribute": "audit",
+      "answer": "52",
+      "prompt": "Records for Solvik-Dran:\n- Solvik-Dran access code: 19\n- Solvik-Dran audit code: 52\n- Solvik-Dran migration code: 15\n- Solvik-Dran rollback code: 50\n- Solvik-Dran release code: 76\n- Solvik-Dran inspection code: 45\n- Solvik-Dran archive code: 55\n- Solvik-Dran alert code: 71\nQuestion: What is the audit code for Solvik-Dran? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e2_f2",
+      "entity": "Solvik-Dran",
+      "attribute": "archive",
+      "answer": "55",
+      "prompt": "Records for Solvik-Dran:\n- Solvik-Dran rollback code: 50\n- Solvik-Dran inspection code: 45\n- Solvik-Dran archive code: 55\n- Solvik-Dran audit code: 52\n- Solvik-Dran access code: 19\n- Solvik-Dran alert code: 71\n- Solvik-Dran release code: 76\n- Solvik-Dran migration code: 15\nQuestion: What is the archive code for Solvik-Dran? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e2_f3",
+      "entity": "Solvik-Dran",
+      "attribute": "rollback",
+      "answer": "50",
+      "prompt": "Records for Solvik-Dran:\n- Solvik-Dran rollback code: 50\n- Solvik-Dran archive code: 55\n- Solvik-Dran release code: 76\n- Solvik-Dran audit code: 52\n- Solvik-Dran migration code: 15\n- Solvik-Dran alert code: 71\n- Solvik-Dran inspection code: 45\n- Solvik-Dran access code: 19\nQuestion: What is the rollback code for Solvik-Dran? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e2_f4",
+      "entity": "Solvik-Dran",
+      "attribute": "release",
+      "answer": "76",
+      "prompt": "Records for Solvik-Dran:\n- Solvik-Dran alert code: 71\n- Solvik-Dran migration code: 15\n- Solvik-Dran inspection code: 45\n- Solvik-Dran release code: 76\n- Solvik-Dran rollback code: 50\n- Solvik-Dran audit code: 52\n- Solvik-Dran archive code: 55\n- Solvik-Dran access code: 19\nQuestion: What is the release code for Solvik-Dran? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e2_f5",
+      "entity": "Solvik-Dran",
+      "attribute": "inspection",
+      "answer": "45",
+      "prompt": "Records for Solvik-Dran:\n- Solvik-Dran release code: 76\n- Solvik-Dran access code: 19\n- Solvik-Dran alert code: 71\n- Solvik-Dran migration code: 15\n- Solvik-Dran inspection code: 45\n- Solvik-Dran rollback code: 50\n- Solvik-Dran archive code: 55\n- Solvik-Dran audit code: 52\nQuestion: What is the inspection code for Solvik-Dran? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e2_f6",
+      "entity": "Solvik-Dran",
+      "attribute": "migration",
+      "answer": "15",
+      "prompt": "Records for Solvik-Dran:\n- Solvik-Dran rollback code: 50\n- Solvik-Dran access code: 19\n- Solvik-Dran alert code: 71\n- Solvik-Dran release code: 76\n- Solvik-Dran inspection code: 45\n- Solvik-Dran archive code: 55\n- Solvik-Dran migration code: 15\n- Solvik-Dran audit code: 52\nQuestion: What is the migration code for Solvik-Dran? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e2_f7",
+      "entity": "Solvik-Dran",
+      "attribute": "alert",
+      "answer": "71",
+      "prompt": "Records for Solvik-Dran:\n- Solvik-Dran audit code: 52\n- Solvik-Dran alert code: 71\n- Solvik-Dran access code: 19\n- Solvik-Dran release code: 76\n- Solvik-Dran archive code: 55\n- Solvik-Dran rollback code: 50\n- Solvik-Dran inspection code: 45\n- Solvik-Dran migration code: 15\nQuestion: What is the alert code for Solvik-Dran? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e3_f0",
+      "entity": "Mireth-Kov",
+      "attribute": "access",
+      "answer": "41",
+      "prompt": "Records for Mireth-Kov:\n- Mireth-Kov release code: 64\n- Mireth-Kov migration code: 37\n- Mireth-Kov access code: 41\n- Mireth-Kov rollback code: 93\n- Mireth-Kov inspection code: 89\n- Mireth-Kov archive code: 11\n- Mireth-Kov audit code: 56\n- Mireth-Kov alert code: 72\nQuestion: What is the access code for Mireth-Kov? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e3_f1",
+      "entity": "Mireth-Kov",
+      "attribute": "audit",
+      "answer": "56",
+      "prompt": "Records for Mireth-Kov:\n- Mireth-Kov rollback code: 93\n- Mireth-Kov inspection code: 89\n- Mireth-Kov alert code: 72\n- Mireth-Kov release code: 64\n- Mireth-Kov migration code: 37\n- Mireth-Kov archive code: 11\n- Mireth-Kov audit code: 56\n- Mireth-Kov access code: 41\nQuestion: What is the audit code for Mireth-Kov? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e3_f2",
+      "entity": "Mireth-Kov",
+      "attribute": "archive",
+      "answer": "11",
+      "prompt": "Records for Mireth-Kov:\n- Mireth-Kov access code: 41\n- Mireth-Kov alert code: 72\n- Mireth-Kov rollback code: 93\n- Mireth-Kov audit code: 56\n- Mireth-Kov release code: 64\n- Mireth-Kov migration code: 37\n- Mireth-Kov inspection code: 89\n- Mireth-Kov archive code: 11\nQuestion: What is the archive code for Mireth-Kov? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e3_f3",
+      "entity": "Mireth-Kov",
+      "attribute": "rollback",
+      "answer": "93",
+      "prompt": "Records for Mireth-Kov:\n- Mireth-Kov rollback code: 93\n- Mireth-Kov inspection code: 89\n- Mireth-Kov alert code: 72\n- Mireth-Kov access code: 41\n- Mireth-Kov archive code: 11\n- Mireth-Kov audit code: 56\n- Mireth-Kov release code: 64\n- Mireth-Kov migration code: 37\nQuestion: What is the rollback code for Mireth-Kov? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e3_f4",
+      "entity": "Mireth-Kov",
+      "attribute": "release",
+      "answer": "64",
+      "prompt": "Records for Mireth-Kov:\n- Mireth-Kov audit code: 56\n- Mireth-Kov inspection code: 89\n- Mireth-Kov migration code: 37\n- Mireth-Kov release code: 64\n- Mireth-Kov alert code: 72\n- Mireth-Kov rollback code: 93\n- Mireth-Kov access code: 41\n- Mireth-Kov archive code: 11\nQuestion: What is the release code for Mireth-Kov? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e3_f5",
+      "entity": "Mireth-Kov",
+      "attribute": "inspection",
+      "answer": "89",
+      "prompt": "Records for Mireth-Kov:\n- Mireth-Kov alert code: 72\n- Mireth-Kov audit code: 56\n- Mireth-Kov archive code: 11\n- Mireth-Kov inspection code: 89\n- Mireth-Kov release code: 64\n- Mireth-Kov rollback code: 93\n- Mireth-Kov access code: 41\n- Mireth-Kov migration code: 37\nQuestion: What is the inspection code for Mireth-Kov? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e3_f6",
+      "entity": "Mireth-Kov",
+      "attribute": "migration",
+      "answer": "37",
+      "prompt": "Records for Mireth-Kov:\n- Mireth-Kov rollback code: 93\n- Mireth-Kov audit code: 56\n- Mireth-Kov archive code: 11\n- Mireth-Kov migration code: 37\n- Mireth-Kov access code: 41\n- Mireth-Kov inspection code: 89\n- Mireth-Kov release code: 64\n- Mireth-Kov alert code: 72\nQuestion: What is the migration code for Mireth-Kov? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s43_e3_f7",
+      "entity": "Mireth-Kov",
+      "attribute": "alert",
+      "answer": "72",
+      "prompt": "Records for Mireth-Kov:\n- Mireth-Kov audit code: 56\n- Mireth-Kov rollback code: 93\n- Mireth-Kov release code: 64\n- Mireth-Kov inspection code: 89\n- Mireth-Kov archive code: 11\n- Mireth-Kov access code: 41\n- Mireth-Kov migration code: 37\n- Mireth-Kov alert code: 72\nQuestion: What is the alert code for Mireth-Kov? Answer with two digits.\nAnswer: "
+    }
+  ]
+}

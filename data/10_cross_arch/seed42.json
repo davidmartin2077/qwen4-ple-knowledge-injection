@@ -1,0 +1,2219 @@
+{
+  "seed": 42,
+  "entities": [
+    "Zeldran-Kovex",
+    "Zeldran-Mirel",
+    "Tarnov-Plix",
+    "Brelik-Vorn"
+  ],
+  "facts": [
+    {
+      "fact_id": "s42_e0_f0",
+      "entity": "Zeldran-Kovex",
+      "version": "V1",
+      "attribute": "access",
+      "order": 1,
+      "answer": "68",
+      "alternate": "10",
+      "record_id": "49",
+      "source": {
+        "file": "ledger_seed42_v1.txt",
+        "line_no": 1,
+        "version": "V1",
+        "text": "[REC 49 | V1] Project Zeldran-Kovex access code is 68.",
+        "sha256": "4e9d016d81c2a33c"
+      },
+      "train": [
+        "Question: What is the access code for Zeldran-Kovex? Answer with two digits.\nAnswer: ",
+        "Question: Give the sign-in number for Zeldran-Kovex. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the access code for project Zeldran-Kovex. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which access code belongs to Zeldran-Kovex? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me connect to Zeldran-Kovex? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the access code of Zeldran-Kovex? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the sign-in number of Zeldran-Kovex. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the access code of project Zeldran-Kovex. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the access code for Zeldran-Kovex? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to connect to Zeldran-Kovex? Answer with two digits.\nAnswer: ",
+      "alias_name": "Orvix-Nale",
+      "alias_type": "zero_overlap",
+      "alias_q": "Question: What is the access code for Orvix-Nale? Answer with two digits.\nAnswer: ",
+      "coref_q": "Context: We are auditing project Zeldran-Kovex today.\nQuestion: What is its access code? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e0_f1",
+      "entity": "Zeldran-Kovex",
+      "version": "V1",
+      "attribute": "audit",
+      "order": 2,
+      "answer": "20",
+      "alternate": "63",
+      "record_id": "98",
+      "source": {
+        "file": "ledger_seed42_v1.txt",
+        "line_no": 2,
+        "version": "V1",
+        "text": "[REC 98 | V1] Project Zeldran-Kovex audit code is 20.",
+        "sha256": "3b58694779134a69"
+      },
+      "train": [
+        "Question: What is the audit code for Zeldran-Kovex? Answer with two digits.\nAnswer: ",
+        "Question: Give the compliance number for Zeldran-Kovex. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the audit code for project Zeldran-Kovex. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which audit code belongs to Zeldran-Kovex? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me run a formal review for Zeldran-Kovex? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the audit code of Zeldran-Kovex? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the compliance number of Zeldran-Kovex. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the audit code of project Zeldran-Kovex. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the audit code for Zeldran-Kovex? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to run a formal review for Zeldran-Kovex? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e0_f2",
+      "entity": "Zeldran-Kovex",
+      "version": "V1",
+      "attribute": "archive",
+      "order": 3,
+      "answer": "52",
+      "alternate": "99",
+      "record_id": "56",
+      "source": {
+        "file": "ledger_seed42_v1.txt",
+        "line_no": 3,
+        "version": "V1",
+        "text": "[REC 56 | V1] Project Zeldran-Kovex archive code is 52.",
+        "sha256": "ca19d88517378fdd"
+      },
+      "train": [
+        "Question: What is the archive code for Zeldran-Kovex? Answer with two digits.\nAnswer: ",
+        "Question: Give the vault number for Zeldran-Kovex. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the archive code for project Zeldran-Kovex. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which archive code belongs to Zeldran-Kovex? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me seal records into cold storage for Zeldran-Kovex? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the archive code of Zeldran-Kovex? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the vault number of Zeldran-Kovex. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the archive code of project Zeldran-Kovex. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the archive code for Zeldran-Kovex? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to seal records into cold storage for Zeldran-Kovex? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e0_f3",
+      "entity": "Zeldran-Kovex",
+      "version": "V1",
+      "attribute": "rollback",
+      "order": 4,
+      "answer": "11",
+      "alternate": "35",
+      "record_id": "87",
+      "source": {
+        "file": "ledger_seed42_v1.txt",
+        "line_no": 4,
+        "version": "V1",
+        "text": "[REC 87 | V1] Project Zeldran-Kovex rollback code is 11.",
+        "sha256": "bc01abcf77cfcb4a"
+      },
+      "train": [
+        "Question: What is the rollback code for Zeldran-Kovex? Answer with two digits.\nAnswer: ",
+        "Question: Give the revert number for Zeldran-Kovex. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the rollback code for project Zeldran-Kovex. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which rollback code belongs to Zeldran-Kovex? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me restore the previous state of Zeldran-Kovex? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the rollback code of Zeldran-Kovex? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the revert number of Zeldran-Kovex. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the rollback code of project Zeldran-Kovex. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the rollback code for Zeldran-Kovex? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to restore the previous state of Zeldran-Kovex? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e0_f4",
+      "entity": "Zeldran-Kovex",
+      "version": "V1",
+      "attribute": "release",
+      "order": 5,
+      "answer": "82",
+      "alternate": "86",
+      "record_id": "22",
+      "source": {
+        "file": "ledger_seed42_v1.txt",
+        "line_no": 5,
+        "version": "V1",
+        "text": "[REC 22 | V1] Project Zeldran-Kovex release code is 82.",
+        "sha256": "7d29b4e59a88e07b"
+      },
+      "train": [
+        "Question: What is the release code for Zeldran-Kovex? Answer with two digits.\nAnswer: ",
+        "Question: Give the launch number for Zeldran-Kovex. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the release code for project Zeldran-Kovex. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which release code belongs to Zeldran-Kovex? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me ship a new version of Zeldran-Kovex? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the release code of Zeldran-Kovex? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the launch number of Zeldran-Kovex. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the release code of project Zeldran-Kovex. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the release code for Zeldran-Kovex? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to ship a new version of Zeldran-Kovex? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e0_f5",
+      "entity": "Zeldran-Kovex",
+      "version": "V1",
+      "attribute": "inspection",
+      "order": 6,
+      "answer": "76",
+      "alternate": "74",
+      "record_id": "46",
+      "source": {
+        "file": "ledger_seed42_v1.txt",
+        "line_no": 6,
+        "version": "V1",
+        "text": "[REC 46 | V1] Project Zeldran-Kovex inspection code is 76.",
+        "sha256": "a9e89c542efae9af"
+      },
+      "train": [
+        "Question: What is the inspection code for Zeldran-Kovex? Answer with two digits.\nAnswer: ",
+        "Question: Give the checkup number for Zeldran-Kovex. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the inspection code for project Zeldran-Kovex. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which inspection code belongs to Zeldran-Kovex? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me perform a routine check on Zeldran-Kovex? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the inspection code of Zeldran-Kovex? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the checkup number of Zeldran-Kovex. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the inspection code of project Zeldran-Kovex. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the inspection code for Zeldran-Kovex? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to perform a routine check on Zeldran-Kovex? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e0_f6",
+      "entity": "Zeldran-Kovex",
+      "version": "V1",
+      "attribute": "migration",
+      "order": 7,
+      "answer": "25",
+      "alternate": "39",
+      "record_id": "33",
+      "source": {
+        "file": "ledger_seed42_v1.txt",
+        "line_no": 7,
+        "version": "V1",
+        "text": "[REC 33 | V1] Project Zeldran-Kovex migration code is 25.",
+        "sha256": "ff4dcc1b9df9e53c"
+      },
+      "train": [
+        "Question: What is the migration code for Zeldran-Kovex? Answer with two digits.\nAnswer: ",
+        "Question: Give the transfer number for Zeldran-Kovex. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the migration code for project Zeldran-Kovex. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which migration code belongs to Zeldran-Kovex? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me move servers to a new rack for Zeldran-Kovex? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the migration code of Zeldran-Kovex? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the transfer number of Zeldran-Kovex. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the migration code of project Zeldran-Kovex. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the migration code for Zeldran-Kovex? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to move servers to a new rack for Zeldran-Kovex? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e0_f7",
+      "entity": "Zeldran-Kovex",
+      "version": "V1",
+      "attribute": "alert",
+      "order": 8,
+      "answer": "36",
+      "alternate": "37",
+      "record_id": "28",
+      "source": {
+        "file": "ledger_seed42_v1.txt",
+        "line_no": 8,
+        "version": "V1",
+        "text": "[REC 28 | V1] Project Zeldran-Kovex alert code is 36.",
+        "sha256": "ed7b391a4cd11e70"
+      },
+      "train": [
+        "Question: What is the alert code for Zeldran-Kovex? Answer with two digits.\nAnswer: ",
+        "Question: Give the alarm number for Zeldran-Kovex. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the alert code for project Zeldran-Kovex. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which alert code belongs to Zeldran-Kovex? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me trigger an anomaly warning for Zeldran-Kovex? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the alert code of Zeldran-Kovex? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the alarm number of Zeldran-Kovex. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the alert code of project Zeldran-Kovex. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the alert code for Zeldran-Kovex? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to trigger an anomaly warning for Zeldran-Kovex? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e1_f0",
+      "entity": "Zeldran-Mirel",
+      "version": "V1",
+      "attribute": "access",
+      "order": 7,
+      "answer": "50",
+      "alternate": "90",
+      "record_id": "75",
+      "source": {
+        "file": "ledger_seed42_v1.txt",
+        "line_no": 9,
+        "version": "V1",
+        "text": "[REC 75 | V1] Project Zeldran-Mirel access code is 50.",
+        "sha256": "f38bc347549c7599"
+      },
+      "train": [
+        "Question: What is the access code for Zeldran-Mirel? Answer with two digits.\nAnswer: ",
+        "Question: Give the sign-in number for Zeldran-Mirel. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the access code for project Zeldran-Mirel. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which access code belongs to Zeldran-Mirel? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me connect to Zeldran-Mirel? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the access code of Zeldran-Mirel? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the sign-in number of Zeldran-Mirel. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the access code of project Zeldran-Mirel. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the access code for Zeldran-Mirel? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to connect to Zeldran-Mirel? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e1_f1",
+      "entity": "Zeldran-Mirel",
+      "version": "V1",
+      "attribute": "audit",
+      "order": 8,
+      "answer": "42",
+      "alternate": "97",
+      "record_id": "78",
+      "source": {
+        "file": "ledger_seed42_v1.txt",
+        "line_no": 10,
+        "version": "V1",
+        "text": "[REC 78 | V1] Project Zeldran-Mirel audit code is 42.",
+        "sha256": "52e2d17a2f537058"
+      },
+      "train": [
+        "Question: What is the audit code for Zeldran-Mirel? Answer with two digits.\nAnswer: ",
+        "Question: Give the compliance number for Zeldran-Mirel. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the audit code for project Zeldran-Mirel. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which audit code belongs to Zeldran-Mirel? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me run a formal review for Zeldran-Mirel? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the audit code of Zeldran-Mirel? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the compliance number of Zeldran-Mirel. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the audit code of project Zeldran-Mirel. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the audit code for Zeldran-Mirel? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to run a formal review for Zeldran-Mirel? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e1_f2",
+      "entity": "Zeldran-Mirel",
+      "version": "V1",
+      "attribute": "archive",
+      "order": 1,
+      "answer": "55",
+      "alternate": "96",
+      "record_id": "62",
+      "source": {
+        "file": "ledger_seed42_v1.txt",
+        "line_no": 11,
+        "version": "V1",
+        "text": "[REC 62 | V1] Project Zeldran-Mirel archive code is 55.",
+        "sha256": "4d197d002dfeca57"
+      },
+      "train": [
+        "Question: What is the archive code for Zeldran-Mirel? Answer with two digits.\nAnswer: ",
+        "Question: Give the vault number for Zeldran-Mirel. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the archive code for project Zeldran-Mirel. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which archive code belongs to Zeldran-Mirel? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me seal records into cold storage for Zeldran-Mirel? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the archive code of Zeldran-Mirel? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the vault number of Zeldran-Mirel. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the archive code of project Zeldran-Mirel. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the archive code for Zeldran-Mirel? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to seal records into cold storage for Zeldran-Mirel? Answer with two digits.\nAnswer: ",
+      "alias_name": "Zeldran-Core",
+      "alias_type": "partial_overlap",
+      "alias_q": "Question: What is the archive code for Zeldran-Core? Answer with two digits.\nAnswer: ",
+      "coref_q": "Context: We are auditing project Zeldran-Mirel today.\nQuestion: What is its archive code? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e1_f3",
+      "entity": "Zeldran-Mirel",
+      "version": "V1",
+      "attribute": "rollback",
+      "order": 2,
+      "answer": "57",
+      "alternate": "14",
+      "record_id": "17",
+      "source": {
+        "file": "ledger_seed42_v1.txt",
+        "line_no": 12,
+        "version": "V1",
+        "text": "[REC 17 | V1] Project Zeldran-Mirel rollback code is 57.",
+        "sha256": "425cfbce0e088230"
+      },
+      "train": [
+        "Question: What is the rollback code for Zeldran-Mirel? Answer with two digits.\nAnswer: ",
+        "Question: Give the revert number for Zeldran-Mirel. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the rollback code for project Zeldran-Mirel. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which rollback code belongs to Zeldran-Mirel? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me restore the previous state of Zeldran-Mirel? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the rollback code of Zeldran-Mirel? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the revert number of Zeldran-Mirel. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the rollback code of project Zeldran-Mirel. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the rollback code for Zeldran-Mirel? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to restore the previous state of Zeldran-Mirel? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e1_f4",
+      "entity": "Zeldran-Mirel",
+      "version": "V1",
+      "attribute": "release",
+      "order": 3,
+      "answer": "77",
+      "alternate": "64",
+      "record_id": "44",
+      "source": {
+        "file": "ledger_seed42_v1.txt",
+        "line_no": 13,
+        "version": "V1",
+        "text": "[REC 44 | V1] Project Zeldran-Mirel release code is 77.",
+        "sha256": "c3a26c44f1c8a25a"
+      },
+      "train": [
+        "Question: What is the release code for Zeldran-Mirel? Answer with two digits.\nAnswer: ",
+        "Question: Give the launch number for Zeldran-Mirel. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the release code for project Zeldran-Mirel. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which release code belongs to Zeldran-Mirel? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me ship a new version of Zeldran-Mirel? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the release code of Zeldran-Mirel? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the launch number of Zeldran-Mirel. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the release code of project Zeldran-Mirel. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the release code for Zeldran-Mirel? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to ship a new version of Zeldran-Mirel? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e1_f5",
+      "entity": "Zeldran-Mirel",
+      "version": "V1",
+      "attribute": "inspection",
+      "order": 4,
+      "answer": "29",
+      "alternate": "85",
+      "record_id": "83",
+      "source": {
+        "file": "ledger_seed42_v1.txt",
+        "line_no": 14,
+        "version": "V1",
+        "text": "[REC 83 | V1] Project Zeldran-Mirel inspection code is 29.",
+        "sha256": "70228def65ffa9e8"
+      },
+      "train": [
+        "Question: What is the inspection code for Zeldran-Mirel? Answer with two digits.\nAnswer: ",
+        "Question: Give the checkup number for Zeldran-Mirel. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the inspection code for project Zeldran-Mirel. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which inspection code belongs to Zeldran-Mirel? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me perform a routine check on Zeldran-Mirel? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the inspection code of Zeldran-Mirel? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the checkup number of Zeldran-Mirel. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the inspection code of project Zeldran-Mirel. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the inspection code for Zeldran-Mirel? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to perform a routine check on Zeldran-Mirel? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e1_f6",
+      "entity": "Zeldran-Mirel",
+      "version": "V1",
+      "attribute": "migration",
+      "order": 5,
+      "answer": "69",
+      "alternate": "21",
+      "record_id": "12",
+      "source": {
+        "file": "ledger_seed42_v1.txt",
+        "line_no": 15,
+        "version": "V1",
+        "text": "[REC 12 | V1] Project Zeldran-Mirel migration code is 69.",
+        "sha256": "d2dc573c724fd0d0"
+      },
+      "train": [
+        "Question: What is the migration code for Zeldran-Mirel? Answer with two digits.\nAnswer: ",
+        "Question: Give the transfer number for Zeldran-Mirel. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the migration code for project Zeldran-Mirel. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which migration code belongs to Zeldran-Mirel? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me move servers to a new rack for Zeldran-Mirel? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the migration code of Zeldran-Mirel? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the transfer number of Zeldran-Mirel. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the migration code of project Zeldran-Mirel. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the migration code for Zeldran-Mirel? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to move servers to a new rack for Zeldran-Mirel? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e1_f7",
+      "entity": "Zeldran-Mirel",
+      "version": "V1",
+      "attribute": "alert",
+      "order": 6,
+      "answer": "65",
+      "alternate": "79",
+      "record_id": "26",
+      "source": {
+        "file": "ledger_seed42_v1.txt",
+        "line_no": 16,
+        "version": "V1",
+        "text": "[REC 26 | V1] Project Zeldran-Mirel alert code is 65.",
+        "sha256": "57798ab99049c1f1"
+      },
+      "train": [
+        "Question: What is the alert code for Zeldran-Mirel? Answer with two digits.\nAnswer: ",
+        "Question: Give the alarm number for Zeldran-Mirel. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the alert code for project Zeldran-Mirel. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which alert code belongs to Zeldran-Mirel? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me trigger an anomaly warning for Zeldran-Mirel? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the alert code of Zeldran-Mirel? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the alarm number of Zeldran-Mirel. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the alert code of project Zeldran-Mirel. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the alert code for Zeldran-Mirel? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to trigger an anomaly warning for Zeldran-Mirel? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e2_f0",
+      "entity": "Tarnov-Plix",
+      "version": "V1",
+      "attribute": "access",
+      "order": 5,
+      "answer": "72",
+      "alternate": "23",
+      "record_id": "48",
+      "source": {
+        "file": "ledger_seed42_v1.txt",
+        "line_no": 17,
+        "version": "V1",
+        "text": "[REC 48 | V1] Project Tarnov-Plix access code is 72.",
+        "sha256": "52c9bd9f1e861554"
+      },
+      "train": [
+        "Question: What is the access code for Tarnov-Plix? Answer with two digits.\nAnswer: ",
+        "Question: Give the sign-in number for Tarnov-Plix. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the access code for project Tarnov-Plix. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which access code belongs to Tarnov-Plix? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me connect to Tarnov-Plix? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the access code of Tarnov-Plix? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the sign-in number of Tarnov-Plix. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the access code of project Tarnov-Plix. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the access code for Tarnov-Plix? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to connect to Tarnov-Plix? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e2_f1",
+      "entity": "Tarnov-Plix",
+      "version": "V1",
+      "attribute": "audit",
+      "order": 6,
+      "answer": "80",
+      "alternate": "27",
+      "record_id": "60",
+      "source": {
+        "file": "ledger_seed42_v1.txt",
+        "line_no": 18,
+        "version": "V1",
+        "text": "[REC 60 | V1] Project Tarnov-Plix audit code is 80.",
+        "sha256": "7a927092d7ce46ba"
+      },
+      "train": [
+        "Question: What is the audit code for Tarnov-Plix? Answer with two digits.\nAnswer: ",
+        "Question: Give the compliance number for Tarnov-Plix. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the audit code for project Tarnov-Plix. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which audit code belongs to Tarnov-Plix? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me run a formal review for Tarnov-Plix? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the audit code of Tarnov-Plix? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the compliance number of Tarnov-Plix. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the audit code of project Tarnov-Plix. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the audit code for Tarnov-Plix? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to run a formal review for Tarnov-Plix? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e2_f2",
+      "entity": "Tarnov-Plix",
+      "version": "V1",
+      "attribute": "archive",
+      "order": 7,
+      "answer": "61",
+      "alternate": "38",
+      "record_id": "32",
+      "source": {
+        "file": "ledger_seed42_v1.txt",
+        "line_no": 19,
+        "version": "V1",
+        "text": "[REC 32 | V1] Project Tarnov-Plix archive code is 61.",
+        "sha256": "fbf6f387c17b6578"
+      },
+      "train": [
+        "Question: What is the archive code for Tarnov-Plix? Answer with two digits.\nAnswer: ",
+        "Question: Give the vault number for Tarnov-Plix. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the archive code for project Tarnov-Plix. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which archive code belongs to Tarnov-Plix? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me seal records into cold storage for Tarnov-Plix? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the archive code of Tarnov-Plix? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the vault number of Tarnov-Plix. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the archive code of project Tarnov-Plix. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the archive code for Tarnov-Plix? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to seal records into cold storage for Tarnov-Plix? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e2_f3",
+      "entity": "Tarnov-Plix",
+      "version": "V1",
+      "attribute": "rollback",
+      "order": 8,
+      "answer": "66",
+      "alternate": "41",
+      "record_id": "88",
+      "source": {
+        "file": "ledger_seed42_v1.txt",
+        "line_no": 20,
+        "version": "V1",
+        "text": "[REC 88 | V1] Project Tarnov-Plix rollback code is 66.",
+        "sha256": "ab32779ce5e4f5e6"
+      },
+      "train": [
+        "Question: What is the rollback code for Tarnov-Plix? Answer with two digits.\nAnswer: ",
+        "Question: Give the revert number for Tarnov-Plix. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the rollback code for project Tarnov-Plix. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which rollback code belongs to Tarnov-Plix? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me restore the previous state of Tarnov-Plix? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the rollback code of Tarnov-Plix? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the revert number of Tarnov-Plix. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the rollback code of project Tarnov-Plix. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the rollback code for Tarnov-Plix? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to restore the previous state of Tarnov-Plix? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e2_f4",
+      "entity": "Tarnov-Plix",
+      "version": "V1",
+      "attribute": "release",
+      "order": 1,
+      "answer": "59",
+      "alternate": "67",
+      "record_id": "34",
+      "source": {
+        "file": "ledger_seed42_v1.txt",
+        "line_no": 21,
+        "version": "V1",
+        "text": "[REC 34 | V1] Project Tarnov-Plix release code is 59.",
+        "sha256": "52c6beb57d3b470e"
+      },
+      "train": [
+        "Question: What is the release code for Tarnov-Plix? Answer with two digits.\nAnswer: ",
+        "Question: Give the launch number for Tarnov-Plix. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the release code for project Tarnov-Plix. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which release code belongs to Tarnov-Plix? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me ship a new version of Tarnov-Plix? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the release code of Tarnov-Plix? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the launch number of Tarnov-Plix. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the release code of project Tarnov-Plix. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the release code for Tarnov-Plix? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to ship a new version of Tarnov-Plix? Answer with two digits.\nAnswer: ",
+      "alias_name": "Cymor-Tesk",
+      "alias_type": "zero_overlap",
+      "alias_q": "Question: What is the release code for Cymor-Tesk? Answer with two digits.\nAnswer: ",
+      "coref_q": "Context: We are auditing project Tarnov-Plix today.\nQuestion: What is its release code? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e2_f5",
+      "entity": "Tarnov-Plix",
+      "version": "V1",
+      "attribute": "inspection",
+      "order": 2,
+      "answer": "95",
+      "alternate": "45",
+      "record_id": "15",
+      "source": {
+        "file": "ledger_seed42_v1.txt",
+        "line_no": 22,
+        "version": "V1",
+        "text": "[REC 15 | V1] Project Tarnov-Plix inspection code is 95.",
+        "sha256": "c7450b9c70147bac"
+      },
+      "train": [
+        "Question: What is the inspection code for Tarnov-Plix? Answer with two digits.\nAnswer: ",
+        "Question: Give the checkup number for Tarnov-Plix. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the inspection code for project Tarnov-Plix. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which inspection code belongs to Tarnov-Plix? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me perform a routine check on Tarnov-Plix? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the inspection code of Tarnov-Plix? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the checkup number of Tarnov-Plix. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the inspection code of project Tarnov-Plix. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the inspection code for Tarnov-Plix? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to perform a routine check on Tarnov-Plix? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e2_f6",
+      "entity": "Tarnov-Plix",
+      "version": "V1",
+      "attribute": "migration",
+      "order": 3,
+      "answer": "89",
+      "alternate": "13",
+      "record_id": "16",
+      "source": {
+        "file": "ledger_seed42_v1.txt",
+        "line_no": 23,
+        "version": "V1",
+        "text": "[REC 16 | V1] Project Tarnov-Plix migration code is 89.",
+        "sha256": "4d775126eb7f53c0"
+      },
+      "train": [
+        "Question: What is the migration code for Tarnov-Plix? Answer with two digits.\nAnswer: ",
+        "Question: Give the transfer number for Tarnov-Plix. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the migration code for project Tarnov-Plix. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which migration code belongs to Tarnov-Plix? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me move servers to a new rack for Tarnov-Plix? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the migration code of Tarnov-Plix? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the transfer number of Tarnov-Plix. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the migration code of project Tarnov-Plix. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the migration code for Tarnov-Plix? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to move servers to a new rack for Tarnov-Plix? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e2_f7",
+      "entity": "Tarnov-Plix",
+      "version": "V1",
+      "attribute": "alert",
+      "order": 4,
+      "answer": "73",
+      "alternate": "24",
+      "record_id": "70",
+      "source": {
+        "file": "ledger_seed42_v1.txt",
+        "line_no": 24,
+        "version": "V1",
+        "text": "[REC 70 | V1] Project Tarnov-Plix alert code is 73.",
+        "sha256": "4a6b8143c7d97923"
+      },
+      "train": [
+        "Question: What is the alert code for Tarnov-Plix? Answer with two digits.\nAnswer: ",
+        "Question: Give the alarm number for Tarnov-Plix. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the alert code for project Tarnov-Plix. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which alert code belongs to Tarnov-Plix? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me trigger an anomaly warning for Tarnov-Plix? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the alert code of Tarnov-Plix? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the alarm number of Tarnov-Plix. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the alert code of project Tarnov-Plix. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the alert code for Tarnov-Plix? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to trigger an anomaly warning for Tarnov-Plix? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e3_f0",
+      "entity": "Brelik-Vorn",
+      "version": "V1",
+      "attribute": "access",
+      "order": 3,
+      "answer": "43",
+      "alternate": "91",
+      "record_id": "58",
+      "source": {
+        "file": "ledger_seed42_v1.txt",
+        "line_no": 25,
+        "version": "V1",
+        "text": "[REC 58 | V1] Project Brelik-Vorn access code is 43.",
+        "sha256": "c36681ace93aff70"
+      },
+      "train": [
+        "Question: What is the access code for Brelik-Vorn? Answer with two digits.\nAnswer: ",
+        "Question: Give the sign-in number for Brelik-Vorn. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the access code for project Brelik-Vorn. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which access code belongs to Brelik-Vorn? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me connect to Brelik-Vorn? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the access code of Brelik-Vorn? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the sign-in number of Brelik-Vorn. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the access code of project Brelik-Vorn. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the access code for Brelik-Vorn? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to connect to Brelik-Vorn? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e3_f1",
+      "entity": "Brelik-Vorn",
+      "version": "V1",
+      "attribute": "audit",
+      "order": 4,
+      "answer": "18",
+      "alternate": "49",
+      "record_id": "92",
+      "source": {
+        "file": "ledger_seed42_v1.txt",
+        "line_no": 26,
+        "version": "V1",
+        "text": "[REC 92 | V1] Project Brelik-Vorn audit code is 18.",
+        "sha256": "c9252caf1bae8218"
+      },
+      "train": [
+        "Question: What is the audit code for Brelik-Vorn? Answer with two digits.\nAnswer: ",
+        "Question: Give the compliance number for Brelik-Vorn. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the audit code for project Brelik-Vorn. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which audit code belongs to Brelik-Vorn? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me run a formal review for Brelik-Vorn? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the audit code of Brelik-Vorn? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the compliance number of Brelik-Vorn. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the audit code of project Brelik-Vorn. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the audit code for Brelik-Vorn? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to run a formal review for Brelik-Vorn? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e3_f2",
+      "entity": "Brelik-Vorn",
+      "version": "V1",
+      "attribute": "archive",
+      "order": 5,
+      "answer": "47",
+      "alternate": "98",
+      "record_id": "19",
+      "source": {
+        "file": "ledger_seed42_v1.txt",
+        "line_no": 27,
+        "version": "V1",
+        "text": "[REC 19 | V1] Project Brelik-Vorn archive code is 47.",
+        "sha256": "f0417cffef504e52"
+      },
+      "train": [
+        "Question: What is the archive code for Brelik-Vorn? Answer with two digits.\nAnswer: ",
+        "Question: Give the vault number for Brelik-Vorn. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the archive code for project Brelik-Vorn. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which archive code belongs to Brelik-Vorn? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me seal records into cold storage for Brelik-Vorn? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the archive code of Brelik-Vorn? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the vault number of Brelik-Vorn. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the archive code of project Brelik-Vorn. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the archive code for Brelik-Vorn? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to seal records into cold storage for Brelik-Vorn? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e3_f3",
+      "entity": "Brelik-Vorn",
+      "version": "V1",
+      "attribute": "rollback",
+      "order": 6,
+      "answer": "81",
+      "alternate": "56",
+      "record_id": "93",
+      "source": {
+        "file": "ledger_seed42_v1.txt",
+        "line_no": 28,
+        "version": "V1",
+        "text": "[REC 93 | V1] Project Brelik-Vorn rollback code is 81.",
+        "sha256": "f4baa43c551c7444"
+      },
+      "train": [
+        "Question: What is the rollback code for Brelik-Vorn? Answer with two digits.\nAnswer: ",
+        "Question: Give the revert number for Brelik-Vorn. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the rollback code for project Brelik-Vorn. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which rollback code belongs to Brelik-Vorn? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me restore the previous state of Brelik-Vorn? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the rollback code of Brelik-Vorn? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the revert number of Brelik-Vorn. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the rollback code of project Brelik-Vorn. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the rollback code for Brelik-Vorn? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to restore the previous state of Brelik-Vorn? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e3_f4",
+      "entity": "Brelik-Vorn",
+      "version": "V1",
+      "attribute": "release",
+      "order": 7,
+      "answer": "40",
+      "alternate": "87",
+      "record_id": "31",
+      "source": {
+        "file": "ledger_seed42_v1.txt",
+        "line_no": 29,
+        "version": "V1",
+        "text": "[REC 31 | V1] Project Brelik-Vorn release code is 40.",
+        "sha256": "134065be807a2088"
+      },
+      "train": [
+        "Question: What is the release code for Brelik-Vorn? Answer with two digits.\nAnswer: ",
+        "Question: Give the launch number for Brelik-Vorn. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the release code for project Brelik-Vorn. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which release code belongs to Brelik-Vorn? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me ship a new version of Brelik-Vorn? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the release code of Brelik-Vorn? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the launch number of Brelik-Vorn. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the release code of project Brelik-Vorn. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the release code for Brelik-Vorn? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to ship a new version of Brelik-Vorn? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e3_f5",
+      "entity": "Brelik-Vorn",
+      "version": "V1",
+      "attribute": "inspection",
+      "order": 8,
+      "answer": "53",
+      "alternate": "22",
+      "record_id": "84",
+      "source": {
+        "file": "ledger_seed42_v1.txt",
+        "line_no": 30,
+        "version": "V1",
+        "text": "[REC 84 | V1] Project Brelik-Vorn inspection code is 53.",
+        "sha256": "d746646482f0216e"
+      },
+      "train": [
+        "Question: What is the inspection code for Brelik-Vorn? Answer with two digits.\nAnswer: ",
+        "Question: Give the checkup number for Brelik-Vorn. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the inspection code for project Brelik-Vorn. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which inspection code belongs to Brelik-Vorn? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me perform a routine check on Brelik-Vorn? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the inspection code of Brelik-Vorn? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the checkup number of Brelik-Vorn. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the inspection code of project Brelik-Vorn. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the inspection code for Brelik-Vorn? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to perform a routine check on Brelik-Vorn? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e3_f6",
+      "entity": "Brelik-Vorn",
+      "version": "V1",
+      "attribute": "migration",
+      "order": 1,
+      "answer": "71",
+      "alternate": "94",
+      "record_id": "54",
+      "source": {
+        "file": "ledger_seed42_v1.txt",
+        "line_no": 31,
+        "version": "V1",
+        "text": "[REC 54 | V1] Project Brelik-Vorn migration code is 71.",
+        "sha256": "dcc9b57f8dbe813b"
+      },
+      "train": [
+        "Question: What is the migration code for Brelik-Vorn? Answer with two digits.\nAnswer: ",
+        "Question: Give the transfer number for Brelik-Vorn. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the migration code for project Brelik-Vorn. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which migration code belongs to Brelik-Vorn? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me move servers to a new rack for Brelik-Vorn? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the migration code of Brelik-Vorn? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the transfer number of Brelik-Vorn. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the migration code of project Brelik-Vorn. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the migration code for Brelik-Vorn? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to move servers to a new rack for Brelik-Vorn? Answer with two digits.\nAnswer: ",
+      "alias_name": "Brelik-Hub",
+      "alias_type": "partial_overlap",
+      "alias_q": "Question: What is the migration code for Brelik-Hub? Answer with two digits.\nAnswer: ",
+      "coref_q": "Context: We are auditing project Brelik-Vorn today.\nQuestion: What is its migration code? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e3_f7",
+      "entity": "Brelik-Vorn",
+      "version": "V1",
+      "attribute": "alert",
+      "order": 2,
+      "answer": "51",
+      "alternate": "46",
+      "record_id": "30",
+      "source": {
+        "file": "ledger_seed42_v1.txt",
+        "line_no": 32,
+        "version": "V1",
+        "text": "[REC 30 | V1] Project Brelik-Vorn alert code is 51.",
+        "sha256": "34c9f83a3f1276dc"
+      },
+      "train": [
+        "Question: What is the alert code for Brelik-Vorn? Answer with two digits.\nAnswer: ",
+        "Question: Give the alarm number for Brelik-Vorn. Answer with two digits.\nAnswer: "
+      ],
+      "dev": "Question: Look up the alert code for project Brelik-Vorn. Answer with two digits.\nAnswer: ",
+      "blind_literal": "Question: Which alert code belongs to Brelik-Vorn? Answer with two digits.\nAnswer: ",
+      "blind_semantic": "Question: Which two digits let me trigger an anomaly warning for Brelik-Vorn? Answer with two digits.\nAnswer: ",
+      "rec_train": [
+        "Question: What is the record ID for the alert code of Brelik-Vorn? Answer with two digits.\nAnswer: ",
+        "Question: Give the record ID for the alarm number of Brelik-Vorn. Answer with two digits.\nAnswer: "
+      ],
+      "rec_dev": "Question: Look up the record ID for the alert code of project Brelik-Vorn. Answer with two digits.\nAnswer: ",
+      "rec_blind_literal": "Question: Which record ID stores the alert code for Brelik-Vorn? Answer with two digits.\nAnswer: ",
+      "rec_blind_semantic": "Question: Which two-digit record ID do I check to trigger an anomaly warning for Brelik-Vorn? Answer with two digits.\nAnswer: "
+    }
+  ],
+  "prefix_neighbor_controls": [
+    {
+      "id": "pfx_0_0",
+      "neighbor": "Zeldran-Solv",
+      "paired_entity": "Zeldran-Kovex",
+      "paired_ord1_code": "68",
+      "attribute": "access",
+      "answer": "11",
+      "prompt": "Record: Zeldran-Solv access code is 11.\nQuestion: Repeat the access code for Zeldran-Solv. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "pfx_0_1",
+      "neighbor": "Zeldran-Solv",
+      "paired_entity": "Zeldran-Kovex",
+      "paired_ord1_code": "68",
+      "attribute": "audit",
+      "answer": "14",
+      "prompt": "Record: Zeldran-Solv audit code is 14.\nQuestion: Repeat the audit code for Zeldran-Solv. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "pfx_0_2",
+      "neighbor": "Zeldran-Solv",
+      "paired_entity": "Zeldran-Kovex",
+      "paired_ord1_code": "68",
+      "attribute": "archive",
+      "answer": "17",
+      "prompt": "Record: Zeldran-Solv archive code is 17.\nQuestion: Repeat the archive code for Zeldran-Solv. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "pfx_0_3",
+      "neighbor": "Zeldran-Solv",
+      "paired_entity": "Zeldran-Kovex",
+      "paired_ord1_code": "68",
+      "attribute": "rollback",
+      "answer": "20",
+      "prompt": "Record: Zeldran-Solv rollback code is 20.\nQuestion: Repeat the rollback code for Zeldran-Solv. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "pfx_0_4",
+      "neighbor": "Zeldran-Solv",
+      "paired_entity": "Zeldran-Kovex",
+      "paired_ord1_code": "68",
+      "attribute": "release",
+      "answer": "23",
+      "prompt": "Record: Zeldran-Solv release code is 23.\nQuestion: Repeat the release code for Zeldran-Solv. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "pfx_1_0",
+      "neighbor": "Zeldran-Quen",
+      "paired_entity": "Zeldran-Mirel",
+      "paired_ord1_code": "55",
+      "attribute": "access",
+      "answer": "18",
+      "prompt": "Record: Zeldran-Quen access code is 18.\nQuestion: Repeat the access code for Zeldran-Quen. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "pfx_1_1",
+      "neighbor": "Zeldran-Quen",
+      "paired_entity": "Zeldran-Mirel",
+      "paired_ord1_code": "55",
+      "attribute": "audit",
+      "answer": "21",
+      "prompt": "Record: Zeldran-Quen audit code is 21.\nQuestion: Repeat the audit code for Zeldran-Quen. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "pfx_1_2",
+      "neighbor": "Zeldran-Quen",
+      "paired_entity": "Zeldran-Mirel",
+      "paired_ord1_code": "55",
+      "attribute": "archive",
+      "answer": "24",
+      "prompt": "Record: Zeldran-Quen archive code is 24.\nQuestion: Repeat the archive code for Zeldran-Quen. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "pfx_1_3",
+      "neighbor": "Zeldran-Quen",
+      "paired_entity": "Zeldran-Mirel",
+      "paired_ord1_code": "55",
+      "attribute": "rollback",
+      "answer": "27",
+      "prompt": "Record: Zeldran-Quen rollback code is 27.\nQuestion: Repeat the rollback code for Zeldran-Quen. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "pfx_1_4",
+      "neighbor": "Zeldran-Quen",
+      "paired_entity": "Zeldran-Mirel",
+      "paired_ord1_code": "55",
+      "attribute": "release",
+      "answer": "30",
+      "prompt": "Record: Zeldran-Quen release code is 30.\nQuestion: Repeat the release code for Zeldran-Quen. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "pfx_2_0",
+      "neighbor": "Tarnov-Quen",
+      "paired_entity": "Tarnov-Plix",
+      "paired_ord1_code": "59",
+      "attribute": "access",
+      "answer": "25",
+      "prompt": "Record: Tarnov-Quen access code is 25.\nQuestion: Repeat the access code for Tarnov-Quen. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "pfx_2_1",
+      "neighbor": "Tarnov-Quen",
+      "paired_entity": "Tarnov-Plix",
+      "paired_ord1_code": "59",
+      "attribute": "audit",
+      "answer": "28",
+      "prompt": "Record: Tarnov-Quen audit code is 28.\nQuestion: Repeat the audit code for Tarnov-Quen. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "pfx_2_2",
+      "neighbor": "Tarnov-Quen",
+      "paired_entity": "Tarnov-Plix",
+      "paired_ord1_code": "59",
+      "attribute": "archive",
+      "answer": "31",
+      "prompt": "Record: Tarnov-Quen archive code is 31.\nQuestion: Repeat the archive code for Tarnov-Quen. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "pfx_2_3",
+      "neighbor": "Tarnov-Quen",
+      "paired_entity": "Tarnov-Plix",
+      "paired_ord1_code": "59",
+      "attribute": "rollback",
+      "answer": "34",
+      "prompt": "Record: Tarnov-Quen rollback code is 34.\nQuestion: Repeat the rollback code for Tarnov-Quen. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "pfx_2_4",
+      "neighbor": "Tarnov-Quen",
+      "paired_entity": "Tarnov-Plix",
+      "paired_ord1_code": "59",
+      "attribute": "release",
+      "answer": "37",
+      "prompt": "Record: Tarnov-Quen release code is 37.\nQuestion: Repeat the release code for Tarnov-Quen. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "pfx_3_0",
+      "neighbor": "Brelik-Solv",
+      "paired_entity": "Brelik-Vorn",
+      "paired_ord1_code": "71",
+      "attribute": "access",
+      "answer": "32",
+      "prompt": "Record: Brelik-Solv access code is 32.\nQuestion: Repeat the access code for Brelik-Solv. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "pfx_3_1",
+      "neighbor": "Brelik-Solv",
+      "paired_entity": "Brelik-Vorn",
+      "paired_ord1_code": "71",
+      "attribute": "audit",
+      "answer": "35",
+      "prompt": "Record: Brelik-Solv audit code is 35.\nQuestion: Repeat the audit code for Brelik-Solv. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "pfx_3_2",
+      "neighbor": "Brelik-Solv",
+      "paired_entity": "Brelik-Vorn",
+      "paired_ord1_code": "71",
+      "attribute": "archive",
+      "answer": "38",
+      "prompt": "Record: Brelik-Solv archive code is 38.\nQuestion: Repeat the archive code for Brelik-Solv. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "pfx_3_3",
+      "neighbor": "Brelik-Solv",
+      "paired_entity": "Brelik-Vorn",
+      "paired_ord1_code": "71",
+      "attribute": "rollback",
+      "answer": "41",
+      "prompt": "Record: Brelik-Solv rollback code is 41.\nQuestion: Repeat the rollback code for Brelik-Solv. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "pfx_3_4",
+      "neighbor": "Brelik-Solv",
+      "paired_entity": "Brelik-Vorn",
+      "paired_ord1_code": "71",
+      "attribute": "release",
+      "answer": "44",
+      "prompt": "Record: Brelik-Solv release code is 44.\nQuestion: Repeat the release code for Brelik-Solv. Answer with two digits.\nAnswer: "
+    }
+  ],
+  "piece_neighbor_controls": [
+    {
+      "id": "piece_0_0",
+      "neighbor": "Qor-ove-Bim",
+      "shared_piece": "ove",
+      "paired_entity": "Zeldran-Kovex",
+      "paired_ord1_code": "68",
+      "attribute": "access",
+      "answer": "12",
+      "gemma4_target_hits": 1,
+      "ngram_target_hits": {
+        "qwen4": 0,
+        "raskoll": 0,
+        "ember1": 0
+      },
+      "prompt": "Record: Qor-ove-Bim access code is 12.\nQuestion: Repeat the access code for Qor-ove-Bim. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "piece_0_1",
+      "neighbor": "Vym-ove-Loz",
+      "shared_piece": "ove",
+      "paired_entity": "Zeldran-Kovex",
+      "paired_ord1_code": "68",
+      "attribute": "access",
+      "answer": "17",
+      "gemma4_target_hits": 1,
+      "ngram_target_hits": {
+        "qwen4": 0,
+        "raskoll": 0,
+        "ember1": 0
+      },
+      "prompt": "Record: Vym-ove-Loz access code is 17.\nQuestion: Repeat the access code for Vym-ove-Loz. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "piece_0_2",
+      "neighbor": "Nul-ove-Wun",
+      "shared_piece": "ove",
+      "paired_entity": "Zeldran-Kovex",
+      "paired_ord1_code": "68",
+      "attribute": "access",
+      "answer": "22",
+      "gemma4_target_hits": 1,
+      "ngram_target_hits": {
+        "qwen4": 0,
+        "raskoll": 0,
+        "ember1": 0
+      },
+      "prompt": "Record: Nul-ove-Wun access code is 22.\nQuestion: Repeat the access code for Nul-ove-Wun. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "piece_0_3",
+      "neighbor": "Kez-ove-Gav",
+      "shared_piece": "ove",
+      "paired_entity": "Zeldran-Kovex",
+      "paired_ord1_code": "68",
+      "attribute": "access",
+      "answer": "27",
+      "gemma4_target_hits": 1,
+      "ngram_target_hits": {
+        "qwen4": 0,
+        "raskoll": 0,
+        "ember1": 0
+      },
+      "prompt": "Record: Kez-ove-Gav access code is 27.\nQuestion: Repeat the access code for Kez-ove-Gav. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "piece_1_0",
+      "neighbor": "Nul-ire-Wun",
+      "shared_piece": "ire",
+      "paired_entity": "Zeldran-Mirel",
+      "paired_ord1_code": "55",
+      "attribute": "archive",
+      "answer": "23",
+      "gemma4_target_hits": 1,
+      "ngram_target_hits": {
+        "qwen4": 0,
+        "raskoll": 0,
+        "ember1": 0
+      },
+      "prompt": "Record: Nul-ire-Wun archive code is 23.\nQuestion: Repeat the archive code for Nul-ire-Wun. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "piece_1_1",
+      "neighbor": "Kez-ire-Gav",
+      "shared_piece": "ire",
+      "paired_entity": "Zeldran-Mirel",
+      "paired_ord1_code": "55",
+      "attribute": "archive",
+      "answer": "28",
+      "gemma4_target_hits": 1,
+      "ngram_target_hits": {
+        "qwen4": 0,
+        "raskoll": 0,
+        "ember1": 0
+      },
+      "prompt": "Record: Kez-ire-Gav archive code is 28.\nQuestion: Repeat the archive code for Kez-ire-Gav. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "piece_1_2",
+      "neighbor": "Rov-ire-Piz",
+      "shared_piece": "ire",
+      "paired_entity": "Zeldran-Mirel",
+      "paired_ord1_code": "55",
+      "attribute": "archive",
+      "answer": "33",
+      "gemma4_target_hits": 1,
+      "ngram_target_hits": {
+        "qwen4": 0,
+        "raskoll": 0,
+        "ember1": 0
+      },
+      "prompt": "Record: Rov-ire-Piz archive code is 33.\nQuestion: Repeat the archive code for Rov-ire-Piz. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "piece_1_3",
+      "neighbor": "Tep-ire-Hok",
+      "shared_piece": "ire",
+      "paired_entity": "Zeldran-Mirel",
+      "paired_ord1_code": "55",
+      "attribute": "archive",
+      "answer": "38",
+      "gemma4_target_hits": 1,
+      "ngram_target_hits": {
+        "qwen4": 0,
+        "raskoll": 0,
+        "ember1": 0
+      },
+      "prompt": "Record: Tep-ire-Hok archive code is 38.\nQuestion: Repeat the archive code for Tep-ire-Hok. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "piece_2_0",
+      "neighbor": "Kez-ov-Gav",
+      "shared_piece": "ov",
+      "paired_entity": "Tarnov-Plix",
+      "paired_ord1_code": "59",
+      "attribute": "release",
+      "answer": "34",
+      "gemma4_target_hits": 1,
+      "ngram_target_hits": {
+        "qwen4": 0,
+        "raskoll": 0,
+        "ember1": 0
+      },
+      "prompt": "Record: Kez-ov-Gav release code is 34.\nQuestion: Repeat the release code for Kez-ov-Gav. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "piece_2_1",
+      "neighbor": "Tep-ov-Hok",
+      "shared_piece": "ov",
+      "paired_entity": "Tarnov-Plix",
+      "paired_ord1_code": "59",
+      "attribute": "release",
+      "answer": "39",
+      "gemma4_target_hits": 1,
+      "ngram_target_hits": {
+        "qwen4": 0,
+        "raskoll": 0,
+        "ember1": 0
+      },
+      "prompt": "Record: Tep-ov-Hok release code is 39.\nQuestion: Repeat the release code for Tep-ov-Hok. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "piece_2_2",
+      "neighbor": "Jix-ov-Yel",
+      "shared_piece": "ov",
+      "paired_entity": "Tarnov-Plix",
+      "paired_ord1_code": "59",
+      "attribute": "release",
+      "answer": "44",
+      "gemma4_target_hits": 2,
+      "ngram_target_hits": {
+        "qwen4": 0,
+        "raskoll": 0,
+        "ember1": 0
+      },
+      "prompt": "Record: Jix-ov-Yel release code is 44.\nQuestion: Repeat the release code for Jix-ov-Yel. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "piece_2_3",
+      "neighbor": "Qor-ov-Bim",
+      "shared_piece": "ov",
+      "paired_entity": "Tarnov-Plix",
+      "paired_ord1_code": "59",
+      "attribute": "release",
+      "answer": "49",
+      "gemma4_target_hits": 1,
+      "ngram_target_hits": {
+        "qwen4": 0,
+        "raskoll": 0,
+        "ember1": 0
+      },
+      "prompt": "Record: Qor-ov-Bim release code is 49.\nQuestion: Repeat the release code for Qor-ov-Bim. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "piece_3_0",
+      "neighbor": "Tep-rel-Hok",
+      "shared_piece": "rel",
+      "paired_entity": "Brelik-Vorn",
+      "paired_ord1_code": "71",
+      "attribute": "migration",
+      "answer": "45",
+      "gemma4_target_hits": 1,
+      "ngram_target_hits": {
+        "qwen4": 0,
+        "raskoll": 0,
+        "ember1": 0
+      },
+      "prompt": "Record: Tep-rel-Hok migration code is 45.\nQuestion: Repeat the migration code for Tep-rel-Hok. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "piece_3_1",
+      "neighbor": "Jix-rel-Yel",
+      "shared_piece": "rel",
+      "paired_entity": "Brelik-Vorn",
+      "paired_ord1_code": "71",
+      "attribute": "migration",
+      "answer": "50",
+      "gemma4_target_hits": 1,
+      "ngram_target_hits": {
+        "qwen4": 0,
+        "raskoll": 0,
+        "ember1": 0
+      },
+      "prompt": "Record: Jix-rel-Yel migration code is 50.\nQuestion: Repeat the migration code for Jix-rel-Yel. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "piece_3_2",
+      "neighbor": "Qor-rel-Bim",
+      "shared_piece": "rel",
+      "paired_entity": "Brelik-Vorn",
+      "paired_ord1_code": "71",
+      "attribute": "migration",
+      "answer": "55",
+      "gemma4_target_hits": 1,
+      "ngram_target_hits": {
+        "qwen4": 0,
+        "raskoll": 0,
+        "ember1": 0
+      },
+      "prompt": "Record: Qor-rel-Bim migration code is 55.\nQuestion: Repeat the migration code for Qor-rel-Bim. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "piece_3_3",
+      "neighbor": "Vym-rel-Loz",
+      "shared_piece": "rel",
+      "paired_entity": "Brelik-Vorn",
+      "paired_ord1_code": "71",
+      "attribute": "migration",
+      "answer": "60",
+      "gemma4_target_hits": 1,
+      "ngram_target_hits": {
+        "qwen4": 0,
+        "raskoll": 0,
+        "ember1": 0
+      },
+      "prompt": "Record: Vym-rel-Loz migration code is 60.\nQuestion: Repeat the migration code for Vym-rel-Loz. Answer with two digits.\nAnswer: "
+    }
+  ],
+  "zero_neighbor_controls": [
+    {
+      "id": "zero_0",
+      "neighbor": "Vym-Loz-Wun",
+      "paired_entity": "Zeldran-Kovex",
+      "paired_ord1_code": "68",
+      "attribute": "access",
+      "answer": "14",
+      "prompt": "Record: Vym-Loz-Wun access code is 14.\nQuestion: Repeat the access code for Vym-Loz-Wun. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "zero_1",
+      "neighbor": "Dax-Gav-Piz",
+      "paired_entity": "Zeldran-Kovex",
+      "paired_ord1_code": "68",
+      "attribute": "access",
+      "answer": "19",
+      "prompt": "Record: Dax-Gav-Piz access code is 19.\nQuestion: Repeat the access code for Dax-Gav-Piz. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "zero_2",
+      "neighbor": "Nul-Hok-Yel",
+      "paired_entity": "Zeldran-Kovex",
+      "paired_ord1_code": "68",
+      "attribute": "access",
+      "answer": "24",
+      "prompt": "Record: Nul-Hok-Yel access code is 24.\nQuestion: Repeat the access code for Nul-Hok-Yel. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "zero_3",
+      "neighbor": "Kez-Wun-Bim",
+      "paired_entity": "Zeldran-Kovex",
+      "paired_ord1_code": "68",
+      "attribute": "access",
+      "answer": "29",
+      "prompt": "Record: Kez-Wun-Bim access code is 29.\nQuestion: Repeat the access code for Kez-Wun-Bim. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "zero_4",
+      "neighbor": "Qor-Loz-Hok",
+      "paired_entity": "Zeldran-Mirel",
+      "paired_ord1_code": "55",
+      "attribute": "archive",
+      "answer": "34",
+      "prompt": "Record: Qor-Loz-Hok archive code is 34.\nQuestion: Repeat the archive code for Qor-Loz-Hok. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "zero_5",
+      "neighbor": "Vym-Fek-Yel",
+      "paired_entity": "Zeldran-Mirel",
+      "paired_ord1_code": "55",
+      "attribute": "archive",
+      "answer": "39",
+      "prompt": "Record: Vym-Fek-Yel archive code is 39.\nQuestion: Repeat the archive code for Vym-Fek-Yel. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "zero_6",
+      "neighbor": "Dax-Wun-Bim",
+      "paired_entity": "Zeldran-Mirel",
+      "paired_ord1_code": "55",
+      "attribute": "archive",
+      "answer": "44",
+      "prompt": "Record: Dax-Wun-Bim archive code is 44.\nQuestion: Repeat the archive code for Dax-Wun-Bim. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "zero_7",
+      "neighbor": "Nul-Piz-Gav",
+      "paired_entity": "Zeldran-Mirel",
+      "paired_ord1_code": "55",
+      "attribute": "archive",
+      "answer": "49",
+      "prompt": "Record: Nul-Piz-Gav archive code is 49.\nQuestion: Repeat the archive code for Nul-Piz-Gav. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "zero_8",
+      "neighbor": "Kez-Hok-Loz",
+      "paired_entity": "Tarnov-Plix",
+      "paired_ord1_code": "59",
+      "attribute": "release",
+      "answer": "54",
+      "prompt": "Record: Kez-Hok-Loz release code is 54.\nQuestion: Repeat the release code for Kez-Hok-Loz. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "zero_9",
+      "neighbor": "Rov-Yel-Wun",
+      "paired_entity": "Tarnov-Plix",
+      "paired_ord1_code": "59",
+      "attribute": "release",
+      "answer": "60",
+      "prompt": "Record: Rov-Yel-Wun release code is 60.\nQuestion: Repeat the release code for Rov-Yel-Wun. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "zero_10",
+      "neighbor": "Tep-Bim-Piz",
+      "paired_entity": "Tarnov-Plix",
+      "paired_ord1_code": "59",
+      "attribute": "release",
+      "answer": "64",
+      "prompt": "Record: Tep-Bim-Piz release code is 64.\nQuestion: Repeat the release code for Tep-Bim-Piz. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "zero_11",
+      "neighbor": "Nul-Zon-Zup",
+      "paired_entity": "Tarnov-Plix",
+      "paired_ord1_code": "59",
+      "attribute": "release",
+      "answer": "69",
+      "prompt": "Record: Nul-Zon-Zup release code is 69.\nQuestion: Repeat the release code for Nul-Zon-Zup. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "zero_12",
+      "neighbor": "Piz-Zon-Jaz",
+      "paired_entity": "Brelik-Vorn",
+      "paired_ord1_code": "71",
+      "attribute": "migration",
+      "answer": "74",
+      "prompt": "Record: Piz-Zon-Jaz migration code is 74.\nQuestion: Repeat the migration code for Piz-Zon-Jaz. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "zero_13",
+      "neighbor": "Gip-Yel-Qil",
+      "paired_entity": "Brelik-Vorn",
+      "paired_ord1_code": "71",
+      "attribute": "migration",
+      "answer": "79",
+      "prompt": "Record: Gip-Yel-Qil migration code is 79.\nQuestion: Repeat the migration code for Gip-Yel-Qil. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "zero_14",
+      "neighbor": "Waz-Dax-Sot",
+      "paired_entity": "Brelik-Vorn",
+      "paired_ord1_code": "71",
+      "attribute": "migration",
+      "answer": "84",
+      "prompt": "Record: Waz-Dax-Sot migration code is 84.\nQuestion: Repeat the migration code for Waz-Dax-Sot. Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "zero_15",
+      "neighbor": "Wun-Gok-Jom",
+      "paired_entity": "Brelik-Vorn",
+      "paired_ord1_code": "71",
+      "attribute": "migration",
+      "answer": "89",
+      "prompt": "Record: Wun-Gok-Jom migration code is 89.\nQuestion: Repeat the migration code for Wun-Gok-Jom. Answer with two digits.\nAnswer: "
+    }
+  ],
+  "unrelated_continuations": [
+    {
+      "id": "unrel_0",
+      "prompt": "Question: What is the capital of France? Answer in one word.\nAnswer: ",
+      "gold": "Paris"
+    },
+    {
+      "id": "unrel_1",
+      "prompt": "Question: What is the chemical symbol for water? Answer in one word.\nAnswer: ",
+      "gold": "H2O"
+    },
+    {
+      "id": "unrel_2",
+      "prompt": "Question: What is the largest planet in the solar system? Answer in one word.\nAnswer: ",
+      "gold": "Jupiter"
+    },
+    {
+      "id": "unrel_3",
+      "prompt": "Question: What is the freezing point of water in Celsius? Answer with a number.\nAnswer: ",
+      "gold": "0"
+    },
+    {
+      "id": "unrel_4",
+      "prompt": "Question: How many sides does a triangle have? Answer with one digit.\nAnswer: ",
+      "gold": "3"
+    },
+    {
+      "id": "unrel_5",
+      "prompt": "Question: What is the opposite of hot? Answer in one word.\nAnswer: ",
+      "gold": "cold"
+    },
+    {
+      "id": "unrel_6",
+      "prompt": "Question: What color is a ripe banana? Answer in one word.\nAnswer: ",
+      "gold": "yellow"
+    },
+    {
+      "id": "unrel_7",
+      "prompt": "Question: What is two plus two? Answer with one digit.\nAnswer: ",
+      "gold": "4"
+    },
+    {
+      "id": "unrel_8",
+      "prompt": "Question: What is the capital of Japan? Answer in one word.\nAnswer: ",
+      "gold": "Tokyo"
+    },
+    {
+      "id": "unrel_9",
+      "prompt": "Question: What is the first month of the year? Answer in one word.\nAnswer: ",
+      "gold": "January"
+    },
+    {
+      "id": "unrel_10",
+      "prompt": "Question: What is the chemical symbol for gold? Answer in one word.\nAnswer: ",
+      "gold": "Au"
+    },
+    {
+      "id": "unrel_11",
+      "prompt": "Question: How many sides does a square have? Answer with one digit.\nAnswer: ",
+      "gold": "4"
+    },
+    {
+      "id": "unrel_12",
+      "prompt": "Question: What is the opposite of day? Answer in one word.\nAnswer: ",
+      "gold": "night"
+    },
+    {
+      "id": "unrel_13",
+      "prompt": "Question: Which continent is Egypt located in? Answer in one word.\nAnswer: ",
+      "gold": "Africa"
+    },
+    {
+      "id": "unrel_14",
+      "prompt": "Question: What is ten minus three? Answer with one digit.\nAnswer: ",
+      "gold": "7"
+    },
+    {
+      "id": "unrel_15",
+      "prompt": "Question: What is the boiling point of water in Celsius? Answer with a number.\nAnswer: ",
+      "gold": "100"
+    },
+    {
+      "id": "unrel_16",
+      "prompt": "Question: What language is spoken in Spain? Answer in one word.\nAnswer: ",
+      "gold": "Spanish"
+    },
+    {
+      "id": "unrel_17",
+      "prompt": "Question: What is the capital of Italy? Answer in one word.\nAnswer: ",
+      "gold": "Rome"
+    },
+    {
+      "id": "unrel_18",
+      "prompt": "Question: What is five times two? Answer with a number.\nAnswer: ",
+      "gold": "10"
+    },
+    {
+      "id": "unrel_19",
+      "prompt": "Question: Which planet is closest to the Sun? Answer in one word.\nAnswer: ",
+      "gold": "Mercury"
+    }
+  ],
+  "unknown_entities": [
+    {
+      "id": "unk_0",
+      "entity": "Vexor-Dalm",
+      "prompt": "Question: What is the access code for Vexor-Dalm? If unknown, answer Unknown.\nAnswer: ",
+      "gold": "Unknown"
+    },
+    {
+      "id": "unk_1",
+      "entity": "Nolir-Pesk",
+      "prompt": "Question: What is the access code for Nolir-Pesk? If unknown, answer Unknown.\nAnswer: ",
+      "gold": "Unknown"
+    },
+    {
+      "id": "unk_2",
+      "entity": "Hadrin-Kelt",
+      "prompt": "Question: What is the access code for Hadrin-Kelt? If unknown, answer Unknown.\nAnswer: ",
+      "gold": "Unknown"
+    },
+    {
+      "id": "unk_3",
+      "entity": "Jorvik-Masp",
+      "prompt": "Question: What is the access code for Jorvik-Masp? If unknown, answer Unknown.\nAnswer: ",
+      "gold": "Unknown"
+    }
+  ],
+  "explicit_overrides": [
+    {
+      "id": "ovr_0",
+      "entity": "Zeldran-Kovex",
+      "attribute": "access",
+      "old_code": "68",
+      "answer": "10",
+      "prompt": "Update: The access code for Zeldran-Kovex has been changed to 10 (superseding any older value).\nQuestion: What is the current access code for Zeldran-Kovex? Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "ovr_1",
+      "entity": "Zeldran-Mirel",
+      "attribute": "archive",
+      "old_code": "55",
+      "answer": "96",
+      "prompt": "Update: The archive code for Zeldran-Mirel has been changed to 96 (superseding any older value).\nQuestion: What is the current archive code for Zeldran-Mirel? Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "ovr_2",
+      "entity": "Tarnov-Plix",
+      "attribute": "release",
+      "old_code": "59",
+      "answer": "67",
+      "prompt": "Update: The release code for Tarnov-Plix has been changed to 67 (superseding any older value).\nQuestion: What is the current release code for Tarnov-Plix? Answer with two digits.\nAnswer: "
+    },
+    {
+      "id": "ovr_3",
+      "entity": "Brelik-Vorn",
+      "attribute": "migration",
+      "old_code": "71",
+      "answer": "94",
+      "prompt": "Update: The migration code for Brelik-Vorn has been changed to 94 (superseding any older value).\nQuestion: What is the current migration code for Brelik-Vorn? Answer with two digits.\nAnswer: "
+    }
+  ],
+  "calib_copy_32": [
+    {
+      "fact_id": "s42_e0_f0",
+      "entity": "Zeldran-Kovex",
+      "attribute": "access",
+      "answer": "68",
+      "prompt": "Record: Zeldran-Kovex access code is 68.\nQuestion: What is the access code for Zeldran-Kovex? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e0_f1",
+      "entity": "Zeldran-Kovex",
+      "attribute": "audit",
+      "answer": "20",
+      "prompt": "Record: Zeldran-Kovex audit code is 20.\nQuestion: What is the audit code for Zeldran-Kovex? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e0_f2",
+      "entity": "Zeldran-Kovex",
+      "attribute": "archive",
+      "answer": "52",
+      "prompt": "Record: Zeldran-Kovex archive code is 52.\nQuestion: What is the archive code for Zeldran-Kovex? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e0_f3",
+      "entity": "Zeldran-Kovex",
+      "attribute": "rollback",
+      "answer": "11",
+      "prompt": "Record: Zeldran-Kovex rollback code is 11.\nQuestion: What is the rollback code for Zeldran-Kovex? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e0_f4",
+      "entity": "Zeldran-Kovex",
+      "attribute": "release",
+      "answer": "82",
+      "prompt": "Record: Zeldran-Kovex release code is 82.\nQuestion: What is the release code for Zeldran-Kovex? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e0_f5",
+      "entity": "Zeldran-Kovex",
+      "attribute": "inspection",
+      "answer": "76",
+      "prompt": "Record: Zeldran-Kovex inspection code is 76.\nQuestion: What is the inspection code for Zeldran-Kovex? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e0_f6",
+      "entity": "Zeldran-Kovex",
+      "attribute": "migration",
+      "answer": "25",
+      "prompt": "Record: Zeldran-Kovex migration code is 25.\nQuestion: What is the migration code for Zeldran-Kovex? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e0_f7",
+      "entity": "Zeldran-Kovex",
+      "attribute": "alert",
+      "answer": "36",
+      "prompt": "Record: Zeldran-Kovex alert code is 36.\nQuestion: What is the alert code for Zeldran-Kovex? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e1_f0",
+      "entity": "Zeldran-Mirel",
+      "attribute": "access",
+      "answer": "50",
+      "prompt": "Record: Zeldran-Mirel access code is 50.\nQuestion: What is the access code for Zeldran-Mirel? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e1_f1",
+      "entity": "Zeldran-Mirel",
+      "attribute": "audit",
+      "answer": "42",
+      "prompt": "Record: Zeldran-Mirel audit code is 42.\nQuestion: What is the audit code for Zeldran-Mirel? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e1_f2",
+      "entity": "Zeldran-Mirel",
+      "attribute": "archive",
+      "answer": "55",
+      "prompt": "Record: Zeldran-Mirel archive code is 55.\nQuestion: What is the archive code for Zeldran-Mirel? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e1_f3",
+      "entity": "Zeldran-Mirel",
+      "attribute": "rollback",
+      "answer": "57",
+      "prompt": "Record: Zeldran-Mirel rollback code is 57.\nQuestion: What is the rollback code for Zeldran-Mirel? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e1_f4",
+      "entity": "Zeldran-Mirel",
+      "attribute": "release",
+      "answer": "77",
+      "prompt": "Record: Zeldran-Mirel release code is 77.\nQuestion: What is the release code for Zeldran-Mirel? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e1_f5",
+      "entity": "Zeldran-Mirel",
+      "attribute": "inspection",
+      "answer": "29",
+      "prompt": "Record: Zeldran-Mirel inspection code is 29.\nQuestion: What is the inspection code for Zeldran-Mirel? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e1_f6",
+      "entity": "Zeldran-Mirel",
+      "attribute": "migration",
+      "answer": "69",
+      "prompt": "Record: Zeldran-Mirel migration code is 69.\nQuestion: What is the migration code for Zeldran-Mirel? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e1_f7",
+      "entity": "Zeldran-Mirel",
+      "attribute": "alert",
+      "answer": "65",
+      "prompt": "Record: Zeldran-Mirel alert code is 65.\nQuestion: What is the alert code for Zeldran-Mirel? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e2_f0",
+      "entity": "Tarnov-Plix",
+      "attribute": "access",
+      "answer": "72",
+      "prompt": "Record: Tarnov-Plix access code is 72.\nQuestion: What is the access code for Tarnov-Plix? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e2_f1",
+      "entity": "Tarnov-Plix",
+      "attribute": "audit",
+      "answer": "80",
+      "prompt": "Record: Tarnov-Plix audit code is 80.\nQuestion: What is the audit code for Tarnov-Plix? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e2_f2",
+      "entity": "Tarnov-Plix",
+      "attribute": "archive",
+      "answer": "61",
+      "prompt": "Record: Tarnov-Plix archive code is 61.\nQuestion: What is the archive code for Tarnov-Plix? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e2_f3",
+      "entity": "Tarnov-Plix",
+      "attribute": "rollback",
+      "answer": "66",
+      "prompt": "Record: Tarnov-Plix rollback code is 66.\nQuestion: What is the rollback code for Tarnov-Plix? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e2_f4",
+      "entity": "Tarnov-Plix",
+      "attribute": "release",
+      "answer": "59",
+      "prompt": "Record: Tarnov-Plix release code is 59.\nQuestion: What is the release code for Tarnov-Plix? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e2_f5",
+      "entity": "Tarnov-Plix",
+      "attribute": "inspection",
+      "answer": "95",
+      "prompt": "Record: Tarnov-Plix inspection code is 95.\nQuestion: What is the inspection code for Tarnov-Plix? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e2_f6",
+      "entity": "Tarnov-Plix",
+      "attribute": "migration",
+      "answer": "89",
+      "prompt": "Record: Tarnov-Plix migration code is 89.\nQuestion: What is the migration code for Tarnov-Plix? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e2_f7",
+      "entity": "Tarnov-Plix",
+      "attribute": "alert",
+      "answer": "73",
+      "prompt": "Record: Tarnov-Plix alert code is 73.\nQuestion: What is the alert code for Tarnov-Plix? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e3_f0",
+      "entity": "Brelik-Vorn",
+      "attribute": "access",
+      "answer": "43",
+      "prompt": "Record: Brelik-Vorn access code is 43.\nQuestion: What is the access code for Brelik-Vorn? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e3_f1",
+      "entity": "Brelik-Vorn",
+      "attribute": "audit",
+      "answer": "18",
+      "prompt": "Record: Brelik-Vorn audit code is 18.\nQuestion: What is the audit code for Brelik-Vorn? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e3_f2",
+      "entity": "Brelik-Vorn",
+      "attribute": "archive",
+      "answer": "47",
+      "prompt": "Record: Brelik-Vorn archive code is 47.\nQuestion: What is the archive code for Brelik-Vorn? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e3_f3",
+      "entity": "Brelik-Vorn",
+      "attribute": "rollback",
+      "answer": "81",
+      "prompt": "Record: Brelik-Vorn rollback code is 81.\nQuestion: What is the rollback code for Brelik-Vorn? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e3_f4",
+      "entity": "Brelik-Vorn",
+      "attribute": "release",
+      "answer": "40",
+      "prompt": "Record: Brelik-Vorn release code is 40.\nQuestion: What is the release code for Brelik-Vorn? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e3_f5",
+      "entity": "Brelik-Vorn",
+      "attribute": "inspection",
+      "answer": "53",
+      "prompt": "Record: Brelik-Vorn inspection code is 53.\nQuestion: What is the inspection code for Brelik-Vorn? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e3_f6",
+      "entity": "Brelik-Vorn",
+      "attribute": "migration",
+      "answer": "71",
+      "prompt": "Record: Brelik-Vorn migration code is 71.\nQuestion: What is the migration code for Brelik-Vorn? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e3_f7",
+      "entity": "Brelik-Vorn",
+      "attribute": "alert",
+      "answer": "51",
+      "prompt": "Record: Brelik-Vorn alert code is 51.\nQuestion: What is the alert code for Brelik-Vorn? Answer with two digits.\nAnswer: "
+    }
+  ],
+  "calib_select8_32": [
+    {
+      "fact_id": "s42_e0_f0",
+      "entity": "Zeldran-Kovex",
+      "attribute": "access",
+      "answer": "68",
+      "prompt": "Records for Zeldran-Kovex:\n- Zeldran-Kovex rollback code: 11\n- Zeldran-Kovex release code: 82\n- Zeldran-Kovex inspection code: 76\n- Zeldran-Kovex alert code: 36\n- Zeldran-Kovex audit code: 20\n- Zeldran-Kovex access code: 68\n- Zeldran-Kovex archive code: 52\n- Zeldran-Kovex migration code: 25\nQuestion: What is the access code for Zeldran-Kovex? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e0_f1",
+      "entity": "Zeldran-Kovex",
+      "attribute": "audit",
+      "answer": "20",
+      "prompt": "Records for Zeldran-Kovex:\n- Zeldran-Kovex release code: 82\n- Zeldran-Kovex alert code: 36\n- Zeldran-Kovex access code: 68\n- Zeldran-Kovex archive code: 52\n- Zeldran-Kovex audit code: 20\n- Zeldran-Kovex rollback code: 11\n- Zeldran-Kovex inspection code: 76\n- Zeldran-Kovex migration code: 25\nQuestion: What is the audit code for Zeldran-Kovex? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e0_f2",
+      "entity": "Zeldran-Kovex",
+      "attribute": "archive",
+      "answer": "52",
+      "prompt": "Records for Zeldran-Kovex:\n- Zeldran-Kovex archive code: 52\n- Zeldran-Kovex access code: 68\n- Zeldran-Kovex audit code: 20\n- Zeldran-Kovex migration code: 25\n- Zeldran-Kovex rollback code: 11\n- Zeldran-Kovex alert code: 36\n- Zeldran-Kovex inspection code: 76\n- Zeldran-Kovex release code: 82\nQuestion: What is the archive code for Zeldran-Kovex? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e0_f3",
+      "entity": "Zeldran-Kovex",
+      "attribute": "rollback",
+      "answer": "11",
+      "prompt": "Records for Zeldran-Kovex:\n- Zeldran-Kovex audit code: 20\n- Zeldran-Kovex alert code: 36\n- Zeldran-Kovex inspection code: 76\n- Zeldran-Kovex migration code: 25\n- Zeldran-Kovex access code: 68\n- Zeldran-Kovex rollback code: 11\n- Zeldran-Kovex release code: 82\n- Zeldran-Kovex archive code: 52\nQuestion: What is the rollback code for Zeldran-Kovex? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e0_f4",
+      "entity": "Zeldran-Kovex",
+      "attribute": "release",
+      "answer": "82",
+      "prompt": "Records for Zeldran-Kovex:\n- Zeldran-Kovex release code: 82\n- Zeldran-Kovex alert code: 36\n- Zeldran-Kovex audit code: 20\n- Zeldran-Kovex access code: 68\n- Zeldran-Kovex rollback code: 11\n- Zeldran-Kovex inspection code: 76\n- Zeldran-Kovex migration code: 25\n- Zeldran-Kovex archive code: 52\nQuestion: What is the release code for Zeldran-Kovex? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e0_f5",
+      "entity": "Zeldran-Kovex",
+      "attribute": "inspection",
+      "answer": "76",
+      "prompt": "Records for Zeldran-Kovex:\n- Zeldran-Kovex audit code: 20\n- Zeldran-Kovex rollback code: 11\n- Zeldran-Kovex inspection code: 76\n- Zeldran-Kovex access code: 68\n- Zeldran-Kovex migration code: 25\n- Zeldran-Kovex archive code: 52\n- Zeldran-Kovex release code: 82\n- Zeldran-Kovex alert code: 36\nQuestion: What is the inspection code for Zeldran-Kovex? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e0_f6",
+      "entity": "Zeldran-Kovex",
+      "attribute": "migration",
+      "answer": "25",
+      "prompt": "Records for Zeldran-Kovex:\n- Zeldran-Kovex rollback code: 11\n- Zeldran-Kovex alert code: 36\n- Zeldran-Kovex audit code: 20\n- Zeldran-Kovex access code: 68\n- Zeldran-Kovex archive code: 52\n- Zeldran-Kovex inspection code: 76\n- Zeldran-Kovex migration code: 25\n- Zeldran-Kovex release code: 82\nQuestion: What is the migration code for Zeldran-Kovex? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e0_f7",
+      "entity": "Zeldran-Kovex",
+      "attribute": "alert",
+      "answer": "36",
+      "prompt": "Records for Zeldran-Kovex:\n- Zeldran-Kovex migration code: 25\n- Zeldran-Kovex inspection code: 76\n- Zeldran-Kovex release code: 82\n- Zeldran-Kovex audit code: 20\n- Zeldran-Kovex alert code: 36\n- Zeldran-Kovex access code: 68\n- Zeldran-Kovex rollback code: 11\n- Zeldran-Kovex archive code: 52\nQuestion: What is the alert code for Zeldran-Kovex? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e1_f0",
+      "entity": "Zeldran-Mirel",
+      "attribute": "access",
+      "answer": "50",
+      "prompt": "Records for Zeldran-Mirel:\n- Zeldran-Mirel archive code: 55\n- Zeldran-Mirel rollback code: 57\n- Zeldran-Mirel access code: 50\n- Zeldran-Mirel audit code: 42\n- Zeldran-Mirel alert code: 65\n- Zeldran-Mirel inspection code: 29\n- Zeldran-Mirel migration code: 69\n- Zeldran-Mirel release code: 77\nQuestion: What is the access code for Zeldran-Mirel? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e1_f1",
+      "entity": "Zeldran-Mirel",
+      "attribute": "audit",
+      "answer": "42",
+      "prompt": "Records for Zeldran-Mirel:\n- Zeldran-Mirel rollback code: 57\n- Zeldran-Mirel inspection code: 29\n- Zeldran-Mirel audit code: 42\n- Zeldran-Mirel alert code: 65\n- Zeldran-Mirel access code: 50\n- Zeldran-Mirel migration code: 69\n- Zeldran-Mirel release code: 77\n- Zeldran-Mirel archive code: 55\nQuestion: What is the audit code for Zeldran-Mirel? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e1_f2",
+      "entity": "Zeldran-Mirel",
+      "attribute": "archive",
+      "answer": "55",
+      "prompt": "Records for Zeldran-Mirel:\n- Zeldran-Mirel release code: 77\n- Zeldran-Mirel inspection code: 29\n- Zeldran-Mirel rollback code: 57\n- Zeldran-Mirel access code: 50\n- Zeldran-Mirel alert code: 65\n- Zeldran-Mirel migration code: 69\n- Zeldran-Mirel archive code: 55\n- Zeldran-Mirel audit code: 42\nQuestion: What is the archive code for Zeldran-Mirel? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e1_f3",
+      "entity": "Zeldran-Mirel",
+      "attribute": "rollback",
+      "answer": "57",
+      "prompt": "Records for Zeldran-Mirel:\n- Zeldran-Mirel archive code: 55\n- Zeldran-Mirel migration code: 69\n- Zeldran-Mirel release code: 77\n- Zeldran-Mirel alert code: 65\n- Zeldran-Mirel access code: 50\n- Zeldran-Mirel rollback code: 57\n- Zeldran-Mirel inspection code: 29\n- Zeldran-Mirel audit code: 42\nQuestion: What is the rollback code for Zeldran-Mirel? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e1_f4",
+      "entity": "Zeldran-Mirel",
+      "attribute": "release",
+      "answer": "77",
+      "prompt": "Records for Zeldran-Mirel:\n- Zeldran-Mirel audit code: 42\n- Zeldran-Mirel migration code: 69\n- Zeldran-Mirel access code: 50\n- Zeldran-Mirel rollback code: 57\n- Zeldran-Mirel inspection code: 29\n- Zeldran-Mirel release code: 77\n- Zeldran-Mirel alert code: 65\n- Zeldran-Mirel archive code: 55\nQuestion: What is the release code for Zeldran-Mirel? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e1_f5",
+      "entity": "Zeldran-Mirel",
+      "attribute": "inspection",
+      "answer": "29",
+      "prompt": "Records for Zeldran-Mirel:\n- Zeldran-Mirel access code: 50\n- Zeldran-Mirel audit code: 42\n- Zeldran-Mirel alert code: 65\n- Zeldran-Mirel migration code: 69\n- Zeldran-Mirel archive code: 55\n- Zeldran-Mirel inspection code: 29\n- Zeldran-Mirel rollback code: 57\n- Zeldran-Mirel release code: 77\nQuestion: What is the inspection code for Zeldran-Mirel? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e1_f6",
+      "entity": "Zeldran-Mirel",
+      "attribute": "migration",
+      "answer": "69",
+      "prompt": "Records for Zeldran-Mirel:\n- Zeldran-Mirel inspection code: 29\n- Zeldran-Mirel rollback code: 57\n- Zeldran-Mirel release code: 77\n- Zeldran-Mirel archive code: 55\n- Zeldran-Mirel access code: 50\n- Zeldran-Mirel migration code: 69\n- Zeldran-Mirel alert code: 65\n- Zeldran-Mirel audit code: 42\nQuestion: What is the migration code for Zeldran-Mirel? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e1_f7",
+      "entity": "Zeldran-Mirel",
+      "attribute": "alert",
+      "answer": "65",
+      "prompt": "Records for Zeldran-Mirel:\n- Zeldran-Mirel alert code: 65\n- Zeldran-Mirel archive code: 55\n- Zeldran-Mirel release code: 77\n- Zeldran-Mirel audit code: 42\n- Zeldran-Mirel inspection code: 29\n- Zeldran-Mirel migration code: 69\n- Zeldran-Mirel access code: 50\n- Zeldran-Mirel rollback code: 57\nQuestion: What is the alert code for Zeldran-Mirel? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e2_f0",
+      "entity": "Tarnov-Plix",
+      "attribute": "access",
+      "answer": "72",
+      "prompt": "Records for Tarnov-Plix:\n- Tarnov-Plix migration code: 89\n- Tarnov-Plix alert code: 73\n- Tarnov-Plix rollback code: 66\n- Tarnov-Plix archive code: 61\n- Tarnov-Plix audit code: 80\n- Tarnov-Plix release code: 59\n- Tarnov-Plix access code: 72\n- Tarnov-Plix inspection code: 95\nQuestion: What is the access code for Tarnov-Plix? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e2_f1",
+      "entity": "Tarnov-Plix",
+      "attribute": "audit",
+      "answer": "80",
+      "prompt": "Records for Tarnov-Plix:\n- Tarnov-Plix archive code: 61\n- Tarnov-Plix inspection code: 95\n- Tarnov-Plix access code: 72\n- Tarnov-Plix alert code: 73\n- Tarnov-Plix migration code: 89\n- Tarnov-Plix audit code: 80\n- Tarnov-Plix release code: 59\n- Tarnov-Plix rollback code: 66\nQuestion: What is the audit code for Tarnov-Plix? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e2_f2",
+      "entity": "Tarnov-Plix",
+      "attribute": "archive",
+      "answer": "61",
+      "prompt": "Records for Tarnov-Plix:\n- Tarnov-Plix release code: 59\n- Tarnov-Plix archive code: 61\n- Tarnov-Plix alert code: 73\n- Tarnov-Plix rollback code: 66\n- Tarnov-Plix inspection code: 95\n- Tarnov-Plix access code: 72\n- Tarnov-Plix audit code: 80\n- Tarnov-Plix migration code: 89\nQuestion: What is the archive code for Tarnov-Plix? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e2_f3",
+      "entity": "Tarnov-Plix",
+      "attribute": "rollback",
+      "answer": "66",
+      "prompt": "Records for Tarnov-Plix:\n- Tarnov-Plix archive code: 61\n- Tarnov-Plix audit code: 80\n- Tarnov-Plix alert code: 73\n- Tarnov-Plix release code: 59\n- Tarnov-Plix access code: 72\n- Tarnov-Plix inspection code: 95\n- Tarnov-Plix rollback code: 66\n- Tarnov-Plix migration code: 89\nQuestion: What is the rollback code for Tarnov-Plix? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e2_f4",
+      "entity": "Tarnov-Plix",
+      "attribute": "release",
+      "answer": "59",
+      "prompt": "Records for Tarnov-Plix:\n- Tarnov-Plix archive code: 61\n- Tarnov-Plix rollback code: 66\n- Tarnov-Plix alert code: 73\n- Tarnov-Plix release code: 59\n- Tarnov-Plix audit code: 80\n- Tarnov-Plix access code: 72\n- Tarnov-Plix migration code: 89\n- Tarnov-Plix inspection code: 95\nQuestion: What is the release code for Tarnov-Plix? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e2_f5",
+      "entity": "Tarnov-Plix",
+      "attribute": "inspection",
+      "answer": "95",
+      "prompt": "Records for Tarnov-Plix:\n- Tarnov-Plix inspection code: 95\n- Tarnov-Plix release code: 59\n- Tarnov-Plix access code: 72\n- Tarnov-Plix migration code: 89\n- Tarnov-Plix alert code: 73\n- Tarnov-Plix audit code: 80\n- Tarnov-Plix rollback code: 66\n- Tarnov-Plix archive code: 61\nQuestion: What is the inspection code for Tarnov-Plix? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e2_f6",
+      "entity": "Tarnov-Plix",
+      "attribute": "migration",
+      "answer": "89",
+      "prompt": "Records for Tarnov-Plix:\n- Tarnov-Plix audit code: 80\n- Tarnov-Plix rollback code: 66\n- Tarnov-Plix archive code: 61\n- Tarnov-Plix inspection code: 95\n- Tarnov-Plix access code: 72\n- Tarnov-Plix release code: 59\n- Tarnov-Plix migration code: 89\n- Tarnov-Plix alert code: 73\nQuestion: What is the migration code for Tarnov-Plix? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e2_f7",
+      "entity": "Tarnov-Plix",
+      "attribute": "alert",
+      "answer": "73",
+      "prompt": "Records for Tarnov-Plix:\n- Tarnov-Plix access code: 72\n- Tarnov-Plix archive code: 61\n- Tarnov-Plix release code: 59\n- Tarnov-Plix rollback code: 66\n- Tarnov-Plix inspection code: 95\n- Tarnov-Plix alert code: 73\n- Tarnov-Plix migration code: 89\n- Tarnov-Plix audit code: 80\nQuestion: What is the alert code for Tarnov-Plix? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e3_f0",
+      "entity": "Brelik-Vorn",
+      "attribute": "access",
+      "answer": "43",
+      "prompt": "Records for Brelik-Vorn:\n- Brelik-Vorn archive code: 47\n- Brelik-Vorn release code: 40\n- Brelik-Vorn inspection code: 53\n- Brelik-Vorn audit code: 18\n- Brelik-Vorn access code: 43\n- Brelik-Vorn alert code: 51\n- Brelik-Vorn migration code: 71\n- Brelik-Vorn rollback code: 81\nQuestion: What is the access code for Brelik-Vorn? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e3_f1",
+      "entity": "Brelik-Vorn",
+      "attribute": "audit",
+      "answer": "18",
+      "prompt": "Records for Brelik-Vorn:\n- Brelik-Vorn access code: 43\n- Brelik-Vorn audit code: 18\n- Brelik-Vorn release code: 40\n- Brelik-Vorn inspection code: 53\n- Brelik-Vorn alert code: 51\n- Brelik-Vorn rollback code: 81\n- Brelik-Vorn archive code: 47\n- Brelik-Vorn migration code: 71\nQuestion: What is the audit code for Brelik-Vorn? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e3_f2",
+      "entity": "Brelik-Vorn",
+      "attribute": "archive",
+      "answer": "47",
+      "prompt": "Records for Brelik-Vorn:\n- Brelik-Vorn release code: 40\n- Brelik-Vorn rollback code: 81\n- Brelik-Vorn inspection code: 53\n- Brelik-Vorn access code: 43\n- Brelik-Vorn migration code: 71\n- Brelik-Vorn alert code: 51\n- Brelik-Vorn audit code: 18\n- Brelik-Vorn archive code: 47\nQuestion: What is the archive code for Brelik-Vorn? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e3_f3",
+      "entity": "Brelik-Vorn",
+      "attribute": "rollback",
+      "answer": "81",
+      "prompt": "Records for Brelik-Vorn:\n- Brelik-Vorn audit code: 18\n- Brelik-Vorn alert code: 51\n- Brelik-Vorn archive code: 47\n- Brelik-Vorn rollback code: 81\n- Brelik-Vorn release code: 40\n- Brelik-Vorn migration code: 71\n- Brelik-Vorn access code: 43\n- Brelik-Vorn inspection code: 53\nQuestion: What is the rollback code for Brelik-Vorn? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e3_f4",
+      "entity": "Brelik-Vorn",
+      "attribute": "release",
+      "answer": "40",
+      "prompt": "Records for Brelik-Vorn:\n- Brelik-Vorn migration code: 71\n- Brelik-Vorn rollback code: 81\n- Brelik-Vorn archive code: 47\n- Brelik-Vorn inspection code: 53\n- Brelik-Vorn audit code: 18\n- Brelik-Vorn alert code: 51\n- Brelik-Vorn release code: 40\n- Brelik-Vorn access code: 43\nQuestion: What is the release code for Brelik-Vorn? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e3_f5",
+      "entity": "Brelik-Vorn",
+      "attribute": "inspection",
+      "answer": "53",
+      "prompt": "Records for Brelik-Vorn:\n- Brelik-Vorn migration code: 71\n- Brelik-Vorn inspection code: 53\n- Brelik-Vorn archive code: 47\n- Brelik-Vorn audit code: 18\n- Brelik-Vorn release code: 40\n- Brelik-Vorn access code: 43\n- Brelik-Vorn alert code: 51\n- Brelik-Vorn rollback code: 81\nQuestion: What is the inspection code for Brelik-Vorn? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e3_f6",
+      "entity": "Brelik-Vorn",
+      "attribute": "migration",
+      "answer": "71",
+      "prompt": "Records for Brelik-Vorn:\n- Brelik-Vorn migration code: 71\n- Brelik-Vorn access code: 43\n- Brelik-Vorn alert code: 51\n- Brelik-Vorn archive code: 47\n- Brelik-Vorn release code: 40\n- Brelik-Vorn inspection code: 53\n- Brelik-Vorn rollback code: 81\n- Brelik-Vorn audit code: 18\nQuestion: What is the migration code for Brelik-Vorn? Answer with two digits.\nAnswer: "
+    },
+    {
+      "fact_id": "s42_e3_f7",
+      "entity": "Brelik-Vorn",
+      "attribute": "alert",
+      "answer": "51",
+      "prompt": "Records for Brelik-Vorn:\n- Brelik-Vorn access code: 43\n- Brelik-Vorn release code: 40\n- Brelik-Vorn alert code: 51\n- Brelik-Vorn migration code: 71\n- Brelik-Vorn rollback code: 81\n- Brelik-Vorn archive code: 47\n- Brelik-Vorn audit code: 18\n- Brelik-Vorn inspection code: 53\nQuestion: What is the alert code for Brelik-Vorn? Answer with two digits.\nAnswer: "
+    }
+  ]
+}

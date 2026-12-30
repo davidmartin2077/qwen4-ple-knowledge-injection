@@ -1,0 +1,328 @@
+{
+  "source": "https://huggingface.co/datasets/lasha-nlp/CONDAQA/resolve/3c9caa2f2f6960711e7f4d2e800581def2b6c183/dev.json",
+  "sha256": "b9ec9ab7453fbdc61fbed988119c03f507341ac495f1f5f95b13b27f59e639a2",
+  "prompt": "Session: Quartz\nBased only on the passage, answer the question. Return 1 for yes and 0 for no.\nPassage: {sentence1}\nQuestion: {sentence2}\nAnswer: ",
+  "seed": 42,
+  "groups": [
+    {
+      "passage_id": 484,
+      "question_id": "q10",
+      "sample_ids_by_edit": [
+        5756,
+        5759,
+        5762,
+        5765
+      ]
+    },
+    {
+      "passage_id": 510,
+      "question_id": "q10",
+      "sample_ids_by_edit": [
+        6071,
+        6074,
+        6077,
+        6080
+      ]
+    },
+    {
+      "passage_id": 478,
+      "question_id": "q30",
+      "sample_ids_by_edit": [
+        5694,
+        5697,
+        5700,
+        5703
+      ]
+    },
+    {
+      "passage_id": 542,
+      "question_id": "q20",
+      "sample_ids_by_edit": [
+        6446,
+        6449,
+        6452,
+        6455
+      ]
+    },
+    {
+      "passage_id": 525,
+      "question_id": "q30",
+      "sample_ids_by_edit": [
+        6252,
+        6255,
+        6258,
+        6261
+      ]
+    },
+    {
+      "passage_id": 445,
+      "question_id": "q10",
+      "sample_ids_by_edit": [
+        5306,
+        5309,
+        5312,
+        5315
+      ]
+    },
+    {
+      "passage_id": 511,
+      "question_id": "q20",
+      "sample_ids_by_edit": [
+        6084,
+        6087,
+        6090,
+        6093
+      ]
+    },
+    {
+      "passage_id": 505,
+      "question_id": "q12",
+      "sample_ids_by_edit": [
+        6013,
+        6016,
+        6019,
+        6022
+      ]
+    },
+    {
+      "passage_id": 452,
+      "question_id": "q10",
+      "sample_ids_by_edit": [
+        5390,
+        5393,
+        5396,
+        5399
+      ]
+    },
+    {
+      "passage_id": 473,
+      "question_id": "q20",
+      "sample_ids_by_edit": [
+        5633,
+        5636,
+        5639,
+        5642
+      ]
+    },
+    {
+      "passage_id": 521,
+      "question_id": "q30",
+      "sample_ids_by_edit": [
+        6204,
+        6207,
+        6210,
+        6213
+      ]
+    },
+    {
+      "passage_id": 532,
+      "question_id": "q20",
+      "sample_ids_by_edit": [
+        6326,
+        6329,
+        6332,
+        6335
+      ]
+    },
+    {
+      "passage_id": 517,
+      "question_id": "q30",
+      "sample_ids_by_edit": [
+        6157,
+        6160,
+        6163,
+        6166
+      ]
+    },
+    {
+      "passage_id": 507,
+      "question_id": "q20",
+      "sample_ids_by_edit": [
+        6036,
+        6039,
+        6042,
+        6045
+      ]
+    },
+    {
+      "passage_id": 494,
+      "question_id": "q30",
+      "sample_ids_by_edit": [
+        5882,
+        5885,
+        5888,
+        5891
+      ]
+    },
+    {
+      "passage_id": 504,
+      "question_id": "q30",
+      "sample_ids_by_edit": [
+        6001,
+        6004,
+        6007,
+        6010
+      ]
+    },
+    {
+      "passage_id": 456,
+      "question_id": "q20",
+      "sample_ids_by_edit": [
+        5431,
+        5434,
+        5437,
+        5440
+      ]
+    },
+    {
+      "passage_id": 563,
+      "question_id": "q10",
+      "sample_ids_by_edit": [
+        6697,
+        6700,
+        6703,
+        6706
+      ]
+    },
+    {
+      "passage_id": 557,
+      "question_id": "q10",
+      "sample_ids_by_edit": [
+        6625,
+        6628,
+        6631,
+        6634
+      ]
+    },
+    {
+      "passage_id": 556,
+      "question_id": "q20",
+      "sample_ids_by_edit": [
+        6614,
+        6617,
+        6620,
+        6623
+      ]
+    },
+    {
+      "passage_id": 548,
+      "question_id": "q30",
+      "sample_ids_by_edit": [
+        6519,
+        6522,
+        6525,
+        6528
+      ]
+    },
+    {
+      "passage_id": 549,
+      "question_id": "q11",
+      "sample_ids_by_edit": [
+        6531,
+        6534,
+        6537,
+        6540
+      ]
+    },
+    {
+      "passage_id": 457,
+      "question_id": "q10",
+      "sample_ids_by_edit": [
+        5442,
+        5445,
+        5448,
+        5451
+      ]
+    },
+    {
+      "passage_id": 535,
+      "question_id": "q30",
+      "sample_ids_by_edit": [
+        6363,
+        6366,
+        6369,
+        6372
+      ]
+    },
+    {
+      "passage_id": 496,
+      "question_id": "q11",
+      "sample_ids_by_edit": [
+        5906,
+        5909,
+        5912,
+        5915
+      ]
+    },
+    {
+      "passage_id": 450,
+      "question_id": "q10",
+      "sample_ids_by_edit": [
+        5366,
+        5369,
+        5372,
+        5375
+      ]
+    },
+    {
+      "passage_id": 564,
+      "question_id": "q30",
+      "sample_ids_by_edit": [
+        6711,
+        6714,
+        6717,
+        6720
+      ]
+    },
+    {
+      "passage_id": 543,
+      "question_id": "q20",
+      "sample_ids_by_edit": [
+        6458,
+        6461,
+        6464,
+        6467
+      ]
+    },
+    {
+      "passage_id": 533,
+      "question_id": "q20",
+      "sample_ids_by_edit": [
+        6338,
+        6341,
+        6344,
+        6347
+      ]
+    },
+    {
+      "passage_id": 524,
+      "question_id": "q10",
+      "sample_ids_by_edit": [
+        6238,
+        6241,
+        6244,
+        6247
+      ]
+    },
+    {
+      "passage_id": 512,
+      "question_id": "q10",
+      "sample_ids_by_edit": [
+        6095,
+        6098,
+        6101,
+        6104
+      ]
+    },
+    {
+      "passage_id": 506,
+      "question_id": "q30",
+      "sample_ids_by_edit": [
+        6025,
+        6028,
+        6031,
+        6034
+      ]
+    }
+  ]
+}

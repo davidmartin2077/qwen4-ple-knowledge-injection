@@ -1,0 +1,4759 @@
+{
+  "study": "15_gemma_format_vs_capability",
+  "probe_ids_sha256": "cbc266dd3a66873fb71df836de21ef93250e9aba52e8a60b1721755b16ddeae5",
+  "test_ids_sha256": "6f384c7885ee95295bc360c66101a500a0df1c03ff7097350c32ef3f6eefcc72",
+  "near_dup_summary": {
+    "yelp": {
+      "near_dup_train_calib": 0,
+      "near_dup_including_probe": 0
+    },
+    "amazon_cells": {
+      "near_dup_train_calib": 0,
+      "near_dup_including_probe": 0
+    },
+    "imdb": {
+      "near_dup_train_calib": 0,
+      "near_dup_including_probe": 0
+    }
+  },
+  "probe_labels": {
+    "yelp:581": 0,
+    "yelp:294": 0,
+    "yelp:585": 0,
+    "yelp:338": 0,
+    "yelp:808": 0,
+    "yelp:197": 0,
+    "yelp:959": 0,
+    "yelp:776": 0,
+    "yelp:710": 0,
+    "yelp:111": 0,
+    "yelp:304": 0,
+    "yelp:742": 0,
+    "yelp:279": 0,
+    "yelp:182": 0,
+    "yelp:913": 0,
+    "yelp:415": 0,
+    "yelp:77": 0,
+    "yelp:974": 0,
+    "yelp:577": 0,
+    "yelp:171": 0,
+    "yelp:117": 0,
+    "yelp:943": 0,
+    "yelp:916": 0,
+    "yelp:887": 0,
+    "yelp:21": 0,
+    "yelp:388": 0,
+    "yelp:29": 0,
+    "yelp:93": 0,
+    "yelp:524": 0,
+    "yelp:764": 0,
+    "yelp:489": 0,
+    "yelp:882": 0,
+    "yelp:307": 0,
+    "yelp:292": 0,
+    "yelp:260": 0,
+    "yelp:680": 0,
+    "yelp:211": 0,
+    "yelp:372": 0,
+    "yelp:830": 0,
+    "yelp:773": 0,
+    "yelp:806": 0,
+    "yelp:888": 0,
+    "yelp:212": 0,
+    "yelp:935": 0,
+    "yelp:312": 0,
+    "yelp:570": 0,
+    "yelp:472": 0,
+    "yelp:354": 0,
+    "yelp:43": 0,
+    "yelp:931": 0,
+    "yelp:774": 0,
+    "yelp:45": 0,
+    "yelp:635": 0,
+    "yelp:990": 0,
+    "yelp:838": 0,
+    "yelp:728": 0,
+    "yelp:422": 0,
+    "yelp:508": 0,
+    "yelp:981": 0,
+    "yelp:987": 0,
+    "yelp:967": 0,
+    "yelp:214": 0,
+    "yelp:992": 0,
+    "yelp:639": 0,
+    "yelp:155": 1,
+    "yelp:107": 1,
+    "yelp:662": 1,
+    "yelp:11": 1,
+    "yelp:661": 1,
+    "yelp:546": 1,
+    "yelp:295": 1,
+    "yelp:536": 1,
+    "yelp:51": 1,
+    "yelp:790": 1,
+    "yelp:895": 1,
+    "yelp:400": 1,
+    "yelp:136": 1,
+    "yelp:553": 1,
+    "yelp:259": 1,
+    "yelp:800": 1,
+    "yelp:609": 1,
+    "yelp:575": 1,
+    "yelp:64": 1,
+    "yelp:538": 1,
+    "yelp:667": 1,
+    "yelp:452": 1,
+    "yelp:695": 1,
+    "yelp:332": 1,
+    "yelp:174": 1,
+    "yelp:347": 1,
+    "yelp:100": 1,
+    "yelp:797": 1,
+    "yelp:482": 1,
+    "yelp:130": 1,
+    "yelp:226": 1,
+    "yelp:146": 1,
+    "yelp:747": 1,
+    "yelp:607": 1,
+    "yelp:638": 1,
+    "yelp:178": 1,
+    "yelp:233": 1,
+    "yelp:469": 1,
+    "yelp:816": 1,
+    "yelp:325": 1,
+    "yelp:460": 1,
+    "yelp:729": 1,
+    "yelp:137": 1,
+    "yelp:512": 1,
+    "yelp:835": 1,
+    "yelp:92": 1,
+    "yelp:459": 1,
+    "yelp:657": 1,
+    "yelp:439": 1,
+    "yelp:438": 1,
+    "yelp:842": 1,
+    "yelp:631": 1,
+    "yelp:286": 1,
+    "yelp:804": 1,
+    "yelp:516": 1,
+    "yelp:382": 1,
+    "yelp:320": 1,
+    "yelp:281": 1,
+    "yelp:511": 1,
+    "yelp:883": 1,
+    "yelp:33": 1,
+    "yelp:97": 1,
+    "yelp:457": 1,
+    "yelp:65": 1
+  },
+  "test_meta_and_labels": {
+    "yelp:8": {
+      "id": "yelp:8",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0427,
+      "max_jaccard_probe": 0.0598,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:330": {
+      "id": "yelp:330",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0526,
+      "max_jaccard_probe": 0.0408,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:569": {
+      "id": "yelp:569",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0723,
+      "max_jaccard_probe": 0.1304,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:539": {
+      "id": "yelp:539",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0882,
+      "max_jaccard_probe": 0.0286,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:785": {
+      "id": "yelp:785",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.1129,
+      "max_jaccard_probe": 0.0921,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:872": {
+      "id": "yelp:872",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.131,
+      "max_jaccard_probe": 0.0603,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:143": {
+      "id": "yelp:143",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.2302,
+      "max_jaccard_probe": 0.0965,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:287": {
+      "id": "yelp:287",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.061,
+      "max_jaccard_probe": 0.0508,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:608": {
+      "id": "yelp:608",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0685,
+      "max_jaccard_probe": 0.0357,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:321": {
+      "id": "yelp:321",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.1525,
+      "max_jaccard_probe": 0.1667,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:947": {
+      "id": "yelp:947",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0729,
+      "max_jaccard_probe": 0.1034,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:223": {
+      "id": "yelp:223",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0513,
+      "max_jaccard_probe": 0.0408,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:893": {
+      "id": "yelp:893",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.1184,
+      "max_jaccard_probe": 0.028,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:476": {
+      "id": "yelp:476",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0851,
+      "max_jaccard_probe": 0.1028,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:134": {
+      "id": "yelp:134",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0462,
+      "max_jaccard_probe": 0.0526,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:87": {
+      "id": "yelp:87",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0629,
+      "max_jaccard_probe": 0.0714,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:91": {
+      "id": "yelp:91",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.1583,
+      "max_jaccard_probe": 0.0971,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:841": {
+      "id": "yelp:841",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0568,
+      "max_jaccard_probe": 0.0698,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:331": {
+      "id": "yelp:331",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0748,
+      "max_jaccard_probe": 0.0645,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:141": {
+      "id": "yelp:141",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0392,
+      "max_jaccard_probe": 0.08,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:876": {
+      "id": "yelp:876",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0943,
+      "max_jaccard_probe": 0.05,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:989": {
+      "id": "yelp:989",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.1053,
+      "max_jaccard_probe": 0.1064,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:222": {
+      "id": "yelp:222",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.2857,
+      "max_jaccard_probe": 0.2927,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:656": {
+      "id": "yelp:656",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.102,
+      "max_jaccard_probe": 0.093,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:982": {
+      "id": "yelp:982",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0702,
+      "max_jaccard_probe": 0.0763,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:523": {
+      "id": "yelp:523",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0476,
+      "max_jaccard_probe": 0.025,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:149": {
+      "id": "yelp:149",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0652,
+      "max_jaccard_probe": 0.0784,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:919": {
+      "id": "yelp:919",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0635,
+      "max_jaccard_probe": 0.053,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:262": {
+      "id": "yelp:262",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0674,
+      "max_jaccard_probe": 0.0802,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:627": {
+      "id": "yelp:627",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0721,
+      "max_jaccard_probe": 0.1461,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:859": {
+      "id": "yelp:859",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.1698,
+      "max_jaccard_probe": 0.1034,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:942": {
+      "id": "yelp:942",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.2051,
+      "max_jaccard_probe": 0.1389,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:633": {
+      "id": "yelp:633",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0643,
+      "max_jaccard_probe": 0.0455,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:243": {
+      "id": "yelp:243",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.1684,
+      "max_jaccard_probe": 0.0733,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:74": {
+      "id": "yelp:74",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0476,
+      "max_jaccard_probe": 0.068,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:922": {
+      "id": "yelp:922",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.3448,
+      "max_jaccard_probe": 0.2128,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:699": {
+      "id": "yelp:699",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.1538,
+      "max_jaccard_probe": 0.2031,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:594": {
+      "id": "yelp:594",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.1569,
+      "max_jaccard_probe": 0.1864,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:236": {
+      "id": "yelp:236",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.1327,
+      "max_jaccard_probe": 0.1,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:340": {
+      "id": "yelp:340",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.2162,
+      "max_jaccard_probe": 0.127,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:945": {
+      "id": "yelp:945",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.1183,
+      "max_jaccard_probe": 0.0971,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:484": {
+      "id": "yelp:484",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.2391,
+      "max_jaccard_probe": 0.1212,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:962": {
+      "id": "yelp:962",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0633,
+      "max_jaccard_probe": 0.1085,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:57": {
+      "id": "yelp:57",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0593,
+      "max_jaccard_probe": 0.0672,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:692": {
+      "id": "yelp:692",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.099,
+      "max_jaccard_probe": 0.087,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:386": {
+      "id": "yelp:386",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0764,
+      "max_jaccard_probe": 0.066,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:209": {
+      "id": "yelp:209",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.1702,
+      "max_jaccard_probe": 0.1311,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:126": {
+      "id": "yelp:126",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0461,
+      "max_jaccard_probe": 0.058,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:297": {
+      "id": "yelp:297",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0524,
+      "max_jaccard_probe": 0.0601,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:697": {
+      "id": "yelp:697",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0856,
+      "max_jaccard_probe": 0.1169,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:720": {
+      "id": "yelp:720",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.1081,
+      "max_jaccard_probe": 0.0696,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:6": {
+      "id": "yelp:6",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0761,
+      "max_jaccard_probe": 0.0472,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:875": {
+      "id": "yelp:875",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0417,
+      "max_jaccard_probe": 0.0283,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:187": {
+      "id": "yelp:187",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0784,
+      "max_jaccard_probe": 0.0957,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:997": {
+      "id": "yelp:997",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0161,
+      "max_jaccard_probe": 0.02,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:558": {
+      "id": "yelp:558",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0952,
+      "max_jaccard_probe": 0.0808,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:542": {
+      "id": "yelp:542",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0533,
+      "max_jaccard_probe": 0.0751,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:177": {
+      "id": "yelp:177",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.1333,
+      "max_jaccard_probe": 0.1356,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:884": {
+      "id": "yelp:884",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0808,
+      "max_jaccard_probe": 0.0585,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:877": {
+      "id": "yelp:877",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.125,
+      "max_jaccard_probe": 0.04,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:983": {
+      "id": "yelp:983",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.2903,
+      "max_jaccard_probe": 0.1724,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:225": {
+      "id": "yelp:225",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.07,
+      "max_jaccard_probe": 0.0519,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:402": {
+      "id": "yelp:402",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.1633,
+      "max_jaccard_probe": 0.1019,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:425": {
+      "id": "yelp:425",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.041,
+      "max_jaccard_probe": 0.05,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:19": {
+      "id": "yelp:19",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.1818,
+      "max_jaccard_probe": 0.137,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:911": {
+      "id": "yelp:911",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0654,
+      "max_jaccard_probe": 0.0669,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:527": {
+      "id": "yelp:527",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.093,
+      "max_jaccard_probe": 0.2,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:973": {
+      "id": "yelp:973",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.1011,
+      "max_jaccard_probe": 0.0549,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:284": {
+      "id": "yelp:284",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.1978,
+      "max_jaccard_probe": 0.1299,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:47": {
+      "id": "yelp:47",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.1406,
+      "max_jaccard_probe": 0.1111,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:496": {
+      "id": "yelp:496",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0714,
+      "max_jaccard_probe": 0.0462,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:979": {
+      "id": "yelp:979",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0465,
+      "max_jaccard_probe": 0.1098,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:389": {
+      "id": "yelp:389",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.2308,
+      "max_jaccard_probe": 0.0641,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:629": {
+      "id": "yelp:629",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0663,
+      "max_jaccard_probe": 0.04,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:7": {
+      "id": "yelp:7",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0784,
+      "max_jaccard_probe": 0.0526,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:845": {
+      "id": "yelp:845",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0595,
+      "max_jaccard_probe": 0.1011,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:958": {
+      "id": "yelp:958",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.1964,
+      "max_jaccard_probe": 0.1125,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:833": {
+      "id": "yelp:833",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.1277,
+      "max_jaccard_probe": 0.0851,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:254": {
+      "id": "yelp:254",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.1017,
+      "max_jaccard_probe": 0.073,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:994": {
+      "id": "yelp:994",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.2041,
+      "max_jaccard_probe": 0.1818,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:928": {
+      "id": "yelp:928",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0442,
+      "max_jaccard_probe": 0.044,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:778": {
+      "id": "yelp:778",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0414,
+      "max_jaccard_probe": 0.0507,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:417": {
+      "id": "yelp:417",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0541,
+      "max_jaccard_probe": 0.0889,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:451": {
+      "id": "yelp:451",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0764,
+      "max_jaccard_probe": 0.0943,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:914": {
+      "id": "yelp:914",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0645,
+      "max_jaccard_probe": 0.0532,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:334": {
+      "id": "yelp:334",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.2391,
+      "max_jaccard_probe": 0.1,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:618": {
+      "id": "yelp:618",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0449,
+      "max_jaccard_probe": 0.049,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:886": {
+      "id": "yelp:886",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0549,
+      "max_jaccard_probe": 0.039,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:963": {
+      "id": "yelp:963",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.1,
+      "max_jaccard_probe": 0.0847,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:617": {
+      "id": "yelp:617",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0882,
+      "max_jaccard_probe": 0.0625,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:184": {
+      "id": "yelp:184",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0714,
+      "max_jaccard_probe": 0.1786,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:119": {
+      "id": "yelp:119",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.082,
+      "max_jaccard_probe": 0.0476,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:602": {
+      "id": "yelp:602",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0739,
+      "max_jaccard_probe": 0.113,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:183": {
+      "id": "yelp:183",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0441,
+      "max_jaccard_probe": 0.0412,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:544": {
+      "id": "yelp:544",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0896,
+      "max_jaccard_probe": 0.0588,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:718": {
+      "id": "yelp:718",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0385,
+      "max_jaccard_probe": 0.0448,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:590": {
+      "id": "yelp:590",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0339,
+      "max_jaccard_probe": 0.026,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:921": {
+      "id": "yelp:921",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.1348,
+      "max_jaccard_probe": 0.0714,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:826": {
+      "id": "yelp:826",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.1628,
+      "max_jaccard_probe": 0.1818,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:831": {
+      "id": "yelp:831",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0857,
+      "max_jaccard_probe": 0.0484,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:15": {
+      "id": "yelp:15",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0825,
+      "max_jaccard_probe": 0.1452,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:595": {
+      "id": "yelp:595",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0632,
+      "max_jaccard_probe": 0.09,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:345": {
+      "id": "yelp:345",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.12,
+      "max_jaccard_probe": 0.0727,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:367": {
+      "id": "yelp:367",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0824,
+      "max_jaccard_probe": 0.0312,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:749": {
+      "id": "yelp:749",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0917,
+      "max_jaccard_probe": 0.0388,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:850": {
+      "id": "yelp:850",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0533,
+      "max_jaccard_probe": 0.1053,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:153": {
+      "id": "yelp:153",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0602,
+      "max_jaccard_probe": 0.1262,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:784": {
+      "id": "yelp:784",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.1053,
+      "max_jaccard_probe": 0.08,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:481": {
+      "id": "yelp:481",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0724,
+      "max_jaccard_probe": 0.0465,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:732": {
+      "id": "yelp:732",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0964,
+      "max_jaccard_probe": 0.0851,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:821": {
+      "id": "yelp:821",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.16,
+      "max_jaccard_probe": 0.3019,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:441": {
+      "id": "yelp:441",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0616,
+      "max_jaccard_probe": 0.05,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:969": {
+      "id": "yelp:969",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0915,
+      "max_jaccard_probe": 0.0709,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:537": {
+      "id": "yelp:537",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.1429,
+      "max_jaccard_probe": 0.0556,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:549": {
+      "id": "yelp:549",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0652,
+      "max_jaccard_probe": 0.2857,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:82": {
+      "id": "yelp:82",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0901,
+      "max_jaccard_probe": 0.093,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:941": {
+      "id": "yelp:941",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0423,
+      "max_jaccard_probe": 0.12,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:957": {
+      "id": "yelp:957",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.1746,
+      "max_jaccard_probe": 0.1639,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:27": {
+      "id": "yelp:27",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0556,
+      "max_jaccard_probe": 0.0536,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:488": {
+      "id": "yelp:488",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.1013,
+      "max_jaccard_probe": 0.1765,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:464": {
+      "id": "yelp:464",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.1282,
+      "max_jaccard_probe": 0.0926,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:232": {
+      "id": "yelp:232",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0847,
+      "max_jaccard_probe": 0.0853,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:431": {
+      "id": "yelp:431",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.1,
+      "max_jaccard_probe": 0.0952,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:30": {
+      "id": "yelp:30",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.1644,
+      "max_jaccard_probe": 0.1,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:927": {
+      "id": "yelp:927",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.1148,
+      "max_jaccard_probe": 0.0714,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:181": {
+      "id": "yelp:181",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0688,
+      "max_jaccard_probe": 0.0905,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:706": {
+      "id": "yelp:706",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0524,
+      "max_jaccard_probe": 0.0455,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:502": {
+      "id": "yelp:502",
+      "domain": "yelp",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0594,
+      "max_jaccard_probe": 0.0938,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:172": {
+      "id": "yelp:172",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0517,
+      "max_jaccard_probe": 0.0427,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:72": {
+      "id": "yelp:72",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0789,
+      "max_jaccard_probe": 0.1408,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:323": {
+      "id": "yelp:323",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1548,
+      "max_jaccard_probe": 0.1548,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:179": {
+      "id": "yelp:179",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1149,
+      "max_jaccard_probe": 0.102,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:723": {
+      "id": "yelp:723",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1562,
+      "max_jaccard_probe": 0.1356,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:719": {
+      "id": "yelp:719",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0649,
+      "max_jaccard_probe": 0.068,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:353": {
+      "id": "yelp:353",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0492,
+      "max_jaccard_probe": 0.0227,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:462": {
+      "id": "yelp:462",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0423,
+      "max_jaccard_probe": 0.0429,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:857": {
+      "id": "yelp:857",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0517,
+      "max_jaccard_probe": 0.0633,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:79": {
+      "id": "yelp:79",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1126,
+      "max_jaccard_probe": 0.1358,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:782": {
+      "id": "yelp:782",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0938,
+      "max_jaccard_probe": 0.08,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:681": {
+      "id": "yelp:681",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0459,
+      "max_jaccard_probe": 0.03,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:598": {
+      "id": "yelp:598",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0385,
+      "max_jaccard_probe": 0.0357,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:704": {
+      "id": "yelp:704",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.2477,
+      "max_jaccard_probe": 0.1842,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:31": {
+      "id": "yelp:31",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.065,
+      "max_jaccard_probe": 0.0565,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:5": {
+      "id": "yelp:5",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1343,
+      "max_jaccard_probe": 0.0851,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:669": {
+      "id": "yelp:669",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1149,
+      "max_jaccard_probe": 0.0952,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:777": {
+      "id": "yelp:777",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1026,
+      "max_jaccard_probe": 0.0877,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:532": {
+      "id": "yelp:532",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.2381,
+      "max_jaccard_probe": 0.1667,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:404": {
+      "id": "yelp:404",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1414,
+      "max_jaccard_probe": 0.0585,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:759": {
+      "id": "yelp:759",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1064,
+      "max_jaccard_probe": 0.0556,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:864": {
+      "id": "yelp:864",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1233,
+      "max_jaccard_probe": 0.101,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:269": {
+      "id": "yelp:269",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0617,
+      "max_jaccard_probe": 0.1029,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:138": {
+      "id": "yelp:138",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.2208,
+      "max_jaccard_probe": 0.0745,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:632": {
+      "id": "yelp:632",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0719,
+      "max_jaccard_probe": 0.1026,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:603": {
+      "id": "yelp:603",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.2059,
+      "max_jaccard_probe": 0.0519,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:412": {
+      "id": "yelp:412",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0435,
+      "max_jaccard_probe": 0.0615,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:205": {
+      "id": "yelp:205",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1915,
+      "max_jaccard_probe": 0.2321,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:162": {
+      "id": "yelp:162",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0698,
+      "max_jaccard_probe": 0.0588,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:315": {
+      "id": "yelp:315",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0964,
+      "max_jaccard_probe": 0.1146,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:103": {
+      "id": "yelp:103",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.06,
+      "max_jaccard_probe": 0.0638,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:173": {
+      "id": "yelp:173",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.12,
+      "max_jaccard_probe": 0.0781,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:204": {
+      "id": "yelp:204",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0606,
+      "max_jaccard_probe": 0.0645,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:86": {
+      "id": "yelp:86",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0769,
+      "max_jaccard_probe": 0.0769,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:674": {
+      "id": "yelp:674",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1333,
+      "max_jaccard_probe": 0.0889,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:543": {
+      "id": "yelp:543",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0311,
+      "max_jaccard_probe": 0.0667,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:769": {
+      "id": "yelp:769",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0609,
+      "max_jaccard_probe": 0.0619,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:28": {
+      "id": "yelp:28",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0693,
+      "max_jaccard_probe": 0.101,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:676": {
+      "id": "yelp:676",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0952,
+      "max_jaccard_probe": 0.0833,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:360": {
+      "id": "yelp:360",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0886,
+      "max_jaccard_probe": 0.0968,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:668": {
+      "id": "yelp:668",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0579,
+      "max_jaccard_probe": 0.0543,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:492": {
+      "id": "yelp:492",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0656,
+      "max_jaccard_probe": 0.0918,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:529": {
+      "id": "yelp:529",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0933,
+      "max_jaccard_probe": 0.125,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:604": {
+      "id": "yelp:604",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.2128,
+      "max_jaccard_probe": 0.129,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:752": {
+      "id": "yelp:752",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.08,
+      "max_jaccard_probe": 0.0602,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:565": {
+      "id": "yelp:565",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.2391,
+      "max_jaccard_probe": 0.0652,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:343": {
+      "id": "yelp:343",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.11,
+      "max_jaccard_probe": 0.0943,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:408": {
+      "id": "yelp:408",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1273,
+      "max_jaccard_probe": 0.24,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:910": {
+      "id": "yelp:910",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0921,
+      "max_jaccard_probe": 0.0341,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:257": {
+      "id": "yelp:257",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1667,
+      "max_jaccard_probe": 0.122,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:807": {
+      "id": "yelp:807",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0444,
+      "max_jaccard_probe": 0.0417,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:818": {
+      "id": "yelp:818",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0638,
+      "max_jaccard_probe": 0.0588,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:866": {
+      "id": "yelp:866",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0704,
+      "max_jaccard_probe": 0.0566,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:843": {
+      "id": "yelp:843",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0789,
+      "max_jaccard_probe": 0.0753,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:396": {
+      "id": "yelp:396",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0645,
+      "max_jaccard_probe": 0.0533,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:751": {
+      "id": "yelp:751",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0885,
+      "max_jaccard_probe": 0.0411,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:477": {
+      "id": "yelp:477",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0753,
+      "max_jaccard_probe": 0.175,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:689": {
+      "id": "yelp:689",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1619,
+      "max_jaccard_probe": 0.0536,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:228": {
+      "id": "yelp:228",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0506,
+      "max_jaccard_probe": 0.0292,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:466": {
+      "id": "yelp:466",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1692,
+      "max_jaccard_probe": 0.1212,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:616": {
+      "id": "yelp:616",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0857,
+      "max_jaccard_probe": 0.0588,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:49": {
+      "id": "yelp:49",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.063,
+      "max_jaccard_probe": 0.0392,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:586": {
+      "id": "yelp:586",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.2273,
+      "max_jaccard_probe": 0.1899,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:348": {
+      "id": "yelp:348",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0636,
+      "max_jaccard_probe": 0.1101,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:344": {
+      "id": "yelp:344",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.05,
+      "max_jaccard_probe": 0.036,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:200": {
+      "id": "yelp:200",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1077,
+      "max_jaccard_probe": 0.0729,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:889": {
+      "id": "yelp:889",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0638,
+      "max_jaccard_probe": 0.1053,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:116": {
+      "id": "yelp:116",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0222,
+      "max_jaccard_probe": 0.0169,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:104": {
+      "id": "yelp:104",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0709,
+      "max_jaccard_probe": 0.0787,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:398": {
+      "id": "yelp:398",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.068,
+      "max_jaccard_probe": 0.1186,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:261": {
+      "id": "yelp:261",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1842,
+      "max_jaccard_probe": 0.1346,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:437": {
+      "id": "yelp:437",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.2931,
+      "max_jaccard_probe": 0.4545,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:823": {
+      "id": "yelp:823",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0649,
+      "max_jaccard_probe": 0.0608,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:310": {
+      "id": "yelp:310",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1,
+      "max_jaccard_probe": 0.0682,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:369": {
+      "id": "yelp:369",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0941,
+      "max_jaccard_probe": 0.1071,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:435": {
+      "id": "yelp:435",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1296,
+      "max_jaccard_probe": 0.0,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:145": {
+      "id": "yelp:145",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1031,
+      "max_jaccard_probe": 0.0426,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:247": {
+      "id": "yelp:247",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0612,
+      "max_jaccard_probe": 0.0984,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:750": {
+      "id": "yelp:750",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0485,
+      "max_jaccard_probe": 0.0556,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:128": {
+      "id": "yelp:128",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1296,
+      "max_jaccard_probe": 0.0896,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:837": {
+      "id": "yelp:837",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.32,
+      "max_jaccard_probe": 0.0814,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:175": {
+      "id": "yelp:175",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1346,
+      "max_jaccard_probe": 0.0629,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:798": {
+      "id": "yelp:798",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.3571,
+      "max_jaccard_probe": 0.2174,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:521": {
+      "id": "yelp:521",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0957,
+      "max_jaccard_probe": 0.0921,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:672": {
+      "id": "yelp:672",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1321,
+      "max_jaccard_probe": 0.1081,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:336": {
+      "id": "yelp:336",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.2105,
+      "max_jaccard_probe": 0.18,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:717": {
+      "id": "yelp:717",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1167,
+      "max_jaccard_probe": 0.1333,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:691": {
+      "id": "yelp:691",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1591,
+      "max_jaccard_probe": 0.1379,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:52": {
+      "id": "yelp:52",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0483,
+      "max_jaccard_probe": 0.0562,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:433": {
+      "id": "yelp:433",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.2326,
+      "max_jaccard_probe": 0.1786,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:355": {
+      "id": "yelp:355",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.2581,
+      "max_jaccard_probe": 0.1765,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:56": {
+      "id": "yelp:56",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.092,
+      "max_jaccard_probe": 0.0909,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:206": {
+      "id": "yelp:206",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1613,
+      "max_jaccard_probe": 0.1111,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:765": {
+      "id": "yelp:765",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0541,
+      "max_jaccard_probe": 0.0727,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:268": {
+      "id": "yelp:268",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1591,
+      "max_jaccard_probe": 0.125,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:163": {
+      "id": "yelp:163",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1176,
+      "max_jaccard_probe": 0.028,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:753": {
+      "id": "yelp:753",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0978,
+      "max_jaccard_probe": 0.0805,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:333": {
+      "id": "yelp:333",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0918,
+      "max_jaccard_probe": 0.1412,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:213": {
+      "id": "yelp:213",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1026,
+      "max_jaccard_probe": 0.1842,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:419": {
+      "id": "yelp:419",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0645,
+      "max_jaccard_probe": 0.0787,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:108": {
+      "id": "yelp:108",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0875,
+      "max_jaccard_probe": 0.0642,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:36": {
+      "id": "yelp:36",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.125,
+      "max_jaccard_probe": 0.0698,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:123": {
+      "id": "yelp:123",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.2593,
+      "max_jaccard_probe": 0.1711,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:721": {
+      "id": "yelp:721",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0364,
+      "max_jaccard_probe": 0.039,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:101": {
+      "id": "yelp:101",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0674,
+      "max_jaccard_probe": 0.069,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:373": {
+      "id": "yelp:373",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1023,
+      "max_jaccard_probe": 0.0708,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:660": {
+      "id": "yelp:660",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1154,
+      "max_jaccard_probe": 0.0811,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:593": {
+      "id": "yelp:593",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0741,
+      "max_jaccard_probe": 0.0588,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:634": {
+      "id": "yelp:634",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0833,
+      "max_jaccard_probe": 0.0704,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:896": {
+      "id": "yelp:896",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1858,
+      "max_jaccard_probe": 0.1176,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:659": {
+      "id": "yelp:659",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1842,
+      "max_jaccard_probe": 0.1111,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:730": {
+      "id": "yelp:730",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.2,
+      "max_jaccard_probe": 0.1607,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:90": {
+      "id": "yelp:90",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1833,
+      "max_jaccard_probe": 0.12,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:227": {
+      "id": "yelp:227",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.125,
+      "max_jaccard_probe": 0.0899,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:479": {
+      "id": "yelp:479",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0543,
+      "max_jaccard_probe": 0.0588,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:902": {
+      "id": "yelp:902",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0726,
+      "max_jaccard_probe": 0.0573,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:185": {
+      "id": "yelp:185",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0714,
+      "max_jaccard_probe": 0.0797,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:349": {
+      "id": "yelp:349",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0746,
+      "max_jaccard_probe": 0.1111,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:494": {
+      "id": "yelp:494",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0732,
+      "max_jaccard_probe": 0.0789,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:399": {
+      "id": "yelp:399",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1059,
+      "max_jaccard_probe": 0.1444,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:584": {
+      "id": "yelp:584",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0923,
+      "max_jaccard_probe": 0.1017,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:230": {
+      "id": "yelp:230",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1707,
+      "max_jaccard_probe": 0.0923,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:805": {
+      "id": "yelp:805",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1207,
+      "max_jaccard_probe": 0.1364,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:430": {
+      "id": "yelp:430",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1124,
+      "max_jaccard_probe": 0.08,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:277": {
+      "id": "yelp:277",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.2208,
+      "max_jaccard_probe": 0.2432,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:191": {
+      "id": "yelp:191",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1014,
+      "max_jaccard_probe": 0.0938,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:10": {
+      "id": "yelp:10",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1923,
+      "max_jaccard_probe": 0.1111,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "yelp:39": {
+      "id": "yelp:39",
+      "domain": "yelp",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0469,
+      "max_jaccard_probe": 0.0492,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:4": {
+      "id": "amazon_cells:4",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0544,
+      "max_jaccard_probe": 0.0729,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:914": {
+      "id": "amazon_cells:914",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0292,
+      "max_jaccard_probe": 0.0702,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:571": {
+      "id": "amazon_cells:571",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.085,
+      "max_jaccard_probe": 0.0727,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:840": {
+      "id": "amazon_cells:840",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0636,
+      "max_jaccard_probe": 0.0604,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:915": {
+      "id": "amazon_cells:915",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0294,
+      "max_jaccard_probe": 0.0457,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:244": {
+      "id": "amazon_cells:244",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.048,
+      "max_jaccard_probe": 0.0561,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:507": {
+      "id": "amazon_cells:507",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.1625,
+      "max_jaccard_probe": 0.1967,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:834": {
+      "id": "amazon_cells:834",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0658,
+      "max_jaccard_probe": 0.0842,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:48": {
+      "id": "amazon_cells:48",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0446,
+      "max_jaccard_probe": 0.0556,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:383": {
+      "id": "amazon_cells:383",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0278,
+      "max_jaccard_probe": 0.0385,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:611": {
+      "id": "amazon_cells:611",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0268,
+      "max_jaccard_probe": 0.0471,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:677": {
+      "id": "amazon_cells:677",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0351,
+      "max_jaccard_probe": 0.0274,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:701": {
+      "id": "amazon_cells:701",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0461,
+      "max_jaccard_probe": 0.0331,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:646": {
+      "id": "amazon_cells:646",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0687,
+      "max_jaccard_probe": 0.0397,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:712": {
+      "id": "amazon_cells:712",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0687,
+      "max_jaccard_probe": 0.0537,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:355": {
+      "id": "amazon_cells:355",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.1136,
+      "max_jaccard_probe": 0.119,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:640": {
+      "id": "amazon_cells:640",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0845,
+      "max_jaccard_probe": 0.0744,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:419": {
+      "id": "amazon_cells:419",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0467,
+      "max_jaccard_probe": 0.0667,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:194": {
+      "id": "amazon_cells:194",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0462,
+      "max_jaccard_probe": 0.0548,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:155": {
+      "id": "amazon_cells:155",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.1038,
+      "max_jaccard_probe": 0.0625,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:825": {
+      "id": "amazon_cells:825",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0323,
+      "max_jaccard_probe": 0.0423,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:565": {
+      "id": "amazon_cells:565",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0404,
+      "max_jaccard_probe": 0.0276,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:889": {
+      "id": "amazon_cells:889",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0567,
+      "max_jaccard_probe": 0.053,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:147": {
+      "id": "amazon_cells:147",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.4348,
+      "max_jaccard_probe": 0.0235,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:836": {
+      "id": "amazon_cells:836",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0523,
+      "max_jaccard_probe": 0.0503,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:190": {
+      "id": "amazon_cells:190",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0386,
+      "max_jaccard_probe": 0.0364,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:711": {
+      "id": "amazon_cells:711",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0496,
+      "max_jaccard_probe": 0.041,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:811": {
+      "id": "amazon_cells:811",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0588,
+      "max_jaccard_probe": 0.0315,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:495": {
+      "id": "amazon_cells:495",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.1053,
+      "max_jaccard_probe": 0.1,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:300": {
+      "id": "amazon_cells:300",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0635,
+      "max_jaccard_probe": 0.0361,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:944": {
+      "id": "amazon_cells:944",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.1154,
+      "max_jaccard_probe": 0.0291,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:105": {
+      "id": "amazon_cells:105",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0588,
+      "max_jaccard_probe": 0.0486,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:461": {
+      "id": "amazon_cells:461",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0,
+      "max_jaccard_probe": 0.0,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:673": {
+      "id": "amazon_cells:673",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0941,
+      "max_jaccard_probe": 0.087,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:782": {
+      "id": "amazon_cells:782",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0604,
+      "max_jaccard_probe": 0.0373,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:439": {
+      "id": "amazon_cells:439",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0738,
+      "max_jaccard_probe": 0.0714,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:415": {
+      "id": "amazon_cells:415",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.043,
+      "max_jaccard_probe": 0.037,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:122": {
+      "id": "amazon_cells:122",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0857,
+      "max_jaccard_probe": 0.0759,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:145": {
+      "id": "amazon_cells:145",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0574,
+      "max_jaccard_probe": 0.0496,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:898": {
+      "id": "amazon_cells:898",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0735,
+      "max_jaccard_probe": 0.0508,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:178": {
+      "id": "amazon_cells:178",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0625,
+      "max_jaccard_probe": 0.0396,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:847": {
+      "id": "amazon_cells:847",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0769,
+      "max_jaccard_probe": 0.0532,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:920": {
+      "id": "amazon_cells:920",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0938,
+      "max_jaccard_probe": 0.0108,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:707": {
+      "id": "amazon_cells:707",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0432,
+      "max_jaccard_probe": 0.0741,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:529": {
+      "id": "amazon_cells:529",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0213,
+      "max_jaccard_probe": 0.0294,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:94": {
+      "id": "amazon_cells:94",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0261,
+      "max_jaccard_probe": 0.0441,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:152": {
+      "id": "amazon_cells:152",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0833,
+      "max_jaccard_probe": 0.0794,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:233": {
+      "id": "amazon_cells:233",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0854,
+      "max_jaccard_probe": 0.0465,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:945": {
+      "id": "amazon_cells:945",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0583,
+      "max_jaccard_probe": 0.062,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:418": {
+      "id": "amazon_cells:418",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.09,
+      "max_jaccard_probe": 0.0435,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:231": {
+      "id": "amazon_cells:231",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0345,
+      "max_jaccard_probe": 0.0326,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:328": {
+      "id": "amazon_cells:328",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0545,
+      "max_jaccard_probe": 0.066,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:422": {
+      "id": "amazon_cells:422",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0615,
+      "max_jaccard_probe": 0.0943,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:10": {
+      "id": "amazon_cells:10",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.1892,
+      "max_jaccard_probe": 0.2,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:477": {
+      "id": "amazon_cells:477",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0864,
+      "max_jaccard_probe": 0.0513,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:219": {
+      "id": "amazon_cells:219",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.1667,
+      "max_jaccard_probe": 0.0375,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:287": {
+      "id": "amazon_cells:287",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.122,
+      "max_jaccard_probe": 0.1803,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:819": {
+      "id": "amazon_cells:819",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0286,
+      "max_jaccard_probe": 0.0345,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:532": {
+      "id": "amazon_cells:532",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0526,
+      "max_jaccard_probe": 0.0488,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:28": {
+      "id": "amazon_cells:28",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0641,
+      "max_jaccard_probe": 0.0909,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:799": {
+      "id": "amazon_cells:799",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0299,
+      "max_jaccard_probe": 0.0488,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:562": {
+      "id": "amazon_cells:562",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0984,
+      "max_jaccard_probe": 0.125,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:772": {
+      "id": "amazon_cells:772",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0429,
+      "max_jaccard_probe": 0.0417,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:990": {
+      "id": "amazon_cells:990",
+      "domain": "amazon_cells",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0976,
+      "max_jaccard_probe": 0.082,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:247": {
+      "id": "amazon_cells:247",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.119,
+      "max_jaccard_probe": 0.125,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:599": {
+      "id": "amazon_cells:599",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.4194,
+      "max_jaccard_probe": 0.0857,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:390": {
+      "id": "amazon_cells:390",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1023,
+      "max_jaccard_probe": 0.1143,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:872": {
+      "id": "amazon_cells:872",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1091,
+      "max_jaccard_probe": 0.046,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:22": {
+      "id": "amazon_cells:22",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0694,
+      "max_jaccard_probe": 0.0442,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:812": {
+      "id": "amazon_cells:812",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1579,
+      "max_jaccard_probe": 0.0323,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:706": {
+      "id": "amazon_cells:706",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.05,
+      "max_jaccard_probe": 0.0349,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:298": {
+      "id": "amazon_cells:298",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0938,
+      "max_jaccard_probe": 0.0667,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:262": {
+      "id": "amazon_cells:262",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0519,
+      "max_jaccard_probe": 0.0375,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:940": {
+      "id": "amazon_cells:940",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1062,
+      "max_jaccard_probe": 0.0432,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:156": {
+      "id": "amazon_cells:156",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0403,
+      "max_jaccard_probe": 0.0366,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:32": {
+      "id": "amazon_cells:32",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0497,
+      "max_jaccard_probe": 0.0404,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:585": {
+      "id": "amazon_cells:585",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1159,
+      "max_jaccard_probe": 0.0465,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:96": {
+      "id": "amazon_cells:96",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0612,
+      "max_jaccard_probe": 0.1176,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:501": {
+      "id": "amazon_cells:501",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0795,
+      "max_jaccard_probe": 0.0584,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:363": {
+      "id": "amazon_cells:363",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.068,
+      "max_jaccard_probe": 0.055,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:86": {
+      "id": "amazon_cells:86",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0392,
+      "max_jaccard_probe": 0.0323,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:41": {
+      "id": "amazon_cells:41",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.087,
+      "max_jaccard_probe": 0.0672,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:505": {
+      "id": "amazon_cells:505",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0891,
+      "max_jaccard_probe": 0.0674,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:444": {
+      "id": "amazon_cells:444",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0408,
+      "max_jaccard_probe": 0.0385,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:559": {
+      "id": "amazon_cells:559",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0476,
+      "max_jaccard_probe": 0.0412,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:664": {
+      "id": "amazon_cells:664",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0957,
+      "max_jaccard_probe": 0.0964,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:774": {
+      "id": "amazon_cells:774",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.06,
+      "max_jaccard_probe": 0.0658,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:734": {
+      "id": "amazon_cells:734",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.035,
+      "max_jaccard_probe": 0.0426,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:217": {
+      "id": "amazon_cells:217",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.2131,
+      "max_jaccard_probe": 0.3846,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:614": {
+      "id": "amazon_cells:614",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0444,
+      "max_jaccard_probe": 0.0347,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:964": {
+      "id": "amazon_cells:964",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0549,
+      "max_jaccard_probe": 0.0506,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:509": {
+      "id": "amazon_cells:509",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0857,
+      "max_jaccard_probe": 0.0337,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:957": {
+      "id": "amazon_cells:957",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0753,
+      "max_jaccard_probe": 0.0417,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:226": {
+      "id": "amazon_cells:226",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1566,
+      "max_jaccard_probe": 0.0417,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:236": {
+      "id": "amazon_cells:236",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.04,
+      "max_jaccard_probe": 0.1525,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:204": {
+      "id": "amazon_cells:204",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0706,
+      "max_jaccard_probe": 0.0435,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:656": {
+      "id": "amazon_cells:656",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.075,
+      "max_jaccard_probe": 0.0675,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:99": {
+      "id": "amazon_cells:99",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0726,
+      "max_jaccard_probe": 0.0837,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:794": {
+      "id": "amazon_cells:794",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0559,
+      "max_jaccard_probe": 0.0397,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:874": {
+      "id": "amazon_cells:874",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0345,
+      "max_jaccard_probe": 0.0449,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:823": {
+      "id": "amazon_cells:823",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0918,
+      "max_jaccard_probe": 0.0779,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:341": {
+      "id": "amazon_cells:341",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1515,
+      "max_jaccard_probe": 0.1613,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:947": {
+      "id": "amazon_cells:947",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0745,
+      "max_jaccard_probe": 0.0612,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:885": {
+      "id": "amazon_cells:885",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0654,
+      "max_jaccard_probe": 0.2525,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:729": {
+      "id": "amazon_cells:729",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0854,
+      "max_jaccard_probe": 0.0842,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:276": {
+      "id": "amazon_cells:276",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0682,
+      "max_jaccard_probe": 0.0476,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:83": {
+      "id": "amazon_cells:83",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0396,
+      "max_jaccard_probe": 0.0412,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:644": {
+      "id": "amazon_cells:644",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.057,
+      "max_jaccard_probe": 0.0446,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:485": {
+      "id": "amazon_cells:485",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1071,
+      "max_jaccard_probe": 0.0909,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:760": {
+      "id": "amazon_cells:760",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.129,
+      "max_jaccard_probe": 0.0426,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:429": {
+      "id": "amazon_cells:429",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.098,
+      "max_jaccard_probe": 0.1852,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:968": {
+      "id": "amazon_cells:968",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0889,
+      "max_jaccard_probe": 0.0189,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:613": {
+      "id": "amazon_cells:613",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.064,
+      "max_jaccard_probe": 0.0368,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:75": {
+      "id": "amazon_cells:75",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1818,
+      "max_jaccard_probe": 0.0256,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:904": {
+      "id": "amazon_cells:904",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0405,
+      "max_jaccard_probe": 0.0438,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:912": {
+      "id": "amazon_cells:912",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0385,
+      "max_jaccard_probe": 0.0455,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:332": {
+      "id": "amazon_cells:332",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1301,
+      "max_jaccard_probe": 0.0604,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:479": {
+      "id": "amazon_cells:479",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0596,
+      "max_jaccard_probe": 0.0549,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:820": {
+      "id": "amazon_cells:820",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.2083,
+      "max_jaccard_probe": 0.3684,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:907": {
+      "id": "amazon_cells:907",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0311,
+      "max_jaccard_probe": 0.0456,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:739": {
+      "id": "amazon_cells:739",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.2424,
+      "max_jaccard_probe": 0.1607,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:948": {
+      "id": "amazon_cells:948",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0417,
+      "max_jaccard_probe": 0.0198,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:826": {
+      "id": "amazon_cells:826",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1154,
+      "max_jaccard_probe": 0.1864,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:550": {
+      "id": "amazon_cells:550",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0634,
+      "max_jaccard_probe": 0.0791,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:78": {
+      "id": "amazon_cells:78",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.3243,
+      "max_jaccard_probe": 0.0732,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:593": {
+      "id": "amazon_cells:593",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.032,
+      "max_jaccard_probe": 0.1,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:699": {
+      "id": "amazon_cells:699",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0503,
+      "max_jaccard_probe": 0.063,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "amazon_cells:958": {
+      "id": "amazon_cells:958",
+      "domain": "amazon_cells",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0789,
+      "max_jaccard_probe": 0.0811,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:95": {
+      "id": "imdb:95",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0532,
+      "max_jaccard_probe": 0.0719,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:408": {
+      "id": "imdb:408",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0645,
+      "max_jaccard_probe": 0.1475,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:27": {
+      "id": "imdb:27",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0941,
+      "max_jaccard_probe": 0.037,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:26": {
+      "id": "imdb:26",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0182,
+      "max_jaccard_probe": 0.0448,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:234": {
+      "id": "imdb:234",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0462,
+      "max_jaccard_probe": 0.0361,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:701": {
+      "id": "imdb:701",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0609,
+      "max_jaccard_probe": 0.037,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:580": {
+      "id": "imdb:580",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.06,
+      "max_jaccard_probe": 0.0667,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:463": {
+      "id": "imdb:463",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0773,
+      "max_jaccard_probe": 0.0769,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:7": {
+      "id": "imdb:7",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0833,
+      "max_jaccard_probe": 0.0308,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:615": {
+      "id": "imdb:615",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0755,
+      "max_jaccard_probe": 0.04,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:558": {
+      "id": "imdb:558",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0707,
+      "max_jaccard_probe": 0.0563,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:462": {
+      "id": "imdb:462",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0413,
+      "max_jaccard_probe": 0.05,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:226": {
+      "id": "imdb:226",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0409,
+      "max_jaccard_probe": 0.0424,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:841": {
+      "id": "imdb:841",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.1728,
+      "max_jaccard_probe": 0.1058,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:524": {
+      "id": "imdb:524",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0562,
+      "max_jaccard_probe": 0.0343,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:3": {
+      "id": "imdb:3",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0583,
+      "max_jaccard_probe": 0.0544,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:553": {
+      "id": "imdb:553",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.058,
+      "max_jaccard_probe": 0.0492,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:183": {
+      "id": "imdb:183",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.08,
+      "max_jaccard_probe": 0.0638,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:572": {
+      "id": "imdb:572",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0625,
+      "max_jaccard_probe": 0.049,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:919": {
+      "id": "imdb:919",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0978,
+      "max_jaccard_probe": 0.0926,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:288": {
+      "id": "imdb:288",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.1111,
+      "max_jaccard_probe": 0.0769,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:836": {
+      "id": "imdb:836",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.1579,
+      "max_jaccard_probe": 0.1111,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:562": {
+      "id": "imdb:562",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0862,
+      "max_jaccard_probe": 0.102,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:155": {
+      "id": "imdb:155",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.1034,
+      "max_jaccard_probe": 0.0488,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:180": {
+      "id": "imdb:180",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0476,
+      "max_jaccard_probe": 0.0294,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:368": {
+      "id": "imdb:368",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0476,
+      "max_jaccard_probe": 0.053,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:857": {
+      "id": "imdb:857",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.2037,
+      "max_jaccard_probe": 0.0306,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:705": {
+      "id": "imdb:705",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0465,
+      "max_jaccard_probe": 0.0476,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:882": {
+      "id": "imdb:882",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0672,
+      "max_jaccard_probe": 0.0806,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:779": {
+      "id": "imdb:779",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0556,
+      "max_jaccard_probe": 0.0986,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:591": {
+      "id": "imdb:591",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.065,
+      "max_jaccard_probe": 0.0385,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:723": {
+      "id": "imdb:723",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0208,
+      "max_jaccard_probe": 0.0261,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:380": {
+      "id": "imdb:380",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0662,
+      "max_jaccard_probe": 0.0402,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:371": {
+      "id": "imdb:371",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.05,
+      "max_jaccard_probe": 0.0647,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:196": {
+      "id": "imdb:196",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.1379,
+      "max_jaccard_probe": 0.1159,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:291": {
+      "id": "imdb:291",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0426,
+      "max_jaccard_probe": 0.0645,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:217": {
+      "id": "imdb:217",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.2381,
+      "max_jaccard_probe": 0.0333,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:923": {
+      "id": "imdb:923",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0673,
+      "max_jaccard_probe": 0.0822,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:781": {
+      "id": "imdb:781",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0373,
+      "max_jaccard_probe": 0.0442,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:430": {
+      "id": "imdb:430",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.1111,
+      "max_jaccard_probe": 0.1,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:195": {
+      "id": "imdb:195",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0581,
+      "max_jaccard_probe": 0.0611,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:479": {
+      "id": "imdb:479",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0382,
+      "max_jaccard_probe": 0.0483,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:182": {
+      "id": "imdb:182",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0735,
+      "max_jaccard_probe": 0.0278,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:290": {
+      "id": "imdb:290",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0463,
+      "max_jaccard_probe": 0.0526,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:455": {
+      "id": "imdb:455",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.125,
+      "max_jaccard_probe": 0.0761,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:136": {
+      "id": "imdb:136",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0467,
+      "max_jaccard_probe": 0.0725,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:206": {
+      "id": "imdb:206",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0581,
+      "max_jaccard_probe": 0.0625,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:891": {
+      "id": "imdb:891",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0402,
+      "max_jaccard_probe": 0.0328,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:283": {
+      "id": "imdb:283",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.056,
+      "max_jaccard_probe": 0.0727,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:751": {
+      "id": "imdb:751",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0635,
+      "max_jaccard_probe": 0.0723,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:848": {
+      "id": "imdb:848",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0476,
+      "max_jaccard_probe": 0.0301,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:250": {
+      "id": "imdb:250",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0947,
+      "max_jaccard_probe": 0.0654,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:858": {
+      "id": "imdb:858",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0694,
+      "max_jaccard_probe": 0.0625,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:454": {
+      "id": "imdb:454",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0882,
+      "max_jaccard_probe": 0.0968,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:605": {
+      "id": "imdb:605",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0686,
+      "max_jaccard_probe": 0.0714,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:973": {
+      "id": "imdb:973",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0394,
+      "max_jaccard_probe": 0.0336,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:780": {
+      "id": "imdb:780",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0769,
+      "max_jaccard_probe": 0.051,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:583": {
+      "id": "imdb:583",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0727,
+      "max_jaccard_probe": 0.0294,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:153": {
+      "id": "imdb:153",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0526,
+      "max_jaccard_probe": 0.1667,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:167": {
+      "id": "imdb:167",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.039,
+      "max_jaccard_probe": 0.0369,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:375": {
+      "id": "imdb:375",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.045,
+      "max_jaccard_probe": 0.0577,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:579": {
+      "id": "imdb:579",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0403,
+      "max_jaccard_probe": 0.0548,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:105": {
+      "id": "imdb:105",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.0238,
+      "max_jaccard_probe": 0.0625,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:161": {
+      "id": "imdb:161",
+      "domain": "imdb",
+      "label": 0,
+      "max_jaccard_train_calib": 0.1,
+      "max_jaccard_probe": 0.044,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:683": {
+      "id": "imdb:683",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0648,
+      "max_jaccard_probe": 0.0556,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:449": {
+      "id": "imdb:449",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0522,
+      "max_jaccard_probe": 0.0667,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:774": {
+      "id": "imdb:774",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0585,
+      "max_jaccard_probe": 0.052,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:273": {
+      "id": "imdb:273",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1316,
+      "max_jaccard_probe": 0.051,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:366": {
+      "id": "imdb:366",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0658,
+      "max_jaccard_probe": 0.029,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:614": {
+      "id": "imdb:614",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0,
+      "max_jaccard_probe": 0.0,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:904": {
+      "id": "imdb:904",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.087,
+      "max_jaccard_probe": 0.0595,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:657": {
+      "id": "imdb:657",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0342,
+      "max_jaccard_probe": 0.038,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:264": {
+      "id": "imdb:264",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0542,
+      "max_jaccard_probe": 0.05,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:321": {
+      "id": "imdb:321",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1136,
+      "max_jaccard_probe": 0.0833,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:688": {
+      "id": "imdb:688",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0714,
+      "max_jaccard_probe": 0.0233,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:761": {
+      "id": "imdb:761",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0334,
+      "max_jaccard_probe": 0.0323,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:958": {
+      "id": "imdb:958",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0556,
+      "max_jaccard_probe": 0.0573,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:89": {
+      "id": "imdb:89",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0943,
+      "max_jaccard_probe": 0.0366,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:276": {
+      "id": "imdb:276",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0442,
+      "max_jaccard_probe": 0.0569,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:439": {
+      "id": "imdb:439",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0577,
+      "max_jaccard_probe": 0.0789,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:389": {
+      "id": "imdb:389",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0504,
+      "max_jaccard_probe": 0.0469,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:656": {
+      "id": "imdb:656",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0588,
+      "max_jaccard_probe": 0.1042,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:484": {
+      "id": "imdb:484",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0588,
+      "max_jaccard_probe": 0.0444,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:770": {
+      "id": "imdb:770",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0494,
+      "max_jaccard_probe": 0.0365,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:360": {
+      "id": "imdb:360",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0732,
+      "max_jaccard_probe": 0.0561,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:843": {
+      "id": "imdb:843",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0849,
+      "max_jaccard_probe": 0.063,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:399": {
+      "id": "imdb:399",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0443,
+      "max_jaccard_probe": 0.0397,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:578": {
+      "id": "imdb:578",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.038,
+      "max_jaccard_probe": 0.0321,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:549": {
+      "id": "imdb:549",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0458,
+      "max_jaccard_probe": 0.0312,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:306": {
+      "id": "imdb:306",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0364,
+      "max_jaccard_probe": 0.0521,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:22": {
+      "id": "imdb:22",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0452,
+      "max_jaccard_probe": 0.039,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:612": {
+      "id": "imdb:612",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0957,
+      "max_jaccard_probe": 0.0536,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:979": {
+      "id": "imdb:979",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0591,
+      "max_jaccard_probe": 0.0473,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:678": {
+      "id": "imdb:678",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0571,
+      "max_jaccard_probe": 0.0741,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:64": {
+      "id": "imdb:64",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1075,
+      "max_jaccard_probe": 0.0845,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:534": {
+      "id": "imdb:534",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0547,
+      "max_jaccard_probe": 0.0602,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:830": {
+      "id": "imdb:830",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0571,
+      "max_jaccard_probe": 0.0426,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:323": {
+      "id": "imdb:323",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0909,
+      "max_jaccard_probe": 0.0588,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:631": {
+      "id": "imdb:631",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0456,
+      "max_jaccard_probe": 0.0326,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:202": {
+      "id": "imdb:202",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0909,
+      "max_jaccard_probe": 0.131,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:270": {
+      "id": "imdb:270",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0391,
+      "max_jaccard_probe": 0.0327,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:662": {
+      "id": "imdb:662",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0506,
+      "max_jaccard_probe": 0.0385,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:864": {
+      "id": "imdb:864",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0677,
+      "max_jaccard_probe": 0.057,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:991": {
+      "id": "imdb:991",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0548,
+      "max_jaccard_probe": 0.0923,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:687": {
+      "id": "imdb:687",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.2308,
+      "max_jaccard_probe": 0.075,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:21": {
+      "id": "imdb:21",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0472,
+      "max_jaccard_probe": 0.0588,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:931": {
+      "id": "imdb:931",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0588,
+      "max_jaccard_probe": 0.0571,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:673": {
+      "id": "imdb:673",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0291,
+      "max_jaccard_probe": 0.0276,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:204": {
+      "id": "imdb:204",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0513,
+      "max_jaccard_probe": 0.048,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:13": {
+      "id": "imdb:13",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1111,
+      "max_jaccard_probe": 0.0759,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:298": {
+      "id": "imdb:298",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0759,
+      "max_jaccard_probe": 0.0769,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:918": {
+      "id": "imdb:918",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0503,
+      "max_jaccard_probe": 0.0351,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:504": {
+      "id": "imdb:504",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0714,
+      "max_jaccard_probe": 0.0625,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:859": {
+      "id": "imdb:859",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0789,
+      "max_jaccard_probe": 0.0678,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:929": {
+      "id": "imdb:929",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0425,
+      "max_jaccard_probe": 0.0233,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:218": {
+      "id": "imdb:218",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0636,
+      "max_jaccard_probe": 0.0648,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:967": {
+      "id": "imdb:967",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0476,
+      "max_jaccard_probe": 0.0472,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:822": {
+      "id": "imdb:822",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0619,
+      "max_jaccard_probe": 0.0938,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:314": {
+      "id": "imdb:314",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1,
+      "max_jaccard_probe": 0.0538,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:922": {
+      "id": "imdb:922",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0616,
+      "max_jaccard_probe": 0.0397,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:846": {
+      "id": "imdb:846",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1848,
+      "max_jaccard_probe": 0.0588,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:735": {
+      "id": "imdb:735",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1042,
+      "max_jaccard_probe": 0.0529,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:316": {
+      "id": "imdb:316",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0288,
+      "max_jaccard_probe": 0.0378,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:681": {
+      "id": "imdb:681",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.1,
+      "max_jaccard_probe": 0.0833,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:15": {
+      "id": "imdb:15",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0794,
+      "max_jaccard_probe": 0.0388,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:23": {
+      "id": "imdb:23",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0569,
+      "max_jaccard_probe": 0.0833,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:229": {
+      "id": "imdb:229",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0547,
+      "max_jaccard_probe": 0.0811,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    },
+    "imdb:406": {
+      "id": "imdb:406",
+      "domain": "imdb",
+      "label": 1,
+      "max_jaccard_train_calib": 0.0485,
+      "max_jaccard_probe": 0.1282,
+      "is_near_dup_train_calib": false,
+      "is_near_dup_any": false
+    }
+  }
+}
